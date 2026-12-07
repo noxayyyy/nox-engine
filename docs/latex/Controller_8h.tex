@@ -1,21 +1,24 @@
-\doxysection{include/\+Controller.h File Reference}
+\doxysection{include/\+\+Controller.h File Reference}
 \hypertarget{Controller_8h}{}\label{Controller_8h}\index{include/Controller.h@{include/Controller.h}}
 
 
-Defines a keyboard input controller component for player-\/controlled entities.  
+Defines a GPIO button input controller component for player-\/controlled entities.  
 
 
-{\ttfamily \#include "{}Collider.\+h"{}}\newline
-{\ttfamily \#include "{}ECS.\+h"{}}\newline
-{\ttfamily \#include $<$csignal$>$}\newline
-Include dependency graph for Controller.\+h\+:\nopagebreak
+{\ttfamily \+\#include "{}Collider.\+h"{}}\newline
+{\ttfamily \+\#include "{}ECS.\+h"{}}\newline
+{\ttfamily \+\#include $<$csignal$>$}\newline
+{\ttfamily \+\#include $<$cstdio$>$}\newline
+{\ttfamily \+\#include $<$unordered\+\_\+map$>$}\newline
+Include dependency graph for Controller.\+h:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{Controller_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
+This graph shows which files directly or indirectly include this file:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
@@ -26,10 +29,10 @@ This graph shows which files directly or indirectly include this file\+:
 \doxysubsubsection*{Classes}
 \begin{DoxyCompactItemize}
 \item 
-struct \mbox{\hyperlink{structController}{Controller}}
-\begin{DoxyCompactList}\small\item\em Translates keyboard input (WASD) into entity movement. \end{DoxyCompactList}\end{DoxyCompactItemize}
+struct \doxymbox{\hyperlink{structController}{Controller}}
+\begin{DoxyCompactList}\small\item\em Translates {\ttfamily /\+dev/\+buttons} GPIO input (buttons 2-\/5) into cardinal entity movement. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-Defines a keyboard input controller component for player-\/controlled entities. 
+Defines a GPIO button input controller component for player-\/controlled entities. 
 

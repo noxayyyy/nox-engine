@@ -1,0 +1,11 @@
+<map id="Animator::Animation::Animation" name="Animator::Animation::Animation">
+<area shape="rect" id="Node000001" title="Constructs and initializes a complete Animation object." alt="" coords="5,40,162,85"/>
+<area shape="rect" id="Node000002" href="$structTextureManager.html#affabc7a219da0e5c10988c64f9a97466" title="Gets the dimensions of an image file by temporarily loading its surface." alt="" coords="210,5,409,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,48,196,44,191,46,163,53"/>
+<area shape="rect" id="Node000003" href="$structAnimator_1_1Animation.html#ad9a7252e0bf12f295247fd8bd0757b68" title="Slices a sprite sheet into frames and pre&#45;rotates each frame in 4 directions." alt="" coords="231,75,388,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="162,72,219,82,213,83,162,77"/>
+<area shape="rect" id="Node000004" href="$structTextureManager.html#a621ffe60e343035b7385fe67b50d2e36" title="Loads an image into an RGB565 SDL_Surface with magenta colorkey transparency." alt="" coords="457,56,671,84"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="388,86,444,83,439,84,388,91"/>
+<area shape="rect" id="Node000005" href="$structTransform.html#a6f727b1f52258a77ae4c10c4e5bd5e76" title="Creates a new 16&#45;bit SDL_Surface rotated by 0, 90, 180, or 270 degrees, preserving any source colorke..." alt="" coords="473,108,655,136"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="388,102,460,112,455,112,388,107"/>
+</map>

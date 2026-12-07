@@ -1,4 +1,4 @@
-\doxysection{Animator\+::Animation Struct Reference}
+\doxysection{Animator::\+Animation Struct Reference}
 \hypertarget{structAnimator_1_1Animation}{}\label{structAnimator_1_1Animation}\index{Animator::Animation@{Animator::Animation}}
 
 
@@ -7,56 +7,61 @@ Represents a single, self-\/contained animation sequence.
 
 
 
-{\ttfamily \#include $<$Animator.\+h$>$}
+{\ttfamily \+\#include $<$Animator.\+h$>$}
 
 
 
-Collaboration diagram for Animator\+::Animation\+:\nopagebreak
+Collaboration diagram for Animator::\+Animation:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=189pt]{structAnimator_1_1Animation__coll__graph}
+\includegraphics[width=211pt]{structAnimator_1_1Animation__coll__graph}
 \end{center}
 \end{figure}
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structAnimator_1_1Animation_ab56e862376a0f56cf99544761475d31a}{Animation}} (const char \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{structAnimator_1_1Animation_acd06cfe73803393f46c8edeca6230579}{id}})
+\doxymbox{\hyperlink{structAnimator_1_1Animation_ac8dd7be13def0fa2af386a40d9f1dcf8}{Animation}} (const std::\+string \doxymbox{\hyperlink{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6}{id}})
 \begin{DoxyCompactList}\small\item\em Constructs an \doxylink{structAnimator_1_1Animation}{Animation} with a given ID. \end{DoxyCompactList}\item 
-\mbox{\hyperlink{structAnimator_1_1Animation_a853555faca34e37e4135b31b02d998dc}{Animation}} (const char \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{structAnimator_1_1Animation_acd06cfe73803393f46c8edeca6230579}{id}}, SDL\+\_\+\+Point frame\+Size, const char \texorpdfstring{$\ast$}{*}tex\+Path, int \mbox{\hyperlink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}}=100, bool is\+Looping=true, bool is\+Reversible=false)
-\begin{DoxyCompactList}\small\item\em Constructs and initializes a complete \doxylink{structAnimator_1_1Animation}{Animation} object. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxymbox{\hyperlink{structAnimator_1_1Animation_adffafa5d97b533a2db3b8d52ee8c5243}{Animation}} (const std::\+string \doxymbox{\hyperlink{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6}{id}}, SDL\+\_\+\+Rect rect, const char \texorpdfstring{$\ast$}{*}tex\+Path, int \doxymbox{\hyperlink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}}=\doxymbox{\hyperlink{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890}{DEFAULT\+\_\+\+ANIMATION\+\_\+\+SPEED}}, bool is\+Looping=true, bool is\+Reversible=false)
+\begin{DoxyCompactList}\small\item\em Constructs and initializes a complete \doxylink{structAnimator_1_1Animation}{Animation} object. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{Animator::\+\+Anim\+Frame}} \doxymbox{\hyperlink{structAnimator_1_1Animation_ad9a7252e0bf12f295247fd8bd0757b68}{Load\+Frame}} (const char \texorpdfstring{$\ast$}{*}path, SDL\+\_\+\+Rect rect)
+\begin{DoxyCompactList}\small\item\em Slices a sprite sheet into frames and pre-\/rotates each frame in 4 directions. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{structAnimator_1_1Animation_acd06cfe73803393f46c8edeca6230579}\label{structAnimator_1_1Animation_acd06cfe73803393f46c8edeca6230579} 
-const char \texorpdfstring{$\ast$}{*} {\bfseries id}
+\Hypertarget{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6}\label{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6} 
+const std::\+string {\bfseries id}
 \begin{DoxyCompactList}\small\item\em Unique identifier for the animation. \end{DoxyCompactList}\item 
 \Hypertarget{structAnimator_1_1Animation_a601ea6202862535ec720150aecab37f8}\label{structAnimator_1_1Animation_a601ea6202862535ec720150aecab37f8} 
 int {\bfseries frames}
 \begin{DoxyCompactList}\small\item\em The number of frames in the sprite sheet. \end{DoxyCompactList}\item 
-\Hypertarget{structAnimator_1_1Animation_a7978793e8615eb44486843a0ea72666b}\label{structAnimator_1_1Animation_a7978793e8615eb44486843a0ea72666b} 
-SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} {\bfseries texture}
-\begin{DoxyCompactList}\small\item\em The texture containing the animation frames. \end{DoxyCompactList}\item 
+\Hypertarget{structAnimator_1_1Animation_a51c87315a426efb6f95aea1e143b95f5}\label{structAnimator_1_1Animation_a51c87315a426efb6f95aea1e143b95f5} 
+\doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{Anim\+Frame}} {\bfseries anim\+\_\+frame}
+\begin{DoxyCompactList}\small\item\em Pre-\/rotated surfaces for each animation frame. \end{DoxyCompactList}\item 
 \Hypertarget{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}\label{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7} 
-int {\bfseries speed} = 100
+int {\bfseries speed}
 \begin{DoxyCompactList}\small\item\em The delay in milliseconds between frames. \end{DoxyCompactList}\item 
 \Hypertarget{structAnimator_1_1Animation_a263600b19edbf1bf843c7cfc584cb1a3}\label{structAnimator_1_1Animation_a263600b19edbf1bf843c7cfc584cb1a3} 
 bool {\bfseries loop}
 \begin{DoxyCompactList}\small\item\em Whether the animation should loop upon completion. \end{DoxyCompactList}\item 
 \Hypertarget{structAnimator_1_1Animation_a309d420a31e2da9522188aec21ff5b6f}\label{structAnimator_1_1Animation_a309d420a31e2da9522188aec21ff5b6f} 
-bool {\bfseries reversible} = false
+bool {\bfseries reversible}
 \begin{DoxyCompactList}\small\item\em If true, the animation plays forwards then backwards. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
 Represents a single, self-\/contained animation sequence. 
 
+\label{doc-constructors}
+\Hypertarget{structAnimator_1_1Animation_doc-constructors}
 \doxysubsection{Constructor \& Destructor Documentation}
-\Hypertarget{structAnimator_1_1Animation_ab56e862376a0f56cf99544761475d31a}\index{Animator::Animation@{Animator::Animation}!Animation@{Animation}}
+\Hypertarget{structAnimator_1_1Animation_ac8dd7be13def0fa2af386a40d9f1dcf8}\index{Animator::Animation@{Animator::Animation}!Animation@{Animation}}
 \index{Animation@{Animation}!Animator::Animation@{Animator::Animation}}
 \doxysubsubsection{\texorpdfstring{Animation()}{Animation()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
-{\footnotesize\ttfamily \label{structAnimator_1_1Animation_ab56e862376a0f56cf99544761475d31a} 
-Animator\+::\+Animation\+::\+Animation (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{id}{}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structAnimator_1_1Animation_ac8dd7be13def0fa2af386a40d9f1dcf8} 
+Animator::\+\+Animation::\+\+Animation (\begin{DoxyParamCaption}\item[{const std::\+string}]{id}{}\end{DoxyParamCaption})}
 
 
 
@@ -64,14 +69,14 @@ Constructs an \doxylink{structAnimator_1_1Animation}{Animation} with a given ID.
 
 
 \begin{DoxyParams}{Parameters}
-{\em id} & The unique identifier for this animation. \\
+{\em \doxylink{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6}{id}} & The unique identifier for this animation. \\
 \hline
 \end{DoxyParams}
-\Hypertarget{structAnimator_1_1Animation_a853555faca34e37e4135b31b02d998dc}\index{Animator::Animation@{Animator::Animation}!Animation@{Animation}}
+\Hypertarget{structAnimator_1_1Animation_adffafa5d97b533a2db3b8d52ee8c5243}\index{Animator::Animation@{Animator::Animation}!Animation@{Animation}}
 \index{Animation@{Animation}!Animator::Animation@{Animator::Animation}}
 \doxysubsubsection{\texorpdfstring{Animation()}{Animation()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
-{\footnotesize\ttfamily \label{structAnimator_1_1Animation_a853555faca34e37e4135b31b02d998dc} 
-Animator\+::\+Animation\+::\+Animation (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{id}{, }\item[{SDL\+\_\+\+Point}]{frame\+Size}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{tex\+Path}{, }\item[{int}]{speed}{ = {\ttfamily 100}, }\item[{bool}]{is\+Looping}{ = {\ttfamily true}, }\item[{bool}]{is\+Reversible}{ = {\ttfamily false}}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structAnimator_1_1Animation_adffafa5d97b533a2db3b8d52ee8c5243} 
+Animator::\+\+Animation::\+\+Animation (\begin{DoxyParamCaption}\item[{const std::\+string}]{id}{, }\item[{SDL\+\_\+\+Rect}]{rect}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{tex\+Path}{, }\item[{int}]{speed}{ = {\ttfamily \doxymbox{\hyperlink{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890}{DEFAULT\+\_\+\+ANIMATION\+\_\+\+SPEED}}}, }\item[{bool}]{is\+Looping}{ = {\ttfamily true}, }\item[{bool}]{is\+Reversible}{ = {\ttfamily false}}\end{DoxyParamCaption})}
 
 
 
@@ -79,29 +84,71 @@ Constructs and initializes a complete \doxylink{structAnimator_1_1Animation}{Ani
 
 
 \begin{DoxyParams}{Parameters}
-{\em id} & The unique identifier for this animation. \\
+{\em \doxylink{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6}{id}} & The unique identifier for this animation. \\
 \hline
-{\em frame\+Size} & The dimensions (width, height) of a single frame. \\
+{\em rect} & Dimensions (width, height) and vertical offset of a single frame. \\
 \hline
-{\em tex\+Path} & The file path to the sprite sheet texture. \\
+{\em tex\+Path} & The file path to the horizontal sprite sheet image. \\
 \hline
-{\em speed} & The delay in milliseconds between frames. \\
+{\em \doxylink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}} & The delay in milliseconds between frames. \\
 \hline
 {\em is\+Looping} & Whether the animation should loop. \\
 \hline
 {\em is\+Reversible} & Whether the animation should play in reverse after finishing. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=350pt]{structAnimator_1_1Animation_a853555faca34e37e4135b31b02d998dc_cgraph}
+\includegraphics[width=350pt]{structAnimator_1_1Animation_adffafa5d97b533a2db3b8d52ee8c5243_cgraph}
 \end{center}
 \end{figure}
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+\label{doc-func-members}
+\Hypertarget{structAnimator_1_1Animation_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{structAnimator_1_1Animation_ad9a7252e0bf12f295247fd8bd0757b68}\index{Animator::Animation@{Animator::Animation}!LoadFrame@{LoadFrame}}
+\index{LoadFrame@{LoadFrame}!Animator::Animation@{Animator::Animation}}
+\doxysubsubsection{\texorpdfstring{LoadFrame()}{LoadFrame()}}
+{\footnotesize\ttfamily \label{structAnimator_1_1Animation_ad9a7252e0bf12f295247fd8bd0757b68} 
+\doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{Animator::\+\+Anim\+Frame}} Animator::\+\+Animation::\+\+Load\+Frame (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{path}{, }\item[{SDL\+\_\+\+Rect}]{rect}{}\end{DoxyParamCaption})}
+
+
+
+Slices a sprite sheet into frames and pre-\/rotates each frame in 4 directions. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em path} & File path to the sprite sheet image. \\
+\hline
+{\em rect} & Frame dimensions ({\ttfamily w}, {\ttfamily h}) and vertical source offset ({\ttfamily y}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+An \doxylink{structAnimator_1_1AnimFrame}{Anim\+Frame} populated with pre-\/rotated surfaces. 
+\end{DoxyReturn}
+Here is the call graph for this function:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structAnimator_1_1Animation_ad9a7252e0bf12f295247fd8bd0757b68_cgraph}
+\end{center}
+\end{figure}
+Here is the caller graph for this function:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structAnimator_1_1Animation_ad9a7252e0bf12f295247fd8bd0757b68_icgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Animator_8h}{Animator.\+h}}\item 
-src/Animator.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Animator_8h}{Animator.\+h}}\item 
+src/\+Animator.\+cpp\end{DoxyCompactItemize}

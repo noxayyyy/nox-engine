@@ -1,0 +1,7 @@
+<map id="Entity::getComponent" name="Entity::getComponent">
+<area shape="rect" id="Node000001" title="Retrieves a component from the entity." alt="" coords="201,32,363,60"/>
+<area shape="rect" id="Node000002" href="$structCollider.html#a85674840f74c21d7a3dd39f8cde86c75" title="Checks if this collider is currently colliding with any collider of a specific tag." alt="" coords="5,5,153,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,34,153,31,153,26,188,33"/>
+<area shape="rect" id="Node000003" href="$structCollider.html#aec6345e2c307d0a680360352f35e1779" title="Updates the collider&#39;s position and checks for collisions against other colliders." alt="" coords="17,57,141,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,58,142,66,141,61,188,57"/>
+</map>

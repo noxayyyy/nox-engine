@@ -1,10 +1,25 @@
 <map id="Collider::update" name="Collider::update">
-<area shape="rect" id="Node000001" title="Updates the collider&#39;s position and checks for collisions against other colliders." alt="" coords="5,55,130,82"/>
-<area shape="rect" id="Node000002" href="$structCollider.html#a80a564c1cb6930ffc7810f559381a5e4" title="Constructs a fully configured Collider." alt="" coords="178,29,307,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,57,162,52,162,57,130,62"/>
-<area shape="rect" id="Node000003" href="$structCollider.html#a6b79610fbf8052480ee21ca2f7b3fbd5" title="Executes the collision callback function." alt="" coords="355,29,506,57"/>
-<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="130,69,214,71,307,66,357,58,358,63,307,71,214,76,130,75"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="212,30,207,20,211,11,223,5,242,3,263,5,274,12,272,16,262,10,242,8,224,10,215,15,212,20,217,28"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="308,49,339,49,339,55,308,54"/>
-<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="354,37,323,37,323,32,354,32"/>
+<area shape="rect" id="Node000001" title="Updates the collider&#39;s position and checks for collisions against other colliders." alt="" coords="5,183,130,210"/>
+<area shape="rect" id="Node000002" href="$structCollider.html#a80a564c1cb6930ffc7810f559381a5e4" title="Constructs a fully configured Collider." alt="" coords="195,29,324,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,181,116,129,144,99,176,73,200,62,196,66,179,77,148,103,120,133,81,184"/>
+<area shape="rect" id="Node000003" href="$structCollider.html#a6b79610fbf8052480ee21ca2f7b3fbd5" title="Executes the collision callback function." alt="" coords="395,29,546,57"/>
+<area shape="poly" id="edge13_Node000001_Node000003" title=" " alt="" coords="83,180,124,148,177,117,269,87,390,59,386,63,270,92,179,122,127,153,87,184"/>
+<area shape="rect" id="Node000004" href="$structEntity.html#ad5ce9d4246498a5a2ffd163a2d38c98f" title="Retrieves a component from the entity." alt="" coords="179,131,341,158"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="120,180,193,161,189,165,123,184"/>
+<area shape="rect" id="Node000007" href="$structEntity.html#acf456649975d568c848741a38bf3fa1f" title="Gets the entity&#39;s string identifier." alt="" coords="209,183,310,210"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="129,194,196,195,191,198,131,199"/>
+<area shape="rect" id="Node000008" href="$structEntity.html#aa622a8d79153a90d0e3b9b992ca2d38b" title="Checks if the entity has a component of a specific type." alt="" coords="178,235,342,262"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="121,208,194,229,189,231,122,214"/>
+<area shape="rect" id="Node000009" href="$structEntity.html#a31e0aa9b0fca96c50ac32c366438cccd" title="Checks if the entity belongs to a specific group." alt="" coords="196,287,324,314"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="86,208,128,240,179,271,196,281,190,281,176,276,125,244,85,213"/>
+<area shape="rect" id="Node000010" href="$structEntity.html#aea1c1568b4123d989c5310697030ad77" title="Checks if the entity is currently active." alt="" coords="201,339,319,366"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="78,208,118,265,146,296,179,324,190,332,185,331,176,328,143,300,114,268,76,213"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="226,29,221,20,225,11,239,5,260,3,283,5,296,13,291,15,281,10,260,8,240,10,229,15,226,20,232,29"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="324,49,382,51,377,53,326,54"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="392,36,341,37,339,32,397,33"/>
+<area shape="rect" id="Node000005" href="$ECS_8h.html#a6618a945314f27cb6b96b1a770a33c36" title="Gets the unique ID for a given component type." alt="" coords="390,183,551,210"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="319,156,399,178,394,179,319,162"/>
+<area shape="rect" id="Node000006" href="$ECS_8h.html#a506292c7895583d174f94fd9b1f5b1e3" title="Generates a unique ID for a new component type at runtime." alt="" coords="599,183,790,210"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="551,194,586,196,581,197,552,199"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="318,231,399,214,394,216,320,237"/>
 </map>

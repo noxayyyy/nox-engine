@@ -51,9 +51,9 @@ const std::size_t MAX_COMPONENTS = 32; ///< Maximum number of components an enti
 const std::size_t MAX_GROUPS = 32;     ///< Maximum number of groups available in the manager.
 
 // game
-const SDL_Point WINDOW_SIZE { 480, 272 }; ///< Default window dimensions.
-const float DEFAULT_TRANSFORM_SPEED = 20.0f;
-const float DEFAULT_ANIMATION_SPEED = 100.0f;
+const SDL_Point WINDOW_SIZE { 480, 272 }; ///< Default window dimensions (Mini6410 LCD size).
+const float DEFAULT_TRANSFORM_SPEED = 20.0f; ///< Default movement speed multiplier for Transform.
+const float DEFAULT_ANIMATION_SPEED = 100.0f; ///< Default delay in milliseconds between animation frames.
 
 // scene manager
 const int MAX_SCENE_COUNT = 10; ///< Maximum number of scenes the manager can hold.

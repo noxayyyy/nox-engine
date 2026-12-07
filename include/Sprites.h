@@ -1,6 +1,6 @@
 /**
  * @file Sprites.h
- * @brief Defines the component for rendering a static or animated sprite.
+ * @brief Defines the component for rendering a static sprite surface.
  */
 
 #pragma once
@@ -11,22 +11,22 @@
 #include <SDL2/SDL.h>
 
 /**
- * @brief A component that gives an entity a visual representation using a texture.
- * @details This component is responsible for drawing a texture at the entity's position.
- * It can be controlled by an Animator component for animated sprites.
+ * @brief A component that gives an entity a visual representation using an `SDL_Surface`.
+ * @details Responsible for blitting a surface at the entity's `Transform` position and scale.
  */
 struct Sprites : public Component {
 	friend struct Animator;
 
 public:
 	/**
-	 * @brief Constructs a sprite from a texture path.
-	 * @param tex The file path to the texture.
+	 * @brief Constructs a sprite from an image file path.
+	 * @param surface_path The file path to the sprite image.
 	 */
 	Sprites(const char* surface_path);
 	/**
-	 * @brief Constructs a sprite with simple, built-in animation capabilities.
-	 * @param tex The file path to the sprite sheet.
+	 * @brief Declared constructor for animated sprites (unimplemented on this branch; use
+	 * Animator instead).
+	 * @param surface_path The file path to the sprite sheet.
 	 * @param nFrames The number of frames in the animation.
 	 * @param mSpeed The delay in milliseconds between frames.
 	 * @param loop Whether the animation should loop.
@@ -35,7 +35,7 @@ public:
 	~Sprites();
 
 	/**
-	 * @brief Initializes the sprite, getting the entity's transform and loading the texture.
+	 * @brief Initializes the sprite, getting the entity's transform and computing source bounds.
 	 */
 	void init() override;
 	/**
@@ -43,12 +43,11 @@ public:
 	 */
 	void update() override;
 	/**
-	 * @brief Draws the sprite's current texture to the screen.
+	 * @brief Draws the sprite's current surface to the screen.
 	 */
 	void draw() override;
 	/**
-	 * @brief Recalculates the sprite's on-screen dimensions based on texture size and transform
-	 * scale.
+	 * @brief Recalculates the sprite's source dimensions from the transform width and height.
 	 */
 	void recalcSpriteDimensions();
 
@@ -58,8 +57,8 @@ private:
 	SDL_Rect srcRect, destRect;
 
 	/**
-	 * @brief Loads and assigns a new texture to this sprite.
-	 * @param tex The file path to the texture.
+	 * @brief Loads and assigns a new surface to this sprite.
+	 * @param surface_path The file path to the sprite image.
 	 */
 	void setSurface(const char* surface_path);
 };

@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['text_0',['Text',['../structText.html#af0a355f99999e8690c9d450f9464bfe3',1,'Text::Text(std::string inStr, int x, int y, float scale, SDL_Color color)'],['../structText.html#a5ecdd4b00938ce0c10f14fa52a1f8a88',1,'Text::Text(std::string inStr, int x, int y, float scale)'],['../structText.html#a3708b595d0ef813e44b22c07bed5c34a',1,'Text::Text(std::string inStr, int x, int y)'],['../structFPS.html#af0a355f99999e8690c9d450f9464bfe3',1,'FPS::Text(std::string inStr, int x, int y, float scale, SDL_Color color)'],['../structFPS.html#a5ecdd4b00938ce0c10f14fa52a1f8a88',1,'FPS::Text(std::string inStr, int x, int y, float scale)'],['../structFPS.html#a3708b595d0ef813e44b22c07bed5c34a',1,'FPS::Text(std::string inStr, int x, int y)'],['../structPoints.html#af0a355f99999e8690c9d450f9464bfe3',1,'Points::Text(std::string inStr, int x, int y, float scale, SDL_Color color)'],['../structPoints.html#a5ecdd4b00938ce0c10f14fa52a1f8a88',1,'Points::Text(std::string inStr, int x, int y, float scale)'],['../structPoints.html#a3708b595d0ef813e44b22c07bed5c34a',1,'Points::Text(std::string inStr, int x, int y)']]],
-  ['tile_1',['Tile',['../structTile.html#addab2525260d7755d1dff0b0eac9ae59',1,'Tile']]]
+  ['_7egame_0',['~Game',['../classGame.html#ae3d112ca6e0e55150d2fdbc704474530',1,'Game']]]
 ];

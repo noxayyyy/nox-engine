@@ -39,7 +39,7 @@ public:
 	static bool mouseButtonPressed; ///< True if the primary mouse button is currently pressed.
 
 	/**
-	 * @brief Initializes the SDL window, renderer, and subsystems.
+	 * @brief Initializes the SDL window, software screen surface, subsystems, and initial scene.
 	 * @param title The title of the window.
 	 * @param xpos The initial x-position of the window.
 	 * @param ypos The initial y-position of the window.
@@ -49,7 +49,8 @@ public:
 	 */
 	void init(const char* title, int xpos, int ypos, int width, int height, bool fullscreen);
 	/**
-	 * @brief Processes SDL events such as keyboard input and window closure.
+	 * @brief Reads GPIO button states from `/dev/buttons`, polls SDL quit events, and forwards
+	 * events to the active scene.
 	 */
 	void handleEvents();
 	/**
@@ -88,6 +89,11 @@ public:
 	 */
 	static bool getPaused();
 
+	/**
+	 * @brief Gets the cached state character for a GPIO button from `/dev/buttons`.
+	 * @param idx Button index in `btn_state` (`0`..`7`).
+	 * @return `'1'` if pressed, `'0'` otherwise.
+	 */
 	static char getBtnState(int idx);
 
 private:

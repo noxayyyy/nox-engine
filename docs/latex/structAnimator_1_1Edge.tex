@@ -1,4 +1,4 @@
-\doxysection{Animator\+::Edge Struct Reference}
+\doxysection{Animator::\+Edge Struct Reference}
 \hypertarget{structAnimator_1_1Edge}{}\label{structAnimator_1_1Edge}\index{Animator::Edge@{Animator::Edge}}
 
 
@@ -7,11 +7,11 @@ Defines a transition edge between two animations in the state machine.
 
 
 
-{\ttfamily \#include $<$Animator.\+h$>$}
+{\ttfamily \+\#include $<$Animator.\+h$>$}
 
 
 
-Collaboration diagram for Animator\+::Edge\+:\nopagebreak
+Collaboration diagram for Animator::\+Edge:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -21,26 +21,28 @@ Collaboration diagram for Animator\+::Edge\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structAnimator_1_1Edge_a51ad0f47db57c06082a3af8569483d75}{Edge}} (std\+::vector$<$ std\+::shared\+\_\+ptr$<$ bool $>$ $>$ \mbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}})
+\doxymbox{\hyperlink{structAnimator_1_1Edge_a51ad0f47db57c06082a3af8569483d75}{Edge}} (std::\+vector$<$ std::\+shared\+\_\+ptr$<$ bool $>$ $>$ \doxymbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}})
 \begin{DoxyCompactList}\small\item\em Constructs an \doxylink{structAnimator_1_1Edge}{Edge} with a set of transition conditions. \end{DoxyCompactList}\item 
-const bool \mbox{\hyperlink{structAnimator_1_1Edge_a58af165137d9797b872f07b80584e907}{can\+Traverse}} () const
+bool \doxymbox{\hyperlink{structAnimator_1_1Edge_a08c4a8beadc129a5461143229b4f4df1}{can\+Traverse}} () const
 \begin{DoxyCompactList}\small\item\em Checks if all conditions for traversing this edge are met. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
-std\+::vector$<$ std\+::shared\+\_\+ptr$<$ bool $>$ $>$ \mbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}}
+std::\+vector$<$ std::\+shared\+\_\+ptr$<$ bool $>$ $>$ \doxymbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}}
 \end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
 Defines a transition edge between two animations in the state machine. 
 
+\label{doc-constructors}
+\Hypertarget{structAnimator_1_1Edge_doc-constructors}
 \doxysubsection{Constructor \& Destructor Documentation}
 \Hypertarget{structAnimator_1_1Edge_a51ad0f47db57c06082a3af8569483d75}\index{Animator::Edge@{Animator::Edge}!Edge@{Edge}}
 \index{Edge@{Edge}!Animator::Edge@{Animator::Edge}}
 \doxysubsubsection{\texorpdfstring{Edge()}{Edge()}}
 {\footnotesize\ttfamily \label{structAnimator_1_1Edge_a51ad0f47db57c06082a3af8569483d75} 
-Animator\+::\+Edge\+::\+Edge (\begin{DoxyParamCaption}\item[{std\+::vector$<$ std\+::shared\+\_\+ptr$<$ bool $>$ $>$}]{conditions}{}\end{DoxyParamCaption})}
+Animator::\+\+Edge::\+\+Edge (\begin{DoxyParamCaption}\item[{std::\+vector$<$ std::\+shared\+\_\+ptr$<$ bool $>$ $>$}]{conditions}{}\end{DoxyParamCaption})}
 
 
 
@@ -48,17 +50,19 @@ Constructs an \doxylink{structAnimator_1_1Edge}{Edge} with a set of transition c
 
 
 \begin{DoxyParams}{Parameters}
-{\em conditions} & A vector of shared pointers to booleans. \\
+{\em \doxylink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}} & A vector of shared pointers to booleans. \\
 \hline
 \end{DoxyParams}
 
 
+\label{doc-func-members}
+\Hypertarget{structAnimator_1_1Edge_doc-func-members}
 \doxysubsection{Member Function Documentation}
-\Hypertarget{structAnimator_1_1Edge_a58af165137d9797b872f07b80584e907}\index{Animator::Edge@{Animator::Edge}!canTraverse@{canTraverse}}
+\Hypertarget{structAnimator_1_1Edge_a08c4a8beadc129a5461143229b4f4df1}\index{Animator::Edge@{Animator::Edge}!canTraverse@{canTraverse}}
 \index{canTraverse@{canTraverse}!Animator::Edge@{Animator::Edge}}
 \doxysubsubsection{\texorpdfstring{canTraverse()}{canTraverse()}}
-{\footnotesize\ttfamily \label{structAnimator_1_1Edge_a58af165137d9797b872f07b80584e907} 
-const bool Animator\+::\+Edge\+::can\+Traverse (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+{\footnotesize\ttfamily \label{structAnimator_1_1Edge_a08c4a8beadc129a5461143229b4f4df1} 
+bool Animator::\+\+Edge::\+can\+Traverse (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
 
 
 
@@ -69,16 +73,18 @@ True if the transition can occur, false otherwise.
 \end{DoxyReturn}
 
 
+\label{doc-variable-members}
+\Hypertarget{structAnimator_1_1Edge_doc-variable-members}
 \doxysubsection{Member Data Documentation}
 \Hypertarget{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}\index{Animator::Edge@{Animator::Edge}!conditions@{conditions}}
 \index{conditions@{conditions}!Animator::Edge@{Animator::Edge}}
 \doxysubsubsection{\texorpdfstring{conditions}{conditions}}
 {\footnotesize\ttfamily \label{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0} 
-std\+::vector$<$std\+::shared\+\_\+ptr$<$bool$>$ $>$ Animator\+::\+Edge\+::conditions}
+std::\+vector$<$std::\+shared\+\_\+ptr$<$bool$>$ $>$ Animator::\+\+Edge::\+conditions}
 
 A list of conditions that must all be true for this edge to be traversed. 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Animator_8h}{Animator.\+h}}\item 
-src/Animator.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Animator_8h}{Animator.\+h}}\item 
+src/\+Animator.\+cpp\end{DoxyCompactItemize}

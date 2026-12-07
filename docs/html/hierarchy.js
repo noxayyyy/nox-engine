@@ -1,17 +1,13 @@
 var hierarchy =
 [
     [ "Animator::Animation", "structAnimator_1_1Animation.html", null ],
+    [ "Animator::AnimFrame", "structAnimator_1_1AnimFrame.html", null ],
     [ "Component", "structComponent.html", [
       [ "Animator", "structAnimator.html", null ],
-      [ "Button", "structButton.html", null ],
       [ "Collider", "structCollider.html", null ],
       [ "Controller", "structController.html", null ],
       [ "MouseTracker", "structMouseTracker.html", null ],
       [ "Sprites", "structSprites.html", null ],
-      [ "Text", "structText.html", [
-        [ "FPS", "structFPS.html", null ],
-        [ "Points", "structPoints.html", null ]
-      ] ],
       [ "Tile", "structTile.html", null ],
       [ "Transform", "structTransform.html", null ]
     ] ],

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['game_2eh_0',['Game.h',['../Game_8h.html',1,'']]]
+  ['mousetracker_2eh_0',['MouseTracker.h',['../MouseTracker_8h.html',1,'']]]
 ];

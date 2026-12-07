@@ -1,15 +1,15 @@
 <map id="Tile" name="Tile">
-<area shape="rect" id="Node000001" title="A component that represents one square in a tilemap." alt="" coords="147,1278,247,1462"/>
-<area shape="rect" id="Node000002" href="$structComponent.html" title="The base class for all components in the ECS." alt="" coords="144,478,266,639"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,654,201,1278,195,1278,201,654"/>
-<area shape="rect" id="Node000004" href="$structTransform.html" title="Stores an entity&#39;s position, velocity, scale, and rotation." alt="" coords="47,850,149,1213"/>
-<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="186,654,142,851,137,850,181,653"/>
-<area shape="rect" id="Node000006" href="$structSprites.html" title="A component that gives an entity a visual representation using a texture." alt="" coords="235,928,426,1134"/>
-<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="233,653,306,928,301,929,227,654"/>
+<area shape="rect" id="Node000001" title="A component that represents one square in a tilemap." alt="" coords="148,1335,248,1519"/>
+<area shape="rect" id="Node000002" href="$structComponent.html" title="The base class for all components in the ECS." alt="" coords="144,486,266,647"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,662,202,1335,196,1335,202,662"/>
+<area shape="rect" id="Node000004" href="$structTransform.html" title="Stores an entity&#39;s position, velocity, scale, and rotation." alt="" coords="33,877,158,1262"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="184,665,140,877,135,876,185,659"/>
+<area shape="rect" id="Node000006" href="$structSprites.html" title="A component that gives an entity a visual representation using an SDL_Surface." alt="" coords="236,966,427,1172"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="230,659,309,966,303,966,228,664"/>
 <area shape="rect" id="Node000003" href="$structEntity.html" title="A general&#45;purpose object in the game world." alt="" coords="148,5,262,301"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="208,300,208,461,202,461,202,300"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="91,1212,102,1253,117,1283,138,1311,134,1314,113,1286,97,1255,86,1213"/>
-<area shape="rect" id="Node000005" href="$structVector2D.html" title="A simple struct for 2D mathematics (points, vectors)." alt="" coords="5,366,119,751"/>
-<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="75,751,81,826,81,833,76,833,75,826,70,751"/>
-<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="292,1135,242,1263,237,1261,287,1133"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="205,298,208,469,202,469,205,303"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="84,1259,99,1310,116,1342,139,1372,134,1372,112,1345,94,1312,83,1264"/>
+<area shape="rect" id="Node000005" href="$structVector2D.html" title="A simple struct for 2D mathematics (points, vectors)." alt="" coords="5,374,119,759"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="71,756,79,852,80,860,75,860,74,853,71,761"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="295,1170,241,1320,236,1318,292,1174"/>
 </map>

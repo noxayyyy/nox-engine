@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['manager_0',['Manager',['../structManager.html',1,'']]],
-  ['mousetracker_1',['MouseTracker',['../structMouseTracker.html',1,'']]]
+  ['texturemanager_0',['TextureManager',['../structTextureManager.html',1,'']]],
+  ['tile_1',['Tile',['../structTile.html',1,'']]],
+  ['transform_2',['Transform',['../structTransform.html',1,'']]]
 ];

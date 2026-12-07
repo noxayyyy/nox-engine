@@ -1,35 +1,35 @@
 \doxysection{Sprites.\+h}
 \hypertarget{Sprites_8h_source}{}\label{Sprites_8h_source}\index{include/Sprites.h@{include/Sprites.h}}
-\mbox{\hyperlink{Sprites_8h}{Go to the documentation of this file.}}
+\doxymbox{\hyperlink{Sprites_8h}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{00001\ }
 \DoxyCodeLine{00005\ }
 \DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
 \DoxyCodeLine{00007\ }
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ECS_8h}{ECS.h}}"{}}}
-\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{TextureManager_8h}{TextureManager.h}}"{}}}
-\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Transform_8h}{Transform.h}}"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{ECS_8h}{ECS.h}}"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{TextureManager_8h}{TextureManager.h}}"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Transform_8h}{Transform.h}}"{}}}
 \DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <SDL2/SDL.h>}}
 \DoxyCodeLine{00012\ }
-\DoxyCodeLine{00018\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structSprites_a90c58c4968e7c990a5accd46b58cefd7}{Sprites}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structComponent}{Component}}\ \{}
-\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{struct\ }Animator;}
-\DoxyCodeLine{00020\ }
-\DoxyCodeLine{00021\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{structSprites_a90c58c4968e7c990a5accd46b58cefd7}{Sprites}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ tex);}
-\DoxyCodeLine{00034\ \ \ \ \ \mbox{\hyperlink{structSprites_ad43a62cd40b3edd7bb1b4a4193ab1dc6}{Sprites}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ tex,\ \textcolor{keywordtype}{int}\ nFrames,\ \textcolor{keywordtype}{int}\ mSpeed,\ \textcolor{keywordtype}{bool}\ loop);}
-\DoxyCodeLine{00035\ \ \ \ \ \mbox{\hyperlink{structSprites_a90c58c4968e7c990a5accd46b58cefd7}{\string~Sprites}}();}
+\DoxyCodeLine{00017\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a}{Sprites}}\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{structComponent}{Component}}\ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{struct\ }Animator;}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \doxymbox{\hyperlink{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a}{Sprites}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ surface\_path);}
+\DoxyCodeLine{00034\ \ \ \ \ \doxymbox{\hyperlink{structSprites_a33a07aa5ee596a324d1ee903d1796a5e}{Sprites}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ surface\_path,\ \textcolor{keywordtype}{int}\ nFrames,\ \textcolor{keywordtype}{int}\ mSpeed,\ \textcolor{keywordtype}{bool}\ loop);}
+\DoxyCodeLine{00035\ \ \ \ \ \doxymbox{\hyperlink{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a}{\string~Sprites}}();}
 \DoxyCodeLine{00036\ }
-\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structSprites_ac4bef9081db1e53ea8e764d4c21239ea}{init}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structSprites_ad357d4d5deb0293597ad6a7953afb434}{update}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structSprites_acf0999cbe0c8a23f168b357cab07b3d4}{draw}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structSprites_a9767aacb914fde74ce286c466dd0345a}{recalcSpriteDimensions}}();}
-\DoxyCodeLine{00054\ }
-\DoxyCodeLine{00055\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00056\ \ \ \ \ \mbox{\hyperlink{structTransform}{Transform}}*\ transform;}
-\DoxyCodeLine{00057\ \ \ \ \ SDL\_Texture*\ texture;}
-\DoxyCodeLine{00058\ \ \ \ \ SDL\_Rect\ srcRect,\ destRect;}
-\DoxyCodeLine{00059\ }
-\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{void}\ setTex(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ tex);}
-\DoxyCodeLine{00065\ \};}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structSprites_ac4bef9081db1e53ea8e764d4c21239ea}{init}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structSprites_ad357d4d5deb0293597ad6a7953afb434}{update}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structSprites_acf0999cbe0c8a23f168b357cab07b3d4}{draw}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structSprites_a9767aacb914fde74ce286c466dd0345a}{recalcSpriteDimensions}}();}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00055\ \ \ \ \ \doxymbox{\hyperlink{structTransform}{Transform}}*\ transform;}
+\DoxyCodeLine{00056\ \ \ \ \ SDL\_Surface*\ surface;}
+\DoxyCodeLine{00057\ \ \ \ \ SDL\_Rect\ srcRect,\ destRect;}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{void}\ setSurface(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ surface\_path);}
+\DoxyCodeLine{00064\ \};}
 
 \end{DoxyCode}

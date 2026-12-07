@@ -1,0 +1,5 @@
+<map id="Animator::draw" name="Animator::draw">
+<area shape="rect" id="Node000001" title="Draws the pre&#45;rotated surface for the current frame and Transform angle." alt="" coords="5,5,127,33"/>
+<area shape="rect" id="Node000002" href="$structTextureManager.html#aeb0bfa19be7f9e5c954622702d733862" title="Blits and scales a portion of a surface onto Game::screen." alt="" coords="175,5,392,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,17,162,19,156,19,127,22"/>
+</map>

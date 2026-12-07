@@ -1,26 +1,26 @@
-\doxysection{include/\+ECS.h File Reference}
+\doxysection{include/\+\+ECS.h File Reference}
 \hypertarget{ECS_8h}{}\label{ECS_8h}\index{include/ECS.h@{include/ECS.h}}
 
 
 Defines the core classes for the Entity-\/\+Component-\/\+System (ECS) architecture.  
 
 
-{\ttfamily \#include "{}Constants.\+h"{}}\newline
-{\ttfamily \#include $<$algorithm$>$}\newline
-{\ttfamily \#include $<$array$>$}\newline
-{\ttfamily \#include $<$bitset$>$}\newline
-{\ttfamily \#include $<$memory$>$}\newline
-{\ttfamily \#include $<$stdexcept$>$}\newline
-{\ttfamily \#include $<$string$>$}\newline
-{\ttfamily \#include $<$vector$>$}\newline
-Include dependency graph for ECS.\+h\+:\nopagebreak
+{\ttfamily \+\#include "{}Constants.\+h"{}}\newline
+{\ttfamily \+\#include $<$algorithm$>$}\newline
+{\ttfamily \+\#include $<$array$>$}\newline
+{\ttfamily \+\#include $<$bitset$>$}\newline
+{\ttfamily \+\#include $<$memory$>$}\newline
+{\ttfamily \+\#include $<$stdexcept$>$}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+Include dependency graph for ECS.\+h:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{ECS_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
+This graph shows which files directly or indirectly include this file:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
@@ -31,36 +31,36 @@ This graph shows which files directly or indirectly include this file\+:
 \doxysubsubsection*{Classes}
 \begin{DoxyCompactItemize}
 \item 
-struct \mbox{\hyperlink{structComponent}{Component}}
+struct \doxymbox{\hyperlink{structComponent}{Component}}
 \begin{DoxyCompactList}\small\item\em The base class for all components in the ECS. \end{DoxyCompactList}\item 
-struct \mbox{\hyperlink{structEntity}{Entity}}
+struct \doxymbox{\hyperlink{structEntity}{Entity}}
 \begin{DoxyCompactList}\small\item\em A general-\/purpose object in the game world. \end{DoxyCompactList}\item 
-struct \mbox{\hyperlink{structManager}{Manager}}
+struct \doxymbox{\hyperlink{structManager}{Manager}}
 \begin{DoxyCompactList}\small\item\em Manages all entities and their groups within the game. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Typedefs}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{ECS_8h_a7b5b328beaf99c4cdb76fc8ce54ce91d}\label{ECS_8h_a7b5b328beaf99c4cdb76fc8ce54ce91d} 
-using {\bfseries Component\+ID} = std\+::size\+\_\+t
+\Hypertarget{ECS_8h_aec815d482bb5cd12ed9fa3d1587b0920}\label{ECS_8h_aec815d482bb5cd12ed9fa3d1587b0920} 
+typedef std::\+size\+\_\+t {\bfseries Component\+ID}
 \item 
-\Hypertarget{ECS_8h_af05108a2e67a61a15c3f17ae813a3756}\label{ECS_8h_af05108a2e67a61a15c3f17ae813a3756} 
-using {\bfseries Group\+ID} = std\+::size\+\_\+t
+\Hypertarget{ECS_8h_a60e3aaaa893030e227a8ccc607d11550}\label{ECS_8h_a60e3aaaa893030e227a8ccc607d11550} 
+typedef std::\+size\+\_\+t {\bfseries Group\+ID}
 \item 
-\Hypertarget{ECS_8h_a3e96c0643a5277139a28fe8168164c93}\label{ECS_8h_a3e96c0643a5277139a28fe8168164c93} 
-using {\bfseries Component\+Bit\+Set} = std\+::bitset$<$\mbox{\hyperlink{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}{MAX\+\_\+\+COMPONENTS}}$>$
+\Hypertarget{ECS_8h_a2814e4bf0a9d424ed8414960bfbd4aa1}\label{ECS_8h_a2814e4bf0a9d424ed8414960bfbd4aa1} 
+typedef std::\+bitset$<$ \doxymbox{\hyperlink{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}{MAX\+\_\+\+COMPONENTS}} $>$ {\bfseries Component\+Bit\+Set}
 \item 
-\Hypertarget{ECS_8h_a98e60333e8d716507315fc4d8a435cfe}\label{ECS_8h_a98e60333e8d716507315fc4d8a435cfe} 
-using {\bfseries Component\+Array} = std\+::array$<$std\+::shared\+\_\+ptr$<$\mbox{\hyperlink{structComponent}{Component}}$>$, \mbox{\hyperlink{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}{MAX\+\_\+\+COMPONENTS}}$>$
+\Hypertarget{ECS_8h_ab7942ee8be3850ca57963addc9727973}\label{ECS_8h_ab7942ee8be3850ca57963addc9727973} 
+typedef std::\+array$<$ std::\+shared\+\_\+ptr$<$ \doxymbox{\hyperlink{structComponent}{Component}} $>$, \doxymbox{\hyperlink{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}{MAX\+\_\+\+COMPONENTS}} $>$ {\bfseries Component\+Array}
 \item 
-\Hypertarget{ECS_8h_a8657c60c9c4988cd80991c6dbe6cfcbf}\label{ECS_8h_a8657c60c9c4988cd80991c6dbe6cfcbf} 
-using {\bfseries Group\+Bit\+Set} = std\+::bitset$<$\mbox{\hyperlink{Constants_8h_ad59744fbb5d5fe498c1422756801fce6}{MAX\+\_\+\+GROUPS}}$>$
+\Hypertarget{ECS_8h_acf26f64d9510f22b24c62dd6e9c02330}\label{ECS_8h_acf26f64d9510f22b24c62dd6e9c02330} 
+typedef std::\+bitset$<$ \doxymbox{\hyperlink{Constants_8h_ad59744fbb5d5fe498c1422756801fce6}{MAX\+\_\+\+GROUPS}} $>$ {\bfseries Group\+Bit\+Set}
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Functions}
 \begin{DoxyCompactItemize}
 \item 
-Component\+ID \mbox{\hyperlink{ECS_8h_a506292c7895583d174f94fd9b1f5b1e3}{get\+New\+Component\+Type\+ID}} ()
+Component\+ID \doxymbox{\hyperlink{ECS_8h_a506292c7895583d174f94fd9b1f5b1e3}{get\+New\+Component\+Type\+ID}} ()
 \begin{DoxyCompactList}\small\item\em Generates a unique ID for a new component type at runtime. \end{DoxyCompactList}\item 
-{\footnotesize template$<$typename T$>$ }\\Component\+ID \mbox{\hyperlink{ECS_8h_a6618a945314f27cb6b96b1a770a33c36}{get\+Component\+Type\+ID}} () noexcept
+{\footnotesize template$<$typename T$>$ }\\Component\+ID \doxymbox{\hyperlink{ECS_8h_a6618a945314f27cb6b96b1a770a33c36}{get\+Component\+Type\+ID}} () noexcept
 \begin{DoxyCompactList}\small\item\em Gets the unique ID for a given component type. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -69,6 +69,8 @@ Defines the core classes for the Entity-\/\+Component-\/\+System (ECS) architect
 
 
 
+\label{doc-func-members}
+\Hypertarget{ECS_8h_doc-func-members}
 \doxysubsection{Function Documentation}
 \Hypertarget{ECS_8h_a6618a945314f27cb6b96b1a770a33c36}\index{ECS.h@{ECS.h}!getComponentTypeID@{getComponentTypeID}}
 \index{getComponentTypeID@{getComponentTypeID}!ECS.h@{ECS.h}}
@@ -89,14 +91,15 @@ Gets the unique ID for a given component type.
 \begin{DoxyReturn}{Returns}
 The unique Component\+ID for type T. 
 \end{DoxyReturn}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{ECS_8h_a6618a945314f27cb6b96b1a770a33c36_cgraph}
 \end{center}
 \end{figure}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -116,7 +119,8 @@ Generates a unique ID for a new component type at runtime.
 \begin{DoxyReturn}{Returns}
 A new Component\+ID. 
 \end{DoxyReturn}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode

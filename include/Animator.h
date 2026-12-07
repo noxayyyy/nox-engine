@@ -13,14 +13,21 @@
 
 /**
  * @brief Manages sprite sheet animations and transitions between them using a state machine.
- * @details This component controls an entity's sprite to play different animation sequences.
- * It uses an adjacency matrix to define transitions (Edges) between animations based on conditions.
+ * @details Pre-computes 4 cardinal rotations per frame as `SDL_Surface`s and uses an adjacency
+ * matrix to define transitions (`Edge`s) between animations based on boolean conditions.
  */
 struct Animator : public Component {
 public:
+	/**
+	 * @brief Holds pre-rotated `SDL_Surface` frames for a single animation across all 4 cardinal
+	 * angles (`DEG_0`, `DEG_90`, `DEG_180`, `DEG_270`).
+	 */
 	struct AnimFrame {
 		std::vector<SDL_Surface*> rot[4];
 
+		/**
+		 * @brief Frees all pre-rotated `SDL_Surface` frames.
+		 */
 		void clean() {
 			for (int i = 0; i < 4; i++) {
 				for (auto* s : rot[i]) {
@@ -39,7 +46,7 @@ public:
 
 		const std::string id; ///< Unique identifier for the animation.
 		int frames;           ///< The number of frames in the sprite sheet.
-		AnimFrame anim_frame; ///< The surface containing the animation frames.
+		AnimFrame anim_frame; ///< Pre-rotated surfaces for each animation frame.
 		int speed;            ///< The delay in milliseconds between frames.
 		bool loop;            ///< Whether the animation should loop upon completion.
 		bool reversible;      ///< If true, the animation plays forwards then backwards.
@@ -53,8 +60,8 @@ public:
 		/**
 		 * @brief Constructs and initializes a complete Animation object.
 		 * @param id The unique identifier for this animation.
-		 * @param frameSize The dimensions (width, height) of a single frame.
-		 * @param texPath The file path to the sprite sheet texture.
+		 * @param rect Dimensions (width, height) and vertical offset of a single frame.
+		 * @param texPath The file path to the horizontal sprite sheet image.
 		 * @param speed The delay in milliseconds between frames.
 		 * @param isLooping Whether the animation should loop.
 		 * @param isReversible Whether the animation should play in reverse after finishing.
@@ -64,6 +71,12 @@ public:
 			int speed = DEFAULT_ANIMATION_SPEED, bool isLooping = true, bool isReversible = false
 		);
 
+		/**
+		 * @brief Slices a sprite sheet into frames and pre-rotates each frame in 4 directions.
+		 * @param path File path to the sprite sheet image.
+		 * @param rect Frame dimensions (`w`, `h`) and vertical source offset (`y`).
+		 * @return An AnimFrame populated with pre-rotated surfaces.
+		 */
 		Animator::AnimFrame LoadFrame(const char* path, SDL_Rect rect);
 
 		~Animation();
@@ -95,7 +108,8 @@ public:
 	~Animator();
 
 	/**
-	 * @brief Initializes the Animator component, acquiring the entity's Sprite component.
+	 * @brief Initializes the Animator component by acquiring the entity's Transform and creating
+	 * the default `ANIM_ENTRY` animation state.
 	 */
 	void init() override;
 	/**
@@ -103,14 +117,14 @@ public:
 	 */
 	void update() override;
 	/**
-	 * @brief Draws the current frame of the active animation.
+	 * @brief Draws the pre-rotated surface for the current frame and Transform angle.
 	 */
 	void draw() override;
 
 	/**
 	 * @brief Adds a new animation state to the animator's state machine.
 	 * @param id The unique identifier for the new animation.
-	 * @param texPath The file path to the sprite sheet texture.
+	 * @param texPath The file path to the sprite sheet image.
 	 * @param speed The delay in milliseconds between frames.
 	 * @param isLooping Whether the animation should loop.
 	 * @param isReversible Whether the animation should play in reverse after finishing.

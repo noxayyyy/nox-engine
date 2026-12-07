@@ -7,11 +7,11 @@ A component that represents one square in a tilemap.
 
 
 
-{\ttfamily \#include $<$Tile.\+h$>$}
+{\ttfamily \+\#include $<$Tile.\+h$>$}
 
 
 
-Inheritance diagram for Tile\+:\nopagebreak
+Inheritance diagram for Tile:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -20,7 +20,8 @@ Inheritance diagram for Tile\+:\nopagebreak
 \end{figure}
 
 
-Collaboration diagram for Tile\+:\nopagebreak
+Collaboration diagram for Tile:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -30,29 +31,29 @@ Collaboration diagram for Tile\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structTile_addab2525260d7755d1dff0b0eac9ae59}{Tile}} (int x, int y, int w, int h, int id)
+\doxymbox{\hyperlink{structTile_addab2525260d7755d1dff0b0eac9ae59}{Tile}} (int x, int y, int w, int h, int id)
 \begin{DoxyCompactList}\small\item\em Constructs a \doxylink{structTile}{Tile}. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structTile_a2d57b6b85f16bb978f2f4f60b265bf9e}{init}} () override
+void \doxymbox{\hyperlink{structTile_a2d57b6b85f16bb978f2f4f60b265bf9e}{init}} () override
 \begin{DoxyCompactList}\small\item\em Initializes the tile by adding \doxylink{structTransform}{Transform} and Sprite components to its entity. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structTile_a2a78af6e82cf111b1d078f8c96a444ab}{resize\+Tile}} (int w, int h, float scale=0.\+64f)
+void \doxymbox{\hyperlink{structTile_a3b14441afb78f900462e8cd5e457d527}{resize\+Tile}} (int w, int h, float scale)
 \begin{DoxyCompactList}\small\item\em Resizes the tile\textquotesingle{}s underlying components. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-virtual void \mbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{update}} ()
+virtual void \doxymbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{update}} ()
 \begin{DoxyCompactList}\small\item\em Called once per frame. Contains the component\textquotesingle{}s main logic. \end{DoxyCompactList}\item 
-virtual void \mbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{reload}} ()
+virtual void \doxymbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{reload}} ()
 \begin{DoxyCompactList}\small\item\em Called to reset the component\textquotesingle{}s state. \end{DoxyCompactList}\item 
-virtual void \mbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
+virtual void \doxymbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
 \begin{DoxyCompactList}\small\item\em Called once per frame after update. Used for rendering. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{structTile_a7ff6df2c4a54a1e5f6a630742f8d4014}\label{structTile_a7ff6df2c4a54a1e5f6a630742f8d4014} 
-\mbox{\hyperlink{structTransform}{Transform}} \texorpdfstring{$\ast$}{*} {\bfseries transform}
+\doxymbox{\hyperlink{structTransform}{Transform}} \texorpdfstring{$\ast$}{*} {\bfseries transform}
 \begin{DoxyCompactList}\small\item\em Pointer to the tile\textquotesingle{}s \doxylink{structTransform}{Transform} component. \end{DoxyCompactList}\item 
 \Hypertarget{structTile_ad17fd46301d8b9de7da563daa3fec696}\label{structTile_ad17fd46301d8b9de7da563daa3fec696} 
-\mbox{\hyperlink{structSprites}{Sprites}} \texorpdfstring{$\ast$}{*} {\bfseries sprite}
+\doxymbox{\hyperlink{structSprites}{Sprites}} \texorpdfstring{$\ast$}{*} {\bfseries sprite}
 \begin{DoxyCompactList}\small\item\em Pointer to the tile\textquotesingle{}s Sprite component. \end{DoxyCompactList}\item 
 \Hypertarget{structTile_a5e5613c963cdbdb8822ec84ecf3a1864}\label{structTile_a5e5613c963cdbdb8822ec84ecf3a1864} 
 SDL\+\_\+\+Rect {\bfseries tile\+Rect}
@@ -62,25 +63,27 @@ int {\bfseries tile\+ID}
 \begin{DoxyCompactList}\small\item\em The identifier for the type of tile (e.\+g., wall, path). \end{DoxyCompactList}\item 
 \Hypertarget{structTile_add000516854959aea1c6554a832646c3}\label{structTile_add000516854959aea1c6554a832646c3} 
 const char \texorpdfstring{$\ast$}{*} {\bfseries path}
-\begin{DoxyCompactList}\small\item\em The file path to the tile\textquotesingle{}s texture. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\begin{DoxyCompactList}\small\item\em The file path to the tile\textquotesingle{}s sprite image. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
+\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
 \begin{DoxyCompactList}\small\item\em Pointer to the entity that owns this component. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
 A component that represents one square in a tilemap. 
 
-This is a convenience component that combines a \doxylink{structTransform}{Transform} and a Sprite and holds data specific to its role in a map, like its ID. 
+This is a convenience component that combines a \doxylink{structTransform}{Transform} and a \doxylink{structSprites}{Sprites} component and holds data specific to its role in a map, like its ID. 
 
+\label{doc-constructors}
+\Hypertarget{structTile_doc-constructors}
 \doxysubsection{Constructor \& Destructor Documentation}
 \Hypertarget{structTile_addab2525260d7755d1dff0b0eac9ae59}\index{Tile@{Tile}!Tile@{Tile}}
 \index{Tile@{Tile}!Tile@{Tile}}
 \doxysubsubsection{\texorpdfstring{Tile()}{Tile()}}
 {\footnotesize\ttfamily \label{structTile_addab2525260d7755d1dff0b0eac9ae59} 
-Tile\+::\+Tile (\begin{DoxyParamCaption}\item[{int}]{x}{, }\item[{int}]{y}{, }\item[{int}]{w}{, }\item[{int}]{h}{, }\item[{int}]{id}{}\end{DoxyParamCaption})}
+Tile::\+\+Tile (\begin{DoxyParamCaption}\item[{int}]{x}{, }\item[{int}]{y}{, }\item[{int}]{w}{, }\item[{int}]{h}{, }\item[{int}]{id}{}\end{DoxyParamCaption})}
 
 
 
@@ -101,12 +104,14 @@ Constructs a \doxylink{structTile}{Tile}.
 \end{DoxyParams}
 
 
+\label{doc-func-members}
+\Hypertarget{structTile_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structTile_a2d57b6b85f16bb978f2f4f60b265bf9e}\index{Tile@{Tile}!init@{init}}
 \index{init@{init}!Tile@{Tile}}
 \doxysubsubsection{\texorpdfstring{init()}{init()}}
 {\footnotesize\ttfamily \label{structTile_a2d57b6b85f16bb978f2f4f60b265bf9e} 
-void Tile\+::init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Tile::\+init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -114,13 +119,13 @@ Initializes the tile by adding \doxylink{structTransform}{Transform} and Sprite 
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
 
-\Hypertarget{structTile_a2a78af6e82cf111b1d078f8c96a444ab}\index{Tile@{Tile}!resizeTile@{resizeTile}}
+\Hypertarget{structTile_a3b14441afb78f900462e8cd5e457d527}\index{Tile@{Tile}!resizeTile@{resizeTile}}
 \index{resizeTile@{resizeTile}!Tile@{Tile}}
 \doxysubsubsection{\texorpdfstring{resizeTile()}{resizeTile()}}
-{\footnotesize\ttfamily \label{structTile_a2a78af6e82cf111b1d078f8c96a444ab} 
-void Tile\+::resize\+Tile (\begin{DoxyParamCaption}\item[{int}]{w}{, }\item[{int}]{h}{, }\item[{float}]{scale}{ = {\ttfamily 0.64f}}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structTile_a3b14441afb78f900462e8cd5e457d527} 
+void Tile::\+resize\+Tile (\begin{DoxyParamCaption}\item[{int}]{w}{, }\item[{int}]{h}{, }\item[{float}]{scale}{}\end{DoxyParamCaption})}
 
 
 
@@ -137,7 +142,7 @@ Resizes the tile\textquotesingle{}s underlying components.
 \end{DoxyParams}
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Tile_8h}{Tile.\+h}}\item 
-src/Tile.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Tile_8h}{Tile.\+h}}\item 
+src/\+Tile.\+cpp\end{DoxyCompactItemize}

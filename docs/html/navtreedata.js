@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "Nox Engine", "index.html", [
-    [ "nox-engine", "index.html", null ],
+    [ "Nox Engine (<span class=\"tt\">mini6410</span> branch)", "index.html", "index" ],
     [ "Classes", "annotated.html", [
       [ "Class List", "annotated.html", "annotated_dup" ],
       [ "Class Index", "classes.html", null ],
@@ -51,9 +51,9 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"Animator_8h.html",
-"structVector2D.html#a3365fdbe09c701b88caac54ef64dc7f2"
+"Animator_8h.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
 var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

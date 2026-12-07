@@ -1,38 +1,31 @@
 \doxysection{Controller.\+h}
 \hypertarget{Controller_8h_source}{}\label{Controller_8h_source}\index{include/Controller.h@{include/Controller.h}}
-\mbox{\hyperlink{Controller_8h}{Go to the documentation of this file.}}
+\doxymbox{\hyperlink{Controller_8h}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{00001\ }
 \DoxyCodeLine{00005\ }
 \DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
 \DoxyCodeLine{00007\ }
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Collider_8h}{Collider.h}}"{}}}
-\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ECS_8h}{ECS.h}}"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Collider_8h}{Collider.h}}"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{ECS_8h}{ECS.h}}"{}}}
 \DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <csignal>}}
-\DoxyCodeLine{00011\ }
-\DoxyCodeLine{00016\ \textcolor{keyword}{struct\ }Controller\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structComponent}{Component}}\ \{}
-\DoxyCodeLine{00017\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00018\ \ \ \ \ Controller();}
-\DoxyCodeLine{00019\ \ \ \ \ \string~Controller();}
-\DoxyCodeLine{00020\ }
-\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structController_afd3de74c4b224affca8fb73bc75374a9}{init}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structController_a5a7be803734580a81e16cf0fe3a47e54}{updateKeyDown}}(SDL\_Keycode\ key);}
-\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structController_af7e5d63f1095f76c5c5deac68a42dbd3}{updateKeyUp}}(SDL\_Keycode\ key);}
-\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structController_a612e598a359e9327b6bb625c7b377ee7}{update}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structController_a66dcd5056f1c90515405d4a77f86dd67}{reload}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00043\ }
-\DoxyCodeLine{00044\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{structVector2D}{Vector2D}}\ lastVel;}
-\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{int}\ lastAngle;}
-\DoxyCodeLine{00047\ \ \ \ \ \mbox{\hyperlink{structTransform}{Transform}}*\ transform;}
-\DoxyCodeLine{00048\ \ \ \ \ \mbox{\hyperlink{structCollider}{Collider}}*\ collider;}
-\DoxyCodeLine{00049\ }
-\DoxyCodeLine{00050\ \ \ \ \ std::unordered\_map<SDL\_Keycode,\ bool>\ KEY\_STATES\ \{}
-\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \{\ SDLK\_w,\ \textcolor{keyword}{false}\ \},}
-\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \{\ SDLK\_s,\ \textcolor{keyword}{false}\ \},}
-\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \{\ SDLK\_a,\ \textcolor{keyword}{false}\ \},}
-\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \{\ SDLK\_d,\ \textcolor{keyword}{false}\ \},}
-\DoxyCodeLine{00055\ \ \ \ \ \};}
-\DoxyCodeLine{00056\ \};}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <cstdio>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <unordered\_map>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{struct\ }Controller\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{structComponent}{Component}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00021\ \ \ \ \ Controller();}
+\DoxyCodeLine{00022\ \ \ \ \ \string~Controller();}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structController_afd3de74c4b224affca8fb73bc75374a9}{init}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structController_a612e598a359e9327b6bb625c7b377ee7}{update}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structController_a66dcd5056f1c90515405d4a77f86dd67}{reload}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00038\ \ \ \ \ \doxymbox{\hyperlink{structVector2D}{Vector2D}}\ lastVel;}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{int}\ lastAngle;}
+\DoxyCodeLine{00040\ \ \ \ \ \doxymbox{\hyperlink{structTransform}{Transform}}*\ transform;}
+\DoxyCodeLine{00041\ \ \ \ \ \doxymbox{\hyperlink{structCollider}{Collider}}*\ collider;}
+\DoxyCodeLine{00042\ \};}
 
 \end{DoxyCode}

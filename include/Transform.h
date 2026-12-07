@@ -48,7 +48,7 @@ struct Transform : public Component {
 
 	/**
 	 * @brief Rotates the transform by a predefined amount.
-	 * @param rotation The rotation to apply (NINETY or ONE_EIGHTY).
+	 * @param rotation The rotation to apply (`DEG_90` or `DEG_180`).
 	 * @param anticlockwise If true, rotates counter-clockwise.
 	 */
 	void rotate(Rotation rotation, bool anticlockwise);
@@ -58,5 +58,12 @@ struct Transform : public Component {
 	 */
 	void setAngle(double angle);
 
+	/**
+	 * @brief Creates a new 16-bit `SDL_Surface` rotated by 0, 90, 180, or 270 degrees, preserving
+	 * any source colorkey.
+	 * @param surface Source 16-bit surface to rotate.
+	 * @param rot Cardinal rotation enum (`DEG_0`, `DEG_90`, `DEG_180`, `DEG_270`).
+	 * @return Newly allocated rotated `SDL_Surface`, or nullptr on failure.
+	 */
 	static SDL_Surface* rotateSurface(SDL_Surface* surface, Rotation rot);
 };

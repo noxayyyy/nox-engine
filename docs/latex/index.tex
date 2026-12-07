@@ -1,7 +1,57 @@
-\chapter{nox-\/engine}
-\hypertarget{index}{}\label{index}\index{nox-\/engine@{nox-\/engine}}
+\chapter{Nox Engine ({\ttfamily mini6410} branch) }
+\hypertarget{index}{}\label{index}\index{Nox Engine ($<$tt$>$mini6410$<$/tt$>$ branch)@{Nox Engine ($<$tt$>$mini6410$<$/tt$>$ branch)}}
 \label{index_md_README}%
 \Hypertarget{index_md_README}%
 
 
-My CS100 Project 
+A lightweight, Entity-\/\+Component-\/\+System (ECS) based 2D game engine built with C++ and SDL2.
+
+Nox Engine is designed to be modular and easy to drop into projects as a Git submodule, compiling into a static library ({\ttfamily libnox\+\_\+engine.\+a}). This {\ttfamily mini6410} branch is adapted for embedded Linux targets (Friendly\+ARM Mini6410, {\ttfamily 480x272} framebuffer/\+\+Direct\+FB) using software {\ttfamily SDL\+\_\+\+Surface} blitting and GPIO button input.\hypertarget{index_autotoc_md1}{}\doxysection{\texorpdfstring{✨ Features}{✨ Features}}\label{index_autotoc_md1}
+
+\begin{DoxyItemize}
+\item {\bfseries{Core ECS Architecture:\+}} Entity-\/\+Component-\/\+System ({\ttfamily \doxylink{structManager}{Manager}}, {\ttfamily \doxylink{structEntity}{Entity}}, {\ttfamily \doxylink{structComponent}{Component}}) with bitset component lookup and entity grouping.
+\item {\bfseries{\doxylink{structScene}{Scene} Management:\+}} Layered scene system ({\ttfamily \doxylink{structScene}{Scene}}, {\ttfamily \doxylink{structSceneManager}{Scene\+Manager}}) supporting overlay panels and input locking.
+\item {\bfseries{Software Surface Rendering:\+}} {\ttfamily RGB565} {\ttfamily SDL\+\_\+\+Surface} loading with magenta ({\ttfamily 0x\+FF00\+FF}) colorkeying and {\ttfamily SDL\+\_\+\+Blit\+Surface} /\+ {\ttfamily SDL\+\_\+\+Blit\+Scaled} drawing.
+\item {\bfseries{Pre-\/\+Rotated State-\/\+Machine \doxylink{structAnimator}{Animator}:\+}} {\ttfamily \doxylink{structAnimator}{Animator}} slices sprite sheets into 4 pre-\/computed cardinal orientations ({\ttfamily 0°}, {\ttfamily 90°}, {\ttfamily 180°}, {\ttfamily 270°}) and transitions across conditional edges.
+\item {\bfseries{Collision Detection:\+}} AABB collision detection ({\ttfamily \doxylink{structCollider}{Collider}}) with trigger volumes, static flags, and velocity-\/offset lookahead.
+\item {\bfseries{Input Handling:\+}} Non-\/blocking {\ttfamily /\+dev/\+buttons} GPIO controller ({\ttfamily \doxylink{structController}{Controller}}) and {\ttfamily \doxylink{structMouseTracker}{Mouse\+Tracker}} component. {\itshape (UI button/\+text/\+counter components and {\ttfamily SDL\+\_\+ttf}/\+{\ttfamily SDL\+\_\+mixer} are disabled on this branch.)}
+\end{DoxyItemize}\hypertarget{index_autotoc_md2}{}\doxysection{\texorpdfstring{🛠️ Prerequisites}{🛠️ Prerequisites}}\label{index_autotoc_md2}
+To build the engine, you need {\ttfamily g++} (supporting {\ttfamily -\/std=c++0x}), {\ttfamily make}, {\ttfamily ar}, and the SDL2 + SDL2\+\_\+image development libraries.
+
+{\bfseries{Ubuntu/\+\+Debian:\+}} 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{sudo\ apt-\/get\ install\ g++\ make\ libsdl2-\/dev\ libsdl2-\/image-\/dev}
+
+\end{DoxyCode}
+ {\bfseries{mac\+OS (Homebrew):\+}} 
+\begin{DoxyCode}{0}
+\DoxyCodeLine{brew\ install\ sdl2\ sdl2\_image}
+
+\end{DoxyCode}
+\hypertarget{index_autotoc_md3}{}\doxysection{\texorpdfstring{🏗️ Building the Engine}{🏗️ Building the Engine}}\label{index_autotoc_md3}
+The Engine is typically built automatically by the parent project\textquotesingle{}s Makefile, but you can build it standalone to generate the static library:\+
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\#\ Clone\ the\ repository}
+\DoxyCodeLine{git\ clone\ -\/b\ mini6410\ https://github.com/noxayyyy/nox-\/engine.git}
+\DoxyCodeLine{cd\ nox-\/engine}
+\DoxyCodeLine{}
+\DoxyCodeLine{\#\ Compile\ the\ static\ library\ (libnox\_engine.a)}
+\DoxyCodeLine{make}
+\DoxyCodeLine{}
+\DoxyCodeLine{\#\ Clean\ build\ files}
+\DoxyCodeLine{make\ clean}
+
+\end{DoxyCode}
+\hypertarget{index_autotoc_md4}{}\doxysection{\texorpdfstring{📚 Documentation}{📚 Documentation}}\label{index_autotoc_md4}
+The engine uses Doxygen for automated documentation.
+
+{\bfseries{\href{https://noxayyyy.github.io/nox-engine/}{\texttt{View the Live API Documentation ({\ttfamily main} branch)}}}}
+
+To generate the documentation locally:\+
+\begin{DoxyEnumerate}
+\item Ensure Doxygen and Graphviz are installed.
+\item Run {\ttfamily doxygen Doxyfile} in the {\ttfamily engine/\+} directory.
+\item Open {\ttfamily docs/\+html/\+index.\+html} in your web browser. 
+\end{DoxyEnumerate}

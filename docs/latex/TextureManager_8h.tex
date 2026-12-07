@@ -1,35 +1,35 @@
-\doxysection{include/\+Texture\+Manager.h File Reference}
+\doxysection{include/\+\+Texture\+Manager.h File Reference}
 \hypertarget{TextureManager_8h}{}\label{TextureManager_8h}\index{include/TextureManager.h@{include/TextureManager.h}}
 
 
-A static utility class for loading and drawing textures.  
+A static utility class for loading and blitting SDL software surfaces.  
 
 
-{\ttfamily \#include "{}Game.\+h"{}}\newline
-{\ttfamily \#include $<$SDL2/\+SDL\+\_\+render.\+h$>$}\newline
-{\ttfamily \#include $<$SDL2/\+SDL\+\_\+ttf.\+h$>$}\newline
-Include dependency graph for Texture\+Manager.\+h\+:\nopagebreak
+{\ttfamily \+\#include "{}Game.\+h"{}}\newline
+{\ttfamily \+\#include $<$SDL2/\+\+SDL\+\_\+render.\+h$>$}\newline
+Include dependency graph for Texture\+Manager.\+h:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{TextureManager_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
+This graph shows which files directly or indirectly include this file:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=350pt]{TextureManager_8h__dep__incl}
+\includegraphics[width=325pt]{TextureManager_8h__dep__incl}
 \end{center}
 \end{figure}
 \doxysubsubsection*{Classes}
 \begin{DoxyCompactItemize}
 \item 
-struct \mbox{\hyperlink{structTextureManager}{Texture\+Manager}}
-\begin{DoxyCompactList}\small\item\em Provides a centralized, static interface for all texture-\/related operations. \end{DoxyCompactList}\end{DoxyCompactItemize}
+struct \doxymbox{\hyperlink{structTextureManager}{Texture\+Manager}}
+\begin{DoxyCompactList}\small\item\em Provides a centralized, static interface for all surface-\/based rendering operations. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-A static utility class for loading and drawing textures. 
+A static utility class for loading and blitting SDL software surfaces. 
 

@@ -1,3 +1,5 @@
 <map id="Animator::Animation" name="Animator::Animation">
-<area shape="rect" id="Node000001" title="Represents a single, self&#45;contained animation sequence." alt="" coords="5,5,151,256"/>
+<area shape="rect" id="Node000001" title="Represents a single, self&#45;contained animation sequence." alt="" coords="9,151,155,402"/>
+<area shape="rect" id="Node000002" href="$structAnimator_1_1AnimFrame.html" title="Holds pre&#45;rotated SDL_Surface frames for a single animation across all 4 cardinal angles (DEG_0,..." alt="" coords="5,5,159,78"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="83,75,85,134,80,134,82,80"/>
 </map>

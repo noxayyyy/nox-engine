@@ -1,24 +1,21 @@
 \doxysection{Class List}
-Here are the classes, structs, unions and interfaces with brief descriptions\+:\begin{DoxyCompactList}
-\item\contentsline{section}{\mbox{\hyperlink{structAnimator_1_1Animation}{Animator\+::\+Animation}} \\*Represents a single, self-\/contained animation sequence }{\pageref{structAnimator_1_1Animation}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structAnimator}{Animator}} \\*Manages sprite sheet animations and transitions between them using a state machine }{\pageref{structAnimator}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structButton}{Button}} \\*A UI component that can be clicked to trigger a callback function }{\pageref{structButton}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structCollider}{Collider}} \\*Provides an entity with a physical bounding box for collision detection }{\pageref{structCollider}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structComponent}{Component}} \\*The base class for all components in the ECS }{\pageref{structComponent}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structController}{Controller}} \\*Translates keyboard input (WASD) into entity movement }{\pageref{structController}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structAnimator_1_1Edge}{Animator\+::\+Edge}} \\*Defines a transition edge between two animations in the state machine }{\pageref{structAnimator_1_1Edge}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structEntity}{Entity}} \\*A general-\/purpose object in the game world }{\pageref{structEntity}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structFPS}{FPS}} \\*A \doxylink{structText}{Text} component that automatically calculates and displays the current \doxylink{structFPS}{FPS} }{\pageref{structFPS}}{}
-\item\contentsline{section}{\mbox{\hyperlink{classGame}{Game}} \\*The central class responsible for the game loop, window creation, and event handling }{\pageref{classGame}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structManager}{Manager}} \\*Manages all entities and their groups within the game }{\pageref{structManager}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structMouseTracker}{Mouse\+Tracker}} \\*A component attached to an entity that follows the mouse cursor }{\pageref{structMouseTracker}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structPoints}{Points}} \\*A \doxylink{structText}{Text} component that displays a score or point value }{\pageref{structPoints}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structScene}{Scene}} \\*An abstract class representing a distinct part of the game, like a main menu or a level }{\pageref{structScene}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structSceneManager}{Scene\+Manager}} \\*Manages the lifecycle of all scenes in the game }{\pageref{structSceneManager}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structSprites}{Sprites}} \\*A component that gives an entity a visual representation using a texture }{\pageref{structSprites}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structText}{Text}} \\*A component that renders a string of text on the screen }{\pageref{structText}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structTextureManager}{Texture\+Manager}} \\*Provides a centralized, static interface for all texture-\/related operations }{\pageref{structTextureManager}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structTile}{Tile}} \\*A component that represents one square in a tilemap }{\pageref{structTile}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structTransform}{Transform}} \\*Stores an entity\textquotesingle{}s position, velocity, scale, and rotation }{\pageref{structTransform}}{}
-\item\contentsline{section}{\mbox{\hyperlink{structVector2D}{Vector2D}} \\*A simple struct for 2D mathematics (points, vectors) }{\pageref{structVector2D}}{}
+Here are the classes, structs, unions and interfaces with brief descriptions:\+\begin{DoxyCompactList}
+\item\contentsline{section}{\doxymbox{\hyperlink{structAnimator_1_1Animation}{Animator::\+\+Animation}} \\*Represents a single, self-\/contained animation sequence }{\pageref{structAnimator_1_1Animation}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structAnimator}{Animator}} \\*Manages sprite sheet animations and transitions between them using a state machine }{\pageref{structAnimator}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{Animator::\+\+Anim\+Frame}} \\*Holds pre-\/rotated {\ttfamily SDL\+\_\+\+Surface} frames for a single animation across all 4 cardinal angles ({\ttfamily DEG\+\_\+0}, {\ttfamily DEG\+\_\+90}, {\ttfamily DEG\+\_\+180}, {\ttfamily DEG\+\_\+270}) }{\pageref{structAnimator_1_1AnimFrame}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structCollider}{Collider}} \\*Provides an entity with a physical bounding box for collision detection }{\pageref{structCollider}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structComponent}{Component}} \\*The base class for all components in the ECS }{\pageref{structComponent}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structController}{Controller}} \\*Translates {\ttfamily /\+dev/\+buttons} GPIO input (buttons 2-\/5) into cardinal entity movement }{\pageref{structController}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structAnimator_1_1Edge}{Animator::\+\+Edge}} \\*Defines a transition edge between two animations in the state machine }{\pageref{structAnimator_1_1Edge}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structEntity}{Entity}} \\*A general-\/purpose object in the game world }{\pageref{structEntity}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{classGame}{Game}} \\*The central class responsible for the game loop, window creation, and event handling }{\pageref{classGame}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structManager}{Manager}} \\*Manages all entities and their groups within the game }{\pageref{structManager}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structMouseTracker}{Mouse\+Tracker}} \\*A component attached to an entity that follows the mouse cursor }{\pageref{structMouseTracker}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structScene}{Scene}} \\*An abstract class representing a distinct part of the game, like a main menu or a level }{\pageref{structScene}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structSceneManager}{Scene\+Manager}} \\*Manages the lifecycle of all scenes in the game }{\pageref{structSceneManager}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structSprites}{Sprites}} \\*A component that gives an entity a visual representation using an {\ttfamily SDL\+\_\+\+Surface} }{\pageref{structSprites}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structTextureManager}{Texture\+Manager}} \\*Provides a centralized, static interface for all surface-\/based rendering operations }{\pageref{structTextureManager}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structTile}{Tile}} \\*A component that represents one square in a tilemap }{\pageref{structTile}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structTransform}{Transform}} \\*Stores an entity\textquotesingle{}s position, velocity, scale, and rotation }{\pageref{structTransform}}{}
+\item\contentsline{section}{\doxymbox{\hyperlink{structVector2D}{Vector2D}} \\*A simple struct for 2D mathematics (points, vectors) }{\pageref{structVector2D}}{}
 \end{DoxyCompactList}

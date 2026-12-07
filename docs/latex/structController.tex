@@ -2,25 +2,27 @@
 \hypertarget{structController}{}\label{structController}\index{Controller@{Controller}}
 
 
-Translates keyboard input (WASD) into entity movement.  
+Translates {\ttfamily /\+dev/\+buttons} GPIO input (buttons 2-\/5) into cardinal entity movement.  
 
 
 
 
-{\ttfamily \#include $<$Controller.\+h$>$}
+{\ttfamily \+\#include $<$Controller.\+h$>$}
 
 
 
-Inheritance diagram for Controller\+:\nopagebreak
+Inheritance diagram for Controller:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=187pt]{structController__inherit__graph}
+\includegraphics[width=172pt]{structController__inherit__graph}
 \end{center}
 \end{figure}
 
 
-Collaboration diagram for Controller\+:\nopagebreak
+Collaboration diagram for Controller:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -30,40 +32,38 @@ Collaboration diagram for Controller\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-void \mbox{\hyperlink{structController_afd3de74c4b224affca8fb73bc75374a9}{init}} () override
+void \doxymbox{\hyperlink{structController_afd3de74c4b224affca8fb73bc75374a9}{init}} () override
 \begin{DoxyCompactList}\small\item\em Initializes the controller, grabbing the entity\textquotesingle{}s \doxylink{structTransform}{Transform} and \doxylink{structCollider}{Collider}. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structController_a5a7be803734580a81e16cf0fe3a47e54}{update\+Key\+Down}} (SDL\+\_\+\+Keycode key)
-\begin{DoxyCompactList}\small\item\em Updates the state when a key is pressed down. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structController_af7e5d63f1095f76c5c5deac68a42dbd3}{update\+Key\+Up}} (SDL\+\_\+\+Keycode key)
-\begin{DoxyCompactList}\small\item\em Updates the state when a key is released. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structController_a612e598a359e9327b6bb625c7b377ee7}{update}} () override
-\begin{DoxyCompactList}\small\item\em Calculates and applies velocity to the \doxylink{structTransform}{Transform} based on current key states. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structController_a66dcd5056f1c90515405d4a77f86dd67}{reload}} () override
+void \doxymbox{\hyperlink{structController_a612e598a359e9327b6bb625c7b377ee7}{update}} () override
+\begin{DoxyCompactList}\small\item\em Applies cardinal velocity and angle to \doxylink{structTransform}{Transform} based on {\ttfamily \doxylink{classGame_abd27bde0a23e3c02ade9602402a39ba0}{Game::\+get\+Btn\+State}(2..5)}. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{structController_a66dcd5056f1c90515405d4a77f86dd67}{reload}} () override
 \begin{DoxyCompactList}\small\item\em Resets the controller\textquotesingle{}s state. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-virtual void \mbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
+virtual void \doxymbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
 \begin{DoxyCompactList}\small\item\em Called once per frame after update. Used for rendering. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Additional Inherited Members}
-\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
+\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
 \begin{DoxyCompactList}\small\item\em Pointer to the entity that owns this component. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-Translates keyboard input (WASD) into entity movement. 
+Translates {\ttfamily /\+dev/\+buttons} GPIO input (buttons 2-\/5) into cardinal entity movement. 
 
-Reads keyboard state changes and updates the entity\textquotesingle{}s \doxylink{structTransform}{Transform} component\textquotesingle{}s velocity. 
+Reads cached button states from {\ttfamily \doxylink{classGame_abd27bde0a23e3c02ade9602402a39ba0}{Game::\+get\+Btn\+State()}} and updates the entity\textquotesingle{}s \doxylink{structTransform}{Transform} velocity and angle, reverting if the new direction collides with a wall. 
 
+\label{doc-func-members}
+\Hypertarget{structController_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structController_afd3de74c4b224affca8fb73bc75374a9}\index{Controller@{Controller}!init@{init}}
 \index{init@{init}!Controller@{Controller}}
 \doxysubsubsection{\texorpdfstring{init()}{init()}}
 {\footnotesize\ttfamily \label{structController_afd3de74c4b224affca8fb73bc75374a9} 
-void Controller\+::init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Controller::\+init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -71,13 +71,13 @@ Initializes the controller, grabbing the entity\textquotesingle{}s \doxylink{str
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
 
 \Hypertarget{structController_a66dcd5056f1c90515405d4a77f86dd67}\index{Controller@{Controller}!reload@{reload}}
 \index{reload@{reload}!Controller@{Controller}}
 \doxysubsubsection{\texorpdfstring{reload()}{reload()}}
 {\footnotesize\ttfamily \label{structController_a66dcd5056f1c90515405d4a77f86dd67} 
-void Controller\+::reload (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Controller::\+reload (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -85,62 +85,33 @@ Resets the controller\textquotesingle{}s state.
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{Component}}.
 
 \Hypertarget{structController_a612e598a359e9327b6bb625c7b377ee7}\index{Controller@{Controller}!update@{update}}
 \index{update@{update}!Controller@{Controller}}
 \doxysubsubsection{\texorpdfstring{update()}{update()}}
 {\footnotesize\ttfamily \label{structController_a612e598a359e9327b6bb625c7b377ee7} 
-void Controller\+::update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Controller::\+update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
-Calculates and applies velocity to the \doxylink{structTransform}{Transform} based on current key states. 
+Applies cardinal velocity and angle to \doxylink{structTransform}{Transform} based on {\ttfamily \doxylink{classGame_abd27bde0a23e3c02ade9602402a39ba0}{Game::\+get\+Btn\+State}(2..5)}. 
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
 
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=321pt]{structController_a612e598a359e9327b6bb625c7b377ee7_cgraph}
+\includegraphics[width=329pt]{structController_a612e598a359e9327b6bb625c7b377ee7_cgraph}
 \end{center}
 \end{figure}
-\Hypertarget{structController_a5a7be803734580a81e16cf0fe3a47e54}\index{Controller@{Controller}!updateKeyDown@{updateKeyDown}}
-\index{updateKeyDown@{updateKeyDown}!Controller@{Controller}}
-\doxysubsubsection{\texorpdfstring{updateKeyDown()}{updateKeyDown()}}
-{\footnotesize\ttfamily \label{structController_a5a7be803734580a81e16cf0fe3a47e54} 
-void Controller\+::update\+Key\+Down (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Keycode}]{key}{}\end{DoxyParamCaption})}
 
 
-
-Updates the state when a key is pressed down. 
-
-
-\begin{DoxyParams}{Parameters}
-{\em key} & The SDL\+\_\+\+Keycode of the pressed key. \\
-\hline
-\end{DoxyParams}
-\Hypertarget{structController_af7e5d63f1095f76c5c5deac68a42dbd3}\index{Controller@{Controller}!updateKeyUp@{updateKeyUp}}
-\index{updateKeyUp@{updateKeyUp}!Controller@{Controller}}
-\doxysubsubsection{\texorpdfstring{updateKeyUp()}{updateKeyUp()}}
-{\footnotesize\ttfamily \label{structController_af7e5d63f1095f76c5c5deac68a42dbd3} 
-void Controller\+::update\+Key\+Up (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Keycode}]{key}{}\end{DoxyParamCaption})}
-
-
-
-Updates the state when a key is released. 
-
-
-\begin{DoxyParams}{Parameters}
-{\em key} & The SDL\+\_\+\+Keycode of the released key. \\
-\hline
-\end{DoxyParams}
-
-
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Controller_8h}{Controller.\+h}}\item 
-src/Controller.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Controller_8h}{Controller.\+h}}\item 
+src/\+Controller.\+cpp\end{DoxyCompactItemize}

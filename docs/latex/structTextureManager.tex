@@ -2,16 +2,17 @@
 \hypertarget{structTextureManager}{}\label{structTextureManager}\index{TextureManager@{TextureManager}}
 
 
-Provides a centralized, static interface for all texture-\/related operations.  
+Provides a centralized, static interface for all surface-\/based rendering operations.  
 
 
 
 
-{\ttfamily \#include $<$Texture\+Manager.\+h$>$}
+{\ttfamily \+\#include $<$Texture\+Manager.\+h$>$}
 
 
 
-Collaboration diagram for Texture\+Manager\+:\nopagebreak
+Collaboration diagram for Texture\+Manager:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -21,111 +22,106 @@ Collaboration diagram for Texture\+Manager\+:\nopagebreak
 \doxysubsubsection*{Static Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-static SDL\+\_\+\+Point \mbox{\hyperlink{structTextureManager_affabc7a219da0e5c10988c64f9a97466}{Get\+Size\+Of\+Surface}} (const char \texorpdfstring{$\ast$}{*}file\+Name)
-\begin{DoxyCompactList}\small\item\em Gets the dimensions of an image file without loading the full texture. \end{DoxyCompactList}\item 
-static SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597}{Load\+Texture}} (const char \texorpdfstring{$\ast$}{*}file\+Name)
-\begin{DoxyCompactList}\small\item\em Loads a texture from an image file. \end{DoxyCompactList}\item 
-static SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{structTextureManager_af0ef10e05ccd7d1cffd18eef53295a2d}{Load\+Texture}} (const SDL\+\_\+\+Colour colour, const char \texorpdfstring{$\ast$}{*}text)
-\begin{DoxyCompactList}\small\item\em Creates a texture by rendering text. \end{DoxyCompactList}\item 
-static SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{structTextureManager_ae93507f1515dbfa355cc2b6d8980ad32}{Load\+Texture}} (SDL\+\_\+\+Rect \&rect, SDL\+\_\+\+Colour colour)
-\begin{DoxyCompactList}\small\item\em Creates a solid-\/color rectangular texture. \end{DoxyCompactList}\item 
-static void \mbox{\hyperlink{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8}{Draw\+Texture}} (SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}tex, SDL\+\_\+\+Rect \&src, SDL\+\_\+\+Rect \&dest)
-\begin{DoxyCompactList}\small\item\em Draws a portion of a texture. \end{DoxyCompactList}\item 
-static void \mbox{\hyperlink{structTextureManager_a7023e6a32143039536b93f4d2f4c20a9}{Draw\+Texture}} (SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}tex, SDL\+\_\+\+Rect \&dest)
-\begin{DoxyCompactList}\small\item\em Draws an entire texture to a destination rectangle. \end{DoxyCompactList}\item 
-static void \mbox{\hyperlink{structTextureManager_aef20b2103e28306a714abf1161d41174}{Draw\+Texture}} (SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}tex, SDL\+\_\+\+Rect \&src, SDL\+\_\+\+Rect \&dest, const double angle)
-\begin{DoxyCompactList}\small\item\em Draws a portion of a texture with rotation. \end{DoxyCompactList}\item 
-static void \mbox{\hyperlink{structTextureManager_a0a7be48af9b877305284415aea6ec09f}{Draw\+Texture}} (SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}tex, SDL\+\_\+\+Rect \&dest, const double angle)
-\begin{DoxyCompactList}\small\item\em Draws an entire texture with rotation. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsubsection*{Static Public Attributes}
-\begin{DoxyCompactItemize}
-\item 
-\Hypertarget{structTextureManager_a5cb81454baf19b530a84c08ddb2e3024}\label{structTextureManager_a5cb81454baf19b530a84c08ddb2e3024} 
-static TTF\+\_\+\+Font \texorpdfstring{$\ast$}{*} {\bfseries font}
-\begin{DoxyCompactList}\small\item\em The global font used for text rendering. \end{DoxyCompactList}\end{DoxyCompactItemize}
+static SDL\+\_\+\+Point \doxymbox{\hyperlink{structTextureManager_affabc7a219da0e5c10988c64f9a97466}{Get\+Size\+Of\+Surface}} (const char \texorpdfstring{$\ast$}{*}file\+Name)
+\begin{DoxyCompactList}\small\item\em Gets the dimensions of an image file by temporarily loading its surface. \end{DoxyCompactList}\item 
+static SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{structTextureManager_a621ffe60e343035b7385fe67b50d2e36}{Load\+Surface}} (const char \texorpdfstring{$\ast$}{*}file\+Name)
+\begin{DoxyCompactList}\small\item\em Loads an image into an {\ttfamily RGB565} {\ttfamily SDL\+\_\+\+Surface} with magenta colorkey transparency. \end{DoxyCompactList}\item 
+static SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{structTextureManager_a92df7d56de44c1afcd8b9bdc5b7958f0}{Load\+Surface}} (SDL\+\_\+\+Rect \&rect, SDL\+\_\+\+Colour colour)
+\begin{DoxyCompactList}\small\item\em Creates a solid-\/color rectangular {\ttfamily RGB565} surface. \end{DoxyCompactList}\item 
+static void \doxymbox{\hyperlink{structTextureManager_aeb0bfa19be7f9e5c954622702d733862}{Draw\+Surface}} (SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}surface, SDL\+\_\+\+Rect \&src, SDL\+\_\+\+Rect \&dest)
+\begin{DoxyCompactList}\small\item\em Blits and scales a portion of a surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}}. \end{DoxyCompactList}\item 
+static void \doxymbox{\hyperlink{structTextureManager_a9a777d9895677c8a4637e6312f03b976}{Draw\+Surface}} (SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}surface, SDL\+\_\+\+Rect \&dest)
+\begin{DoxyCompactList}\small\item\em Blits an entire surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}}. \end{DoxyCompactList}\item 
+static void \doxymbox{\hyperlink{structTextureManager_aeddc54b204a0ad6b9fb2030c184eb550}{Draw\+Surface}} (SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}surface, SDL\+\_\+\+Rect \&src, SDL\+\_\+\+Rect \&dest, const double angle)
+\begin{DoxyCompactList}\small\item\em Blits a portion of a surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}} using software pixel rotation. \end{DoxyCompactList}\item 
+static void \doxymbox{\hyperlink{structTextureManager_a80ebc08128787fb8231a0fa65b1b9288}{Draw\+Surface}} (SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}surface, SDL\+\_\+\+Rect \&dest, const double angle)
+\begin{DoxyCompactList}\small\item\em Blits an entire surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}} using software pixel rotation. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-Provides a centralized, static interface for all texture-\/related operations. 
+Provides a centralized, static interface for all surface-\/based rendering operations. 
 
-This class handles loading textures from files, creating textures from text or colors, and drawing them to the global renderer. 
+Loads images into 16-\/bit {\ttfamily RGB565} {\ttfamily SDL\+\_\+\+Surface}s with magenta colorkey transparency, creates solid-\/color surfaces, and blits them (with optional scaling or software rotation) onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}}. 
 
+\label{doc-func-members}
+\Hypertarget{structTextureManager_doc-func-members}
 \doxysubsection{Member Function Documentation}
-\Hypertarget{structTextureManager_a7023e6a32143039536b93f4d2f4c20a9}\index{TextureManager@{TextureManager}!DrawTexture@{DrawTexture}}
-\index{DrawTexture@{DrawTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{DrawTexture()}{DrawTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
-{\footnotesize\ttfamily \label{structTextureManager_a7023e6a32143039536b93f4d2f4c20a9} 
-void Texture\+Manager\+::\+Draw\+Texture (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}}]{tex}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+\Hypertarget{structTextureManager_a9a777d9895677c8a4637e6312f03b976}\index{TextureManager@{TextureManager}!DrawSurface@{DrawSurface}}
+\index{DrawSurface@{DrawSurface}!TextureManager@{TextureManager}}
+\doxysubsubsection{\texorpdfstring{DrawSurface()}{DrawSurface()}\hspace{0.1cm}{\footnotesize\ttfamily [1/4]}}
+{\footnotesize\ttfamily \label{structTextureManager_a9a777d9895677c8a4637e6312f03b976} 
+void Texture\+Manager::\+\+Draw\+Surface (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}}]{surface}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Draws an entire texture to a destination rectangle. 
+Blits an entire surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}}. 
 
 
 \begin{DoxyParams}{Parameters}
-{\em tex} & The source texture. \\
+{\em surface} & The source surface. \\
 \hline
 {\em dest} & The destination rectangle on the screen. \\
 \hline
 \end{DoxyParams}
-\Hypertarget{structTextureManager_a0a7be48af9b877305284415aea6ec09f}\index{TextureManager@{TextureManager}!DrawTexture@{DrawTexture}}
-\index{DrawTexture@{DrawTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{DrawTexture()}{DrawTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
-{\footnotesize\ttfamily \label{structTextureManager_a0a7be48af9b877305284415aea6ec09f} 
-void Texture\+Manager\+::\+Draw\+Texture (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}}]{tex}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{, }\item[{const double}]{angle}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+\Hypertarget{structTextureManager_a80ebc08128787fb8231a0fa65b1b9288}\index{TextureManager@{TextureManager}!DrawSurface@{DrawSurface}}
+\index{DrawSurface@{DrawSurface}!TextureManager@{TextureManager}}
+\doxysubsubsection{\texorpdfstring{DrawSurface()}{DrawSurface()}\hspace{0.1cm}{\footnotesize\ttfamily [2/4]}}
+{\footnotesize\ttfamily \label{structTextureManager_a80ebc08128787fb8231a0fa65b1b9288} 
+void Texture\+Manager::\+\+Draw\+Surface (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}}]{surface}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{, }\item[{const double}]{angle}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Draws an entire texture with rotation. 
+Blits an entire surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}} using software pixel rotation. 
 
 
 \begin{DoxyParams}{Parameters}
-{\em tex} & The source texture. \\
+{\em surface} & The source surface. \\
 \hline
 {\em dest} & The destination rectangle. \\
 \hline
 {\em angle} & The rotation angle in degrees. \\
 \hline
 \end{DoxyParams}
-\Hypertarget{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8}\index{TextureManager@{TextureManager}!DrawTexture@{DrawTexture}}
-\index{DrawTexture@{DrawTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{DrawTexture()}{DrawTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
-{\footnotesize\ttfamily \label{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8} 
-void Texture\+Manager\+::\+Draw\+Texture (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}}]{tex}{, }\item[{SDL\+\_\+\+Rect \&}]{src}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+\Hypertarget{structTextureManager_aeb0bfa19be7f9e5c954622702d733862}\index{TextureManager@{TextureManager}!DrawSurface@{DrawSurface}}
+\index{DrawSurface@{DrawSurface}!TextureManager@{TextureManager}}
+\doxysubsubsection{\texorpdfstring{DrawSurface()}{DrawSurface()}\hspace{0.1cm}{\footnotesize\ttfamily [3/4]}}
+{\footnotesize\ttfamily \label{structTextureManager_aeb0bfa19be7f9e5c954622702d733862} 
+void Texture\+Manager::\+\+Draw\+Surface (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}}]{surface}{, }\item[{SDL\+\_\+\+Rect \&}]{src}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Draws a portion of a texture. 
+Blits and scales a portion of a surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}}. 
 
 
 \begin{DoxyParams}{Parameters}
-{\em tex} & The source texture. \\
+{\em surface} & The source surface. \\
 \hline
 {\em src} & The source rectangle defining the portion to draw. \\
 \hline
 {\em dest} & The destination rectangle on the screen. \\
 \hline
 \end{DoxyParams}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=350pt]{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8_icgraph}
+\includegraphics[width=350pt]{structTextureManager_aeb0bfa19be7f9e5c954622702d733862_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{structTextureManager_aef20b2103e28306a714abf1161d41174}\index{TextureManager@{TextureManager}!DrawTexture@{DrawTexture}}
-\index{DrawTexture@{DrawTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{DrawTexture()}{DrawTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
-{\footnotesize\ttfamily \label{structTextureManager_aef20b2103e28306a714abf1161d41174} 
-void Texture\+Manager\+::\+Draw\+Texture (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*}}]{tex}{, }\item[{SDL\+\_\+\+Rect \&}]{src}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{, }\item[{const double}]{angle}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+\Hypertarget{structTextureManager_aeddc54b204a0ad6b9fb2030c184eb550}\index{TextureManager@{TextureManager}!DrawSurface@{DrawSurface}}
+\index{DrawSurface@{DrawSurface}!TextureManager@{TextureManager}}
+\doxysubsubsection{\texorpdfstring{DrawSurface()}{DrawSurface()}\hspace{0.1cm}{\footnotesize\ttfamily [4/4]}}
+{\footnotesize\ttfamily \label{structTextureManager_aeddc54b204a0ad6b9fb2030c184eb550} 
+void Texture\+Manager::\+\+Draw\+Surface (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}}]{surface}{, }\item[{SDL\+\_\+\+Rect \&}]{src}{, }\item[{SDL\+\_\+\+Rect \&}]{dest}{, }\item[{const double}]{angle}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Draws a portion of a texture with rotation. 
+Blits a portion of a surface onto {\ttfamily \doxylink{classGame_acc0f346d45bb53307b52acc9cc65912d}{Game::\+screen}} using software pixel rotation. 
 
 
 \begin{DoxyParams}{Parameters}
-{\em tex} & The source texture. \\
+{\em surface} & The source surface. \\
 \hline
 {\em src} & The source rectangle. \\
 \hline
@@ -138,11 +134,11 @@ Draws a portion of a texture with rotation.
 \index{GetSizeOfSurface@{GetSizeOfSurface}!TextureManager@{TextureManager}}
 \doxysubsubsection{\texorpdfstring{GetSizeOfSurface()}{GetSizeOfSurface()}}
 {\footnotesize\ttfamily \label{structTextureManager_affabc7a219da0e5c10988c64f9a97466} 
-SDL\+\_\+\+Point Texture\+Manager\+::\+Get\+Size\+Of\+Surface (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{file\+Name}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+SDL\+\_\+\+Point Texture\+Manager::\+\+Get\+Size\+Of\+Surface (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{file\+Name}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Gets the dimensions of an image file without loading the full texture. 
+Gets the dimensions of an image file by temporarily loading its surface. 
 
 
 \begin{DoxyParams}{Parameters}
@@ -152,22 +148,23 @@ Gets the dimensions of an image file without loading the full texture.
 \begin{DoxyReturn}{Returns}
 An SDL\+\_\+\+Point containing the width and height. 
 \end{DoxyReturn}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{structTextureManager_affabc7a219da0e5c10988c64f9a97466_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597}\index{TextureManager@{TextureManager}!LoadTexture@{LoadTexture}}
-\index{LoadTexture@{LoadTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{LoadTexture()}{LoadTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
-{\footnotesize\ttfamily \label{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597} 
-SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} Texture\+Manager\+::\+Load\+Texture (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{file\+Name}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+\Hypertarget{structTextureManager_a621ffe60e343035b7385fe67b50d2e36}\index{TextureManager@{TextureManager}!LoadSurface@{LoadSurface}}
+\index{LoadSurface@{LoadSurface}!TextureManager@{TextureManager}}
+\doxysubsubsection{\texorpdfstring{LoadSurface()}{LoadSurface()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{structTextureManager_a621ffe60e343035b7385fe67b50d2e36} 
+SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*} Texture\+Manager::\+\+Load\+Surface (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{file\+Name}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Loads a texture from an image file. 
+Loads an image into an {\ttfamily RGB565} {\ttfamily SDL\+\_\+\+Surface} with magenta colorkey transparency. 
 
 
 \begin{DoxyParams}{Parameters}
@@ -175,58 +172,39 @@ Loads a texture from an image file.
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{Returns}
-A pointer to the loaded SDL\+\_\+\+Texture. 
+A pointer to the converted SDL\+\_\+\+Surface, or nullptr on failure. 
 \end{DoxyReturn}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=350pt]{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597_icgraph}
+\includegraphics[width=350pt]{structTextureManager_a621ffe60e343035b7385fe67b50d2e36_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{structTextureManager_af0ef10e05ccd7d1cffd18eef53295a2d}\index{TextureManager@{TextureManager}!LoadTexture@{LoadTexture}}
-\index{LoadTexture@{LoadTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{LoadTexture()}{LoadTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
-{\footnotesize\ttfamily \label{structTextureManager_af0ef10e05ccd7d1cffd18eef53295a2d} 
-SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} Texture\+Manager\+::\+Load\+Texture (\begin{DoxyParamCaption}\item[{const SDL\+\_\+\+Colour}]{colour}{, }\item[{const char \texorpdfstring{$\ast$}{*}}]{text}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+\Hypertarget{structTextureManager_a92df7d56de44c1afcd8b9bdc5b7958f0}\index{TextureManager@{TextureManager}!LoadSurface@{LoadSurface}}
+\index{LoadSurface@{LoadSurface}!TextureManager@{TextureManager}}
+\doxysubsubsection{\texorpdfstring{LoadSurface()}{LoadSurface()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{structTextureManager_a92df7d56de44c1afcd8b9bdc5b7958f0} 
+SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*} Texture\+Manager::\+\+Load\+Surface (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Rect \&}]{rect}{, }\item[{SDL\+\_\+\+Colour}]{colour}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
 
 
 
-Creates a texture by rendering text. 
-
-
-\begin{DoxyParams}{Parameters}
-{\em colour} & The color of the text. \\
-\hline
-{\em text} & The string to render. \\
-\hline
-\end{DoxyParams}
-\begin{DoxyReturn}{Returns}
-A pointer to the created SDL\+\_\+\+Texture. 
-\end{DoxyReturn}
-\Hypertarget{structTextureManager_ae93507f1515dbfa355cc2b6d8980ad32}\index{TextureManager@{TextureManager}!LoadTexture@{LoadTexture}}
-\index{LoadTexture@{LoadTexture}!TextureManager@{TextureManager}}
-\doxysubsubsection{\texorpdfstring{LoadTexture()}{LoadTexture()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
-{\footnotesize\ttfamily \label{structTextureManager_ae93507f1515dbfa355cc2b6d8980ad32} 
-SDL\+\_\+\+Texture \texorpdfstring{$\ast$}{*} Texture\+Manager\+::\+Load\+Texture (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Rect \&}]{rect}{, }\item[{SDL\+\_\+\+Colour}]{colour}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
-
-
-
-Creates a solid-\/color rectangular texture. 
+Creates a solid-\/color rectangular {\ttfamily RGB565} surface. 
 
 
 \begin{DoxyParams}{Parameters}
-{\em rect} & The dimensions of the texture to create. \\
+{\em rect} & The dimensions of the surface to create. \\
 \hline
-{\em colour} & The color of the texture. \\
+{\em colour} & The fill color of the surface. \\
 \hline
 \end{DoxyParams}
 \begin{DoxyReturn}{Returns}
-A pointer to the created SDL\+\_\+\+Texture. 
+A pointer to the created SDL\+\_\+\+Surface. 
 \end{DoxyReturn}
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{TextureManager_8h}{Texture\+Manager.\+h}}\item 
-src/Texture\+Manager.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{TextureManager_8h}{Texture\+Manager.\+h}}\item 
+src/\+Texture\+Manager.\+cpp\end{DoxyCompactItemize}

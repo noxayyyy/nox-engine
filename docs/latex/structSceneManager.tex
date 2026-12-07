@@ -7,11 +7,11 @@ Manages the lifecycle of all scenes in the game.
 
 
 
-{\ttfamily \#include $<$Scene\+Manager.\+h$>$}
+{\ttfamily \+\#include $<$Scene\+Manager.\+h$>$}
 
 
 
-Collaboration diagram for Scene\+Manager\+:\nopagebreak
+Collaboration diagram for Scene\+Manager:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -21,9 +21,9 @@ Collaboration diagram for Scene\+Manager\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-void \mbox{\hyperlink{structSceneManager_a8c05a859c26e5b7b26e773e0f08dc0be}{load\+Scene}} (std\+::string id)
+void \doxymbox{\hyperlink{structSceneManager_a8c05a859c26e5b7b26e773e0f08dc0be}{load\+Scene}} (std::\+string id)
 \begin{DoxyCompactList}\small\item\em Loads a scene by its string identifier. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSceneManager_ac4dcda11c1bc1aec408a774a10178d45}{load\+Scene}} (int build\+Index)
+void \doxymbox{\hyperlink{structSceneManager_ac4dcda11c1bc1aec408a774a10178d45}{load\+Scene}} (int build\+Index)
 \begin{DoxyCompactList}\small\item\em Loads a scene by its build index. \end{DoxyCompactList}\item 
 \Hypertarget{structSceneManager_a932ab29dbfb95b976c333cba5f2cbb3c}\label{structSceneManager_a932ab29dbfb95b976c333cba5f2cbb3c} 
 void {\bfseries load\+Next\+Scene} ()
@@ -31,16 +31,16 @@ void {\bfseries load\+Next\+Scene} ()
 \Hypertarget{structSceneManager_a220fb279ec5d75c5932ebb873a5c6664}\label{structSceneManager_a220fb279ec5d75c5932ebb873a5c6664} 
 void {\bfseries load\+Prev\+Scene} ()
 \begin{DoxyCompactList}\small\item\em Loads the scene with the previous sequential build index. \end{DoxyCompactList}\item 
-\mbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{structSceneManager_ad307aea07c7664dcdcd8a18ac41fce89}{get\+Current\+Scene}} ()
+\doxymbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{structSceneManager_ad307aea07c7664dcdcd8a18ac41fce89}{get\+Current\+Scene}} ()
 \begin{DoxyCompactList}\small\item\em Gets a pointer to the currently active primary scene. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSceneManager_a8b195be621119bb20fd7f39f84d182ba}{add\+Scene}} (\mbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*}scene)
+void \doxymbox{\hyperlink{structSceneManager_a8b195be621119bb20fd7f39f84d182ba}{add\+Scene}} (\doxymbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*}scene)
 \begin{DoxyCompactList}\small\item\em Adds a scene to the manager\textquotesingle{}s collection. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSceneManager_a8fba3fa586bae5b43a2e7397c7f8ec19}{remove\+Bg\+Scene}} (int layer)
+void \doxymbox{\hyperlink{structSceneManager_a8fba3fa586bae5b43a2e7397c7f8ec19}{remove\+Bg\+Scene}} (int layer)
 \begin{DoxyCompactList}\small\item\em Removes a background (panel) scene from a specific layer. \end{DoxyCompactList}\item 
 \Hypertarget{structSceneManager_a66eb8582ca7e36bc1ad1ffe4fef7e983}\label{structSceneManager_a66eb8582ca7e36bc1ad1ffe4fef7e983} 
 void {\bfseries update\+Scene} ()
 \begin{DoxyCompactList}\small\item\em Calls the update method on the current active scene(s). \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSceneManager_a665f2125a95a37a8c96af8a3ea489d15}{call\+Scene\+Events}} (SDL\+\_\+\+Event \&event)
+void \doxymbox{\hyperlink{structSceneManager_a665f2125a95a37a8c96af8a3ea489d15}{call\+Scene\+Events}} (SDL\+\_\+\+Event \&event)
 \begin{DoxyCompactList}\small\item\em Forwards SDL events to the current active scene(s). \end{DoxyCompactList}\item 
 \Hypertarget{structSceneManager_ab3b6a9d787bc950ad83ec50c0688f752}\label{structSceneManager_ab3b6a9d787bc950ad83ec50c0688f752} 
 void {\bfseries draw\+Scene} ()
@@ -55,12 +55,14 @@ Manages the lifecycle of all scenes in the game.
 
 Handles loading, unloading, and routing updates and draw calls to the active scene(s). 
 
+\label{doc-func-members}
+\Hypertarget{structSceneManager_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structSceneManager_a8b195be621119bb20fd7f39f84d182ba}\index{SceneManager@{SceneManager}!addScene@{addScene}}
 \index{addScene@{addScene}!SceneManager@{SceneManager}}
 \doxysubsubsection{\texorpdfstring{addScene()}{addScene()}}
 {\footnotesize\ttfamily \label{structSceneManager_a8b195be621119bb20fd7f39f84d182ba} 
-void Scene\+Manager\+::add\+Scene (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*}}]{scene}{}\end{DoxyParamCaption})}
+void Scene\+Manager::\+add\+Scene (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*}}]{scene}{}\end{DoxyParamCaption})}
 
 
 
@@ -75,7 +77,7 @@ Adds a scene to the manager\textquotesingle{}s collection.
 \index{callSceneEvents@{callSceneEvents}!SceneManager@{SceneManager}}
 \doxysubsubsection{\texorpdfstring{callSceneEvents()}{callSceneEvents()}}
 {\footnotesize\ttfamily \label{structSceneManager_a665f2125a95a37a8c96af8a3ea489d15} 
-void Scene\+Manager\+::call\+Scene\+Events (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Event \&}]{event}{}\end{DoxyParamCaption})}
+void Scene\+Manager::\+call\+Scene\+Events (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Event \&}]{event}{}\end{DoxyParamCaption})}
 
 
 
@@ -90,7 +92,7 @@ Forwards SDL events to the current active scene(s).
 \index{getCurrentScene@{getCurrentScene}!SceneManager@{SceneManager}}
 \doxysubsubsection{\texorpdfstring{getCurrentScene()}{getCurrentScene()}}
 {\footnotesize\ttfamily \label{structSceneManager_ad307aea07c7664dcdcd8a18ac41fce89} 
-\mbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*} Scene\+Manager\+::get\+Current\+Scene (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+\doxymbox{\hyperlink{structScene}{Scene}} \texorpdfstring{$\ast$}{*} Scene\+Manager::\+get\+Current\+Scene (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
 
 
 
@@ -103,7 +105,7 @@ A pointer to the current \doxylink{structScene}{Scene}.
 \index{loadScene@{loadScene}!SceneManager@{SceneManager}}
 \doxysubsubsection{\texorpdfstring{loadScene()}{loadScene()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
 {\footnotesize\ttfamily \label{structSceneManager_ac4dcda11c1bc1aec408a774a10178d45} 
-void Scene\+Manager\+::load\+Scene (\begin{DoxyParamCaption}\item[{int}]{build\+Index}{}\end{DoxyParamCaption})}
+void Scene\+Manager::\+load\+Scene (\begin{DoxyParamCaption}\item[{int}]{build\+Index}{}\end{DoxyParamCaption})}
 
 
 
@@ -114,7 +116,7 @@ Loads a scene by its build index.
 {\em build\+Index} & The index of the scene to load. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -125,7 +127,7 @@ Here is the call graph for this function\+:\nopagebreak
 \index{loadScene@{loadScene}!SceneManager@{SceneManager}}
 \doxysubsubsection{\texorpdfstring{loadScene()}{loadScene()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
 {\footnotesize\ttfamily \label{structSceneManager_a8c05a859c26e5b7b26e773e0f08dc0be} 
-void Scene\+Manager\+::load\+Scene (\begin{DoxyParamCaption}\item[{std\+::string}]{id}{}\end{DoxyParamCaption})}
+void Scene\+Manager::\+load\+Scene (\begin{DoxyParamCaption}\item[{std::\+string}]{id}{}\end{DoxyParamCaption})}
 
 
 
@@ -136,14 +138,14 @@ Loads a scene by its string identifier.
 {\em id} & The name of the scene to load. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{structSceneManager_a8c05a859c26e5b7b26e773e0f08dc0be_cgraph}
 \end{center}
 \end{figure}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -154,7 +156,7 @@ Here is the caller graph for this function\+:\nopagebreak
 \index{removeBgScene@{removeBgScene}!SceneManager@{SceneManager}}
 \doxysubsubsection{\texorpdfstring{removeBgScene()}{removeBgScene()}}
 {\footnotesize\ttfamily \label{structSceneManager_a8fba3fa586bae5b43a2e7397c7f8ec19} 
-void Scene\+Manager\+::remove\+Bg\+Scene (\begin{DoxyParamCaption}\item[{int}]{layer}{}\end{DoxyParamCaption})}
+void Scene\+Manager::\+remove\+Bg\+Scene (\begin{DoxyParamCaption}\item[{int}]{layer}{}\end{DoxyParamCaption})}
 
 
 
@@ -167,7 +169,7 @@ Removes a background (panel) scene from a specific layer.
 \end{DoxyParams}
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{SceneManager_8h}{Scene\+Manager.\+h}}\item 
-src/Scene\+Manager.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{SceneManager_8h}{Scene\+Manager.\+h}}\item 
+src/\+Scene\+Manager.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,7 @@
+<map id="Transform::rotateSurface" name="Transform::rotateSurface">
+<area shape="rect" id="Node000001" title="Creates a new 16&#45;bit SDL_Surface rotated by 0, 90, 180, or 270 degrees, preserving any source colorke..." alt="" coords="414,14,596,42"/>
+<area shape="rect" id="Node000002" href="$structAnimator_1_1Animation.html#ad9a7252e0bf12f295247fd8bd0757b68" title="Slices a sprite sheet into frames and pre&#45;rotates each frame in 4 directions." alt="" coords="210,5,366,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="396,28,367,30,366,25,401,28"/>
+<area shape="rect" id="Node000003" href="$structAnimator_1_1Animation.html#adffafa5d97b533a2db3b8d52ee8c5243" title="Constructs and initializes a complete Animation object." alt="" coords="5,5,162,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="191,28,162,30,162,25,197,27"/>
+</map>

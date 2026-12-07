@@ -1,36 +1,37 @@
-\doxysection{include/\+Sprites.h File Reference}
+\doxysection{include/\+\+Sprites.h File Reference}
 \hypertarget{Sprites_8h}{}\label{Sprites_8h}\index{include/Sprites.h@{include/Sprites.h}}
 
 
-Defines the component for rendering a static or animated sprite.  
+Defines the component for rendering a static sprite surface.  
 
 
-{\ttfamily \#include "{}ECS.\+h"{}}\newline
-{\ttfamily \#include "{}Texture\+Manager.\+h"{}}\newline
-{\ttfamily \#include "{}Transform.\+h"{}}\newline
-{\ttfamily \#include $<$SDL2/\+SDL.\+h$>$}\newline
-Include dependency graph for Sprites.\+h\+:\nopagebreak
+{\ttfamily \+\#include "{}ECS.\+h"{}}\newline
+{\ttfamily \+\#include "{}Texture\+Manager.\+h"{}}\newline
+{\ttfamily \+\#include "{}Transform.\+h"{}}\newline
+{\ttfamily \+\#include $<$SDL2/\+\+SDL.\+h$>$}\newline
+Include dependency graph for Sprites.\+h:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{Sprites_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
+This graph shows which files directly or indirectly include this file:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=325pt]{Sprites_8h__dep__incl}
+\includegraphics[width=218pt]{Sprites_8h__dep__incl}
 \end{center}
 \end{figure}
 \doxysubsubsection*{Classes}
 \begin{DoxyCompactItemize}
 \item 
-struct \mbox{\hyperlink{structSprites}{Sprites}}
-\begin{DoxyCompactList}\small\item\em A component that gives an entity a visual representation using a texture. \end{DoxyCompactList}\end{DoxyCompactItemize}
+struct \doxymbox{\hyperlink{structSprites}{Sprites}}
+\begin{DoxyCompactList}\small\item\em A component that gives an entity a visual representation using an {\ttfamily SDL\+\_\+\+Surface}. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-Defines the component for rendering a static or animated sprite. 
+Defines the component for rendering a static sprite surface. 
 

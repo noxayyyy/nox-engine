@@ -1,20 +1,20 @@
-\doxysection{include/\+Constants.h File Reference}
+\doxysection{include/\+\+Constants.h File Reference}
 \hypertarget{Constants_8h}{}\label{Constants_8h}\index{include/Constants.h@{include/Constants.h}}
 
 
 Defines global constants and enums used throughout the engine and game.  
 
 
-{\ttfamily \#include $<$SDL2/\+SDL\+\_\+rect.\+h$>$}\newline
-{\ttfamily \#include $<$string$>$}\newline
-Include dependency graph for Constants.\+h\+:\nopagebreak
+{\ttfamily \+\#include $<$SDL2/\+\+SDL\+\_\+rect.\+h$>$}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+Include dependency graph for Constants.\+h:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=238pt]{Constants_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
+This graph shows which files directly or indirectly include this file:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
@@ -26,7 +26,7 @@ This graph shows which files directly or indirectly include this file\+:
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{Constants_8h_ac691f71a1e791a19456911d213a8143f}\label{Constants_8h_ac691f71a1e791a19456911d213a8143f} 
-enum \mbox{\hyperlink{Constants_8h_ac691f71a1e791a19456911d213a8143f}{Group\+Labels}} \+: std\+::size\+\_\+t \{ \newline
+enum \doxymbox{\hyperlink{Constants_8h_ac691f71a1e791a19456911d213a8143f}{Group\+Labels}} :\+ std::\+size\+\_\+t \{ \newline
 {\bfseries MAP}
 , {\bfseries PACMAN}
 , {\bfseries GHOSTS}
@@ -41,31 +41,37 @@ enum \mbox{\hyperlink{Constants_8h_ac691f71a1e791a19456911d213a8143f}{Group\+Lab
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}\label{Constants_8h_a22d0558ee434b9d1d225c989de09d44e} 
-const int {\bfseries FPS\+\_\+\+CAP} = 60
+const int {\bfseries FPS\+\_\+\+CAP} = 10
 \begin{DoxyCompactList}\small\item\em The target frames per second for the game loop. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_a8dc5ff637d6956de293b541e44a9ed4e}\label{Constants_8h_a8dc5ff637d6956de293b541e44a9ed4e} 
-const float {\bfseries FRAME\+\_\+\+DELAY} = 1.\+0f / (float)\mbox{\hyperlink{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}{FPS\+\_\+\+CAP}}
+const float {\bfseries FRAME\+\_\+\+DELAY} = 1.\+0f /\+ (float)\doxymbox{\hyperlink{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}{FPS\+\_\+\+CAP}}
 \begin{DoxyCompactList}\small\item\em The ideal time slice for a single frame. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}\label{Constants_8h_a17f156982a410ef4a1cafb028b3040f5} 
-const std\+::size\+\_\+t {\bfseries MAX\+\_\+\+COMPONENTS} = 32
+const std::\+size\+\_\+t {\bfseries MAX\+\_\+\+COMPONENTS} = 32
 \begin{DoxyCompactList}\small\item\em Maximum number of components an entity can have. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_ad59744fbb5d5fe498c1422756801fce6}\label{Constants_8h_ad59744fbb5d5fe498c1422756801fce6} 
-const std\+::size\+\_\+t {\bfseries MAX\+\_\+\+GROUPS} = 32
+const std::\+size\+\_\+t {\bfseries MAX\+\_\+\+GROUPS} = 32
 \begin{DoxyCompactList}\small\item\em Maximum number of groups available in the manager. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_a9933eff67efeb4a374d4ec801eb7c44a}\label{Constants_8h_a9933eff67efeb4a374d4ec801eb7c44a} 
-const SDL\+\_\+\+Point {\bfseries WINDOW\+\_\+\+SIZE} \{ 1366, 768 \}
-\begin{DoxyCompactList}\small\item\em Default window dimensions. \end{DoxyCompactList}\item 
+const SDL\+\_\+\+Point {\bfseries WINDOW\+\_\+\+SIZE} \{ 480, 272 \}
+\begin{DoxyCompactList}\small\item\em Default window dimensions (Mini6410 LCD size). \end{DoxyCompactList}\item 
+\Hypertarget{Constants_8h_a28f02065b9f8b3ebc51c2a902741727b}\label{Constants_8h_a28f02065b9f8b3ebc51c2a902741727b} 
+const float {\bfseries DEFAULT\+\_\+\+TRANSFORM\+\_\+\+SPEED} = 20.\+0f
+\begin{DoxyCompactList}\small\item\em Default movement speed multiplier for \doxylink{structTransform}{Transform}. \end{DoxyCompactList}\item 
+\Hypertarget{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890}\label{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890} 
+const float {\bfseries DEFAULT\+\_\+\+ANIMATION\+\_\+\+SPEED} = 100.\+0f
+\begin{DoxyCompactList}\small\item\em Default delay in milliseconds between animation frames. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_a8b149dbb25cf3c7b2b32747b4c61d451}\label{Constants_8h_a8b149dbb25cf3c7b2b32747b4c61d451} 
 const int {\bfseries MAX\+\_\+\+SCENE\+\_\+\+COUNT} = 10
 \begin{DoxyCompactList}\small\item\em Maximum number of scenes the manager can hold. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_a191736070a43725b355e77d1f5aca17c}\label{Constants_8h_a191736070a43725b355e77d1f5aca17c} 
 const int {\bfseries SAMPLE\+\_\+\+COUNT} = 10
-\begin{DoxyCompactList}\small\item\em Number of frames to average over for \doxylink{structFPS}{FPS} calculation. \end{DoxyCompactList}\item 
+\begin{DoxyCompactList}\small\item\em Number of frames to average over for FPS calculation. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_aacda571ab5709e1d30f29dc301c13aec}\label{Constants_8h_aacda571ab5709e1d30f29dc301c13aec} 
-const std\+::string {\bfseries MOUSE\+\_\+\+TAG} = "{}mouse"{}
+const std::\+string {\bfseries MOUSE\+\_\+\+TAG} = "{}mouse"{}
 \begin{DoxyCompactList}\small\item\em \doxylink{structCollider}{Collider} tag for the mouse entity. \end{DoxyCompactList}\item 
 \Hypertarget{Constants_8h_af957daf65130df0f33ffdb3f1a97a4aa}\label{Constants_8h_af957daf65130df0f33ffdb3f1a97a4aa} 
-const std\+::string {\bfseries WALL\+\_\+\+TAG} = "{}wall"{}
+const std::\+string {\bfseries WALL\+\_\+\+TAG} = "{}wall"{}
 \begin{DoxyCompactList}\small\item\em \doxylink{structCollider}{Collider} tag for wall tiles. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 

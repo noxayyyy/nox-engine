@@ -1,0 +1,7 @@
+<map id="Animator::Animation::LoadFrame" name="Animator::Animation::LoadFrame">
+<area shape="rect" id="Node000001" title="Slices a sprite sheet into frames and pre&#45;rotates each frame in 4 directions." alt="" coords="5,24,162,68"/>
+<area shape="rect" id="Node000002" href="$structTextureManager.html#a621ffe60e343035b7385fe67b50d2e36" title="Loads an image into an RGB565 SDL_Surface with magenta colorkey transparency." alt="" coords="210,5,424,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,34,197,33,191,34,163,40"/>
+<area shape="rect" id="Node000003" href="$structTransform.html#a6f727b1f52258a77ae4c10c4e5bd5e76" title="Creates a new 16&#45;bit SDL_Surface rotated by 0, 90, 180, or 270 degrees, preserving any source colorke..." alt="" coords="226,57,408,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="162,52,213,59,207,60,162,57"/>
+</map>

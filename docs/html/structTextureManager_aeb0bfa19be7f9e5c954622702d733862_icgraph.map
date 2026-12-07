@@ -1,0 +1,7 @@
+<map id="TextureManager::DrawSurface" name="TextureManager::DrawSurface">
+<area shape="rect" id="Node000001" title="Blits and scales a portion of a surface onto Game::screen." alt="" coords="175,32,392,60"/>
+<area shape="rect" id="Node000002" href="$structAnimator.html#a23e378fb2dc1cb48c685015ddc885c29" title="Draws the pre&#45;rotated surface for the current frame and Transform angle." alt="" coords="5,5,127,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,31,127,29,127,24,162,30"/>
+<area shape="rect" id="Node000003" href="$structSprites.html#acf0999cbe0c8a23f168b357cab07b3d4" title="Draws the sprite&#39;s current surface to the screen." alt="" coords="13,57,119,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="156,61,120,68,119,62,162,60"/>
+</map>

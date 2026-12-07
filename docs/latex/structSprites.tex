@@ -2,16 +2,17 @@
 \hypertarget{structSprites}{}\label{structSprites}\index{Sprites@{Sprites}}
 
 
-A component that gives an entity a visual representation using a texture.  
+A component that gives an entity a visual representation using an {\ttfamily SDL\+\_\+\+Surface}.  
 
 
 
 
-{\ttfamily \#include $<$Sprites.\+h$>$}
+{\ttfamily \+\#include $<$Sprites.\+h$>$}
 
 
 
-Inheritance diagram for Sprites\+:\nopagebreak
+Inheritance diagram for Sprites:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -20,7 +21,8 @@ Inheritance diagram for Sprites\+:\nopagebreak
 \end{figure}
 
 
-Collaboration diagram for Sprites\+:\nopagebreak
+Collaboration diagram for Sprites:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -30,23 +32,23 @@ Collaboration diagram for Sprites\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structSprites_a90c58c4968e7c990a5accd46b58cefd7}{Sprites}} (const char \texorpdfstring{$\ast$}{*}tex)
-\begin{DoxyCompactList}\small\item\em Constructs a sprite from a texture path. \end{DoxyCompactList}\item 
-\mbox{\hyperlink{structSprites_ad43a62cd40b3edd7bb1b4a4193ab1dc6}{Sprites}} (const char \texorpdfstring{$\ast$}{*}tex, int n\+Frames, int m\+Speed, bool loop)
-\begin{DoxyCompactList}\small\item\em Constructs a sprite with simple, built-\/in animation capabilities. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSprites_ac4bef9081db1e53ea8e764d4c21239ea}{init}} () override
-\begin{DoxyCompactList}\small\item\em Initializes the sprite, getting the entity\textquotesingle{}s transform and loading the texture. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSprites_ad357d4d5deb0293597ad6a7953afb434}{update}} () override
+\doxymbox{\hyperlink{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a}{Sprites}} (const char \texorpdfstring{$\ast$}{*}surface\+\_\+path)
+\begin{DoxyCompactList}\small\item\em Constructs a sprite from an image file path. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{structSprites_a33a07aa5ee596a324d1ee903d1796a5e}{Sprites}} (const char \texorpdfstring{$\ast$}{*}surface\+\_\+path, int n\+Frames, int m\+Speed, bool loop)
+\begin{DoxyCompactList}\small\item\em Declared constructor for animated sprites (unimplemented on this branch; use \doxylink{structAnimator}{Animator} instead). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{structSprites_ac4bef9081db1e53ea8e764d4c21239ea}{init}} () override
+\begin{DoxyCompactList}\small\item\em Initializes the sprite, getting the entity\textquotesingle{}s transform and computing source bounds. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{structSprites_ad357d4d5deb0293597ad6a7953afb434}{update}} () override
 \begin{DoxyCompactList}\small\item\em Updates the destination rectangle for rendering based on the transform. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structSprites_acf0999cbe0c8a23f168b357cab07b3d4}{draw}} () override
-\begin{DoxyCompactList}\small\item\em Draws the sprite\textquotesingle{}s current texture to the screen. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{structSprites_acf0999cbe0c8a23f168b357cab07b3d4}{draw}} () override
+\begin{DoxyCompactList}\small\item\em Draws the sprite\textquotesingle{}s current surface to the screen. \end{DoxyCompactList}\item 
 \Hypertarget{structSprites_a9767aacb914fde74ce286c466dd0345a}\label{structSprites_a9767aacb914fde74ce286c466dd0345a} 
 void {\bfseries recalc\+Sprite\+Dimensions} ()
-\begin{DoxyCompactList}\small\item\em Recalculates the sprite\textquotesingle{}s on-\/screen dimensions based on texture size and transform scale. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\begin{DoxyCompactList}\small\item\em Recalculates the sprite\textquotesingle{}s source dimensions from the transform width and height. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-virtual void \mbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{reload}} ()
+virtual void \doxymbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{reload}} ()
 \begin{DoxyCompactList}\small\item\em Called to reset the component\textquotesingle{}s state. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Friends}
 \begin{DoxyCompactItemize}
@@ -55,55 +57,57 @@ virtual void \mbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}
 struct {\bfseries Animator}
 \end{DoxyCompactItemize}
 \doxysubsubsection*{Additional Inherited Members}
-\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
+\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
 \begin{DoxyCompactList}\small\item\em Pointer to the entity that owns this component. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
 \doxysubsection{Detailed Description}
-A component that gives an entity a visual representation using a texture. 
+A component that gives an entity a visual representation using an {\ttfamily SDL\+\_\+\+Surface}. 
 
-This component is responsible for drawing a texture at the entity\textquotesingle{}s position. It can be controlled by an \doxylink{structAnimator}{Animator} component for animated sprites. 
+Responsible for blitting a surface at the entity\textquotesingle{}s {\ttfamily \doxylink{structTransform}{Transform}} position and scale. 
 
+\label{doc-constructors}
+\Hypertarget{structSprites_doc-constructors}
 \doxysubsection{Constructor \& Destructor Documentation}
-\Hypertarget{structSprites_a90c58c4968e7c990a5accd46b58cefd7}\index{Sprites@{Sprites}!Sprites@{Sprites}}
+\Hypertarget{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a}\index{Sprites@{Sprites}!Sprites@{Sprites}}
 \index{Sprites@{Sprites}!Sprites@{Sprites}}
 \doxysubsubsection{\texorpdfstring{Sprites()}{Sprites()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
-{\footnotesize\ttfamily \label{structSprites_a90c58c4968e7c990a5accd46b58cefd7} 
-Sprites\+::\+Sprites (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{tex}{}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a} 
+Sprites::\+\+Sprites (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{surface\+\_\+path}{}\end{DoxyParamCaption})}
 
 
 
-Constructs a sprite from a texture path. 
+Constructs a sprite from an image file path. 
 
 
 \begin{DoxyParams}{Parameters}
-{\em tex} & The file path to the texture. \\
+{\em surface\+\_\+path} & The file path to the sprite image. \\
 \hline
 \end{DoxyParams}
-Here is the caller graph for this function\+:
+Here is the caller graph for this function:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=295pt]{structSprites_a90c58c4968e7c990a5accd46b58cefd7_icgraph}
+\includegraphics[width=295pt]{structSprites_aeff65f4e8cab5d890a6d4419961ddb0a_icgraph}
 \end{center}
 \end{figure}
-\Hypertarget{structSprites_ad43a62cd40b3edd7bb1b4a4193ab1dc6}\index{Sprites@{Sprites}!Sprites@{Sprites}}
+\Hypertarget{structSprites_a33a07aa5ee596a324d1ee903d1796a5e}\index{Sprites@{Sprites}!Sprites@{Sprites}}
 \index{Sprites@{Sprites}!Sprites@{Sprites}}
 \doxysubsubsection{\texorpdfstring{Sprites()}{Sprites()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
-{\footnotesize\ttfamily \label{structSprites_ad43a62cd40b3edd7bb1b4a4193ab1dc6} 
-Sprites\+::\+Sprites (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{tex}{, }\item[{int}]{n\+Frames}{, }\item[{int}]{m\+Speed}{, }\item[{bool}]{loop}{}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structSprites_a33a07aa5ee596a324d1ee903d1796a5e} 
+Sprites::\+\+Sprites (\begin{DoxyParamCaption}\item[{const char \texorpdfstring{$\ast$}{*}}]{surface\+\_\+path}{, }\item[{int}]{n\+Frames}{, }\item[{int}]{m\+Speed}{, }\item[{bool}]{loop}{}\end{DoxyParamCaption})}
 
 
 
-Constructs a sprite with simple, built-\/in animation capabilities. 
+Declared constructor for animated sprites (unimplemented on this branch; use \doxylink{structAnimator}{Animator} instead). 
 
 
 \begin{DoxyParams}{Parameters}
-{\em tex} & The file path to the sprite sheet. \\
+{\em surface\+\_\+path} & The file path to the sprite sheet. \\
 \hline
 {\em n\+Frames} & The number of frames in the animation. \\
 \hline
@@ -112,32 +116,35 @@ Constructs a sprite with simple, built-\/in animation capabilities.
 {\em loop} & Whether the animation should loop. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:
+Here is the call graph for this function:\+
 \nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=295pt]{structSprites_ad43a62cd40b3edd7bb1b4a4193ab1dc6_cgraph}
+\includegraphics[width=295pt]{structSprites_a33a07aa5ee596a324d1ee903d1796a5e_cgraph}
 \end{center}
 \end{figure}
 
 
+\label{doc-func-members}
+\Hypertarget{structSprites_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structSprites_acf0999cbe0c8a23f168b357cab07b3d4}\index{Sprites@{Sprites}!draw@{draw}}
 \index{draw@{draw}!Sprites@{Sprites}}
 \doxysubsubsection{\texorpdfstring{draw()}{draw()}}
 {\footnotesize\ttfamily \label{structSprites_acf0999cbe0c8a23f168b357cab07b3d4} 
-void Sprites\+::draw (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Sprites::\+draw (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
-Draws the sprite\textquotesingle{}s current texture to the screen. 
+Draws the sprite\textquotesingle{}s current surface to the screen. 
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{Component}}.
 
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -148,21 +155,21 @@ Here is the call graph for this function\+:\nopagebreak
 \index{init@{init}!Sprites@{Sprites}}
 \doxysubsubsection{\texorpdfstring{init()}{init()}}
 {\footnotesize\ttfamily \label{structSprites_ac4bef9081db1e53ea8e764d4c21239ea} 
-void Sprites\+::init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Sprites::\+init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
-Initializes the sprite, getting the entity\textquotesingle{}s transform and loading the texture. 
+Initializes the sprite, getting the entity\textquotesingle{}s transform and computing source bounds. 
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
 
 \Hypertarget{structSprites_ad357d4d5deb0293597ad6a7953afb434}\index{Sprites@{Sprites}!update@{update}}
 \index{update@{update}!Sprites@{Sprites}}
 \doxysubsubsection{\texorpdfstring{update()}{update()}}
 {\footnotesize\ttfamily \label{structSprites_ad357d4d5deb0293597ad6a7953afb434} 
-void Sprites\+::update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Sprites::\+update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -170,11 +177,11 @@ Updates the destination rectangle for rendering based on the transform.
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
 
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Sprites_8h}{Sprites.\+h}}\item 
-src/Sprites.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Sprites_8h}{Sprites.\+h}}\item 
+src/\+Sprites.\+cpp\end{DoxyCompactItemize}

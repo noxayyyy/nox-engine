@@ -7,11 +7,12 @@ Stores an entity\textquotesingle{}s position, velocity, scale, and rotation.
 
 
 
-{\ttfamily \#include $<$Transform.\+h$>$}
+{\ttfamily \+\#include $<$Transform.\+h$>$}
 
 
 
-Inheritance diagram for Transform\+:\nopagebreak
+Inheritance diagram for Transform:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -20,7 +21,8 @@ Inheritance diagram for Transform\+:\nopagebreak
 \end{figure}
 
 
-Collaboration diagram for Transform\+:\nopagebreak
+Collaboration diagram for Transform:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -30,9 +32,11 @@ Collaboration diagram for Transform\+:\nopagebreak
 \doxysubsubsection*{Public Types}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{structTransform_ada80898bd2a05f81a7a1b503c82737f6}\label{structTransform_ada80898bd2a05f81a7a1b503c82737f6} 
-enum \mbox{\hyperlink{structTransform_ada80898bd2a05f81a7a1b503c82737f6}{Rotations}} \{ {\bfseries NINETY}
-, {\bfseries ONE\+\_\+\+EIGHTY}
+\Hypertarget{structTransform_a31e688ca1ae4127400768ab11fdbc814}\label{structTransform_a31e688ca1ae4127400768ab11fdbc814} 
+enum \doxymbox{\hyperlink{structTransform_a31e688ca1ae4127400768ab11fdbc814}{Rotation}} \{ {\bfseries DEG\+\_\+0}
+, {\bfseries DEG\+\_\+90}
+, {\bfseries DEG\+\_\+180}
+, {\bfseries DEG\+\_\+270}
  \}
 \begin{DoxyCompactList}\small\item\em Enumeration for common rotation angles. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Member Functions}
@@ -42,60 +46,65 @@ enum \mbox{\hyperlink{structTransform_ada80898bd2a05f81a7a1b503c82737f6}{Rotatio
 {\bfseries Transform} (float x, float y)
 \item 
 \Hypertarget{structTransform_ac16c75e613acd88b5df26e8f8a36044c}\label{structTransform_ac16c75e613acd88b5df26e8f8a36044c} 
-{\bfseries Transform} (float \mbox{\hyperlink{structTransform_a631712eb230305f58d164086d492701b}{scale}})
+{\bfseries Transform} (float \doxymbox{\hyperlink{structTransform_a631712eb230305f58d164086d492701b}{scale}})
 \item 
 \Hypertarget{structTransform_aa5680fe9234b4d5870e849b5fce8f25e}\label{structTransform_aa5680fe9234b4d5870e849b5fce8f25e} 
-{\bfseries Transform} (float x, float y, int w, int h, float \mbox{\hyperlink{structTransform_a631712eb230305f58d164086d492701b}{scale}})
+{\bfseries Transform} (float x, float y, int w, int h, float \doxymbox{\hyperlink{structTransform_a631712eb230305f58d164086d492701b}{scale}})
 \item 
 \Hypertarget{structTransform_a68861099b410a13f71bda5db1ab9829d}\label{structTransform_a68861099b410a13f71bda5db1ab9829d} 
-{\bfseries Transform} (\mbox{\hyperlink{structVector2D}{Vector2D}} vec)
+{\bfseries Transform} (\doxymbox{\hyperlink{structVector2D}{Vector2D}} vec)
 \item 
-void \mbox{\hyperlink{structTransform_a9f67e6f75148a2b7da067961e6d46902}{init}} () override
+void \doxymbox{\hyperlink{structTransform_a9f67e6f75148a2b7da067961e6d46902}{init}} () override
 \begin{DoxyCompactList}\small\item\em Initializes the transform by setting its position. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structTransform_a95f43abca9677142b734c1536bf1b886}{update}} () override
+void \doxymbox{\hyperlink{structTransform_a95f43abca9677142b734c1536bf1b886}{update}} () override
 \begin{DoxyCompactList}\small\item\em Updates the position based on velocity, delta time, and time scale. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structTransform_a4f24046feadc161265f75f821b162a22}{reload}} () override
+void \doxymbox{\hyperlink{structTransform_a4f24046feadc161265f75f821b162a22}{reload}} () override
 \begin{DoxyCompactList}\small\item\em Resets the position to its initial state. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structTransform_a0067e69d59b0510d386bd6ffd5ddaeb6}{rotate}} (\mbox{\hyperlink{structTransform_ada80898bd2a05f81a7a1b503c82737f6}{Rotations}} rotation, bool anticlockwise)
+void \doxymbox{\hyperlink{structTransform_a78e77163dc53d236a406bf44cb23a5f8}{rotate}} (\doxymbox{\hyperlink{structTransform_a31e688ca1ae4127400768ab11fdbc814}{Rotation}} rotation, bool anticlockwise)
 \begin{DoxyCompactList}\small\item\em Rotates the transform by a predefined amount. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structTransform_af8dca674026ec3d3140314995d5b7c53}{set\+Angle}} (double \mbox{\hyperlink{structTransform_a8fed22a9d295cf0f27facf4cbe99724b}{angle}})
+void \doxymbox{\hyperlink{structTransform_af8dca674026ec3d3140314995d5b7c53}{set\+Angle}} (double \doxymbox{\hyperlink{structTransform_a8fed22a9d295cf0f27facf4cbe99724b}{angle}})
 \begin{DoxyCompactList}\small\item\em Sets the transform\textquotesingle{}s angle to a specific value. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-virtual void \mbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
+virtual void \doxymbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
 \begin{DoxyCompactList}\small\item\em Called once per frame after update. Used for rendering. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*} \doxymbox{\hyperlink{structTransform_a6f727b1f52258a77ae4c10c4e5bd5e76}{rotate\+Surface}} (SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}surface, \doxymbox{\hyperlink{structTransform_a31e688ca1ae4127400768ab11fdbc814}{Rotation}} rot)
+\begin{DoxyCompactList}\small\item\em Creates a new 16-\/bit {\ttfamily SDL\+\_\+\+Surface} rotated by 0, 90, 180, or 270 degrees, preserving any source colorkey. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{structTransform_a28c1e1d3ed9bf5ae2ff7877f52f2d556}\label{structTransform_a28c1e1d3ed9bf5ae2ff7877f52f2d556} 
-\mbox{\hyperlink{structVector2D}{Vector2D}} {\bfseries init\+Pos}
+\doxymbox{\hyperlink{structVector2D}{Vector2D}} {\bfseries init\+Pos}
 \item 
 \Hypertarget{structTransform_a184506ba90094bd001616750a8efeaaa}\label{structTransform_a184506ba90094bd001616750a8efeaaa} 
-\mbox{\hyperlink{structVector2D}{Vector2D}} {\bfseries pos}
+\doxymbox{\hyperlink{structVector2D}{Vector2D}} {\bfseries pos}
 \item 
 \Hypertarget{structTransform_adc6af70bf7caaf0ef883e196ab42fb53}\label{structTransform_adc6af70bf7caaf0ef883e196ab42fb53} 
-\mbox{\hyperlink{structVector2D}{Vector2D}} {\bfseries vel}
+\doxymbox{\hyperlink{structVector2D}{Vector2D}} {\bfseries vel}
 \begin{DoxyCompactList}\small\item\em Initial position, current position, and velocity vectors. \end{DoxyCompactList}\item 
 \Hypertarget{structTransform_aed2cde92529cda428813f16a7054d7a0}\label{structTransform_aed2cde92529cda428813f16a7054d7a0} 
-int {\bfseries height} = 50
+int {\bfseries height}
 \begin{DoxyCompactList}\small\item\em The height of the entity\textquotesingle{}s bounding box. \end{DoxyCompactList}\item 
 \Hypertarget{structTransform_ac161d5afc0737803f9cd4abd16c4697a}\label{structTransform_ac161d5afc0737803f9cd4abd16c4697a} 
-int {\bfseries width} = 50
+int {\bfseries width}
 \begin{DoxyCompactList}\small\item\em The width of the entity\textquotesingle{}s bounding box. \end{DoxyCompactList}\item 
 \Hypertarget{structTransform_a631712eb230305f58d164086d492701b}\label{structTransform_a631712eb230305f58d164086d492701b} 
-float {\bfseries scale} = 0.\+6f
+float {\bfseries scale}
 \begin{DoxyCompactList}\small\item\em The rendering scale. \end{DoxyCompactList}\item 
 \Hypertarget{structTransform_a25a3777aad28148d20cceb0f1900cec4}\label{structTransform_a25a3777aad28148d20cceb0f1900cec4} 
-float {\bfseries speed} = 240.\+0f
+float {\bfseries speed}
 \begin{DoxyCompactList}\small\item\em The movement speed multiplier. \end{DoxyCompactList}\item 
 \Hypertarget{structTransform_a8fed22a9d295cf0f27facf4cbe99724b}\label{structTransform_a8fed22a9d295cf0f27facf4cbe99724b} 
 int {\bfseries angle}
 \begin{DoxyCompactList}\small\item\em The rotation angle in degrees. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
+\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
 \begin{DoxyCompactList}\small\item\em Pointer to the entity that owns this component. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -104,12 +113,14 @@ Stores an entity\textquotesingle{}s position, velocity, scale, and rotation.
 
 This is a fundamental component for any entity that exists in the game world. Its position is updated based on its velocity each frame. 
 
+\label{doc-func-members}
+\Hypertarget{structTransform_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structTransform_a9f67e6f75148a2b7da067961e6d46902}\index{Transform@{Transform}!init@{init}}
 \index{init@{init}!Transform@{Transform}}
 \doxysubsubsection{\texorpdfstring{init()}{init()}}
 {\footnotesize\ttfamily \label{structTransform_a9f67e6f75148a2b7da067961e6d46902} 
-void Transform\+::init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Transform::\+init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -117,13 +128,13 @@ Initializes the transform by setting its position.
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
 
 \Hypertarget{structTransform_a4f24046feadc161265f75f821b162a22}\index{Transform@{Transform}!reload@{reload}}
 \index{reload@{reload}!Transform@{Transform}}
 \doxysubsubsection{\texorpdfstring{reload()}{reload()}}
 {\footnotesize\ttfamily \label{structTransform_a4f24046feadc161265f75f821b162a22} 
-void Transform\+::reload (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Transform::\+reload (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -131,13 +142,13 @@ Resets the position to its initial state.
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{Component}}.
 
-\Hypertarget{structTransform_a0067e69d59b0510d386bd6ffd5ddaeb6}\index{Transform@{Transform}!rotate@{rotate}}
+\Hypertarget{structTransform_a78e77163dc53d236a406bf44cb23a5f8}\index{Transform@{Transform}!rotate@{rotate}}
 \index{rotate@{rotate}!Transform@{Transform}}
 \doxysubsubsection{\texorpdfstring{rotate()}{rotate()}}
-{\footnotesize\ttfamily \label{structTransform_a0067e69d59b0510d386bd6ffd5ddaeb6} 
-void Transform\+::rotate (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structTransform_ada80898bd2a05f81a7a1b503c82737f6}{Rotations}}}]{rotation}{, }\item[{bool}]{anticlockwise}{}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structTransform_a78e77163dc53d236a406bf44cb23a5f8} 
+void Transform::\+rotate (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structTransform_a31e688ca1ae4127400768ab11fdbc814}{Rotation}}}]{rotation}{, }\item[{bool}]{anticlockwise}{}\end{DoxyParamCaption})}
 
 
 
@@ -145,16 +156,44 @@ Rotates the transform by a predefined amount.
 
 
 \begin{DoxyParams}{Parameters}
-{\em rotation} & The rotation to apply (NINETY or ONE\+\_\+\+EIGHTY). \\
+{\em rotation} & The rotation to apply ({\ttfamily DEG\+\_\+90} or {\ttfamily DEG\+\_\+180}). \\
 \hline
 {\em anticlockwise} & If true, rotates counter-\/clockwise. \\
 \hline
 \end{DoxyParams}
+\Hypertarget{structTransform_a6f727b1f52258a77ae4c10c4e5bd5e76}\index{Transform@{Transform}!rotateSurface@{rotateSurface}}
+\index{rotateSurface@{rotateSurface}!Transform@{Transform}}
+\doxysubsubsection{\texorpdfstring{rotateSurface()}{rotateSurface()}}
+{\footnotesize\ttfamily \label{structTransform_a6f727b1f52258a77ae4c10c4e5bd5e76} 
+SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*} Transform::\+rotate\+Surface (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Surface \texorpdfstring{$\ast$}{*}}]{surface}{, }\item[{\doxymbox{\hyperlink{structTransform_a31e688ca1ae4127400768ab11fdbc814}{Rotation}}}]{rot}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Creates a new 16-\/bit {\ttfamily SDL\+\_\+\+Surface} rotated by 0, 90, 180, or 270 degrees, preserving any source colorkey. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em surface} & Source 16-\/bit surface to rotate. \\
+\hline
+{\em rot} & Cardinal rotation enum ({\ttfamily DEG\+\_\+0}, {\ttfamily DEG\+\_\+90}, {\ttfamily DEG\+\_\+180}, {\ttfamily DEG\+\_\+270}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Newly allocated rotated {\ttfamily SDL\+\_\+\+Surface}, or nullptr on failure. 
+\end{DoxyReturn}
+Here is the caller graph for this function:\+
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{structTransform_a6f727b1f52258a77ae4c10c4e5bd5e76_icgraph}
+\end{center}
+\end{figure}
 \Hypertarget{structTransform_af8dca674026ec3d3140314995d5b7c53}\index{Transform@{Transform}!setAngle@{setAngle}}
 \index{setAngle@{setAngle}!Transform@{Transform}}
 \doxysubsubsection{\texorpdfstring{setAngle()}{setAngle()}}
 {\footnotesize\ttfamily \label{structTransform_af8dca674026ec3d3140314995d5b7c53} 
-void Transform\+::set\+Angle (\begin{DoxyParamCaption}\item[{double}]{angle}{}\end{DoxyParamCaption})}
+void Transform::\+set\+Angle (\begin{DoxyParamCaption}\item[{double}]{angle}{}\end{DoxyParamCaption})}
 
 
 
@@ -162,14 +201,14 @@ Sets the transform\textquotesingle{}s angle to a specific value.
 
 
 \begin{DoxyParams}{Parameters}
-{\em angle} & The new angle in degrees. \\
+{\em \doxylink{structTransform_a8fed22a9d295cf0f27facf4cbe99724b}{angle}} & The new angle in degrees. \\
 \hline
 \end{DoxyParams}
 \Hypertarget{structTransform_a95f43abca9677142b734c1536bf1b886}\index{Transform@{Transform}!update@{update}}
 \index{update@{update}!Transform@{Transform}}
 \doxysubsubsection{\texorpdfstring{update()}{update()}}
 {\footnotesize\ttfamily \label{structTransform_a95f43abca9677142b734c1536bf1b886} 
-void Transform\+::update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Transform::\+update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -177,11 +216,11 @@ Updates the position based on velocity, delta time, and time scale.
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
 
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Transform_8h}{Transform.\+h}}\item 
-src/Transform.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Transform_8h}{Transform.\+h}}\item 
+src/\+Transform.\+cpp\end{DoxyCompactItemize}

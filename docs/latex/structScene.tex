@@ -7,11 +7,11 @@ An abstract class representing a distinct part of the game, like a main menu or 
 
 
 
-{\ttfamily \#include $<$Scene.\+h$>$}
+{\ttfamily \+\#include $<$Scene.\+h$>$}
 
 
 
-Collaboration diagram for Scene\+:\nopagebreak
+Collaboration diagram for Scene:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -21,7 +21,7 @@ Collaboration diagram for Scene\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structScene_a56b1a969dde64f1a33b34cd136ceaa49}{Scene}} (std\+::string \mbox{\hyperlink{structScene_a44b2d6bffa153dda02f026f8533ceb08}{name}}, int \mbox{\hyperlink{structScene_a788a34d3985920dc587460a19ccf2733}{build\+Index}}, bool is\+Panel, bool is\+Locking, int \mbox{\hyperlink{structScene_ae69969ad40d0f10a8d7a7d0fc201ab9d}{layer}})
+\doxymbox{\hyperlink{structScene_a56b1a969dde64f1a33b34cd136ceaa49}{Scene}} (std::\+string \doxymbox{\hyperlink{structScene_a44b2d6bffa153dda02f026f8533ceb08}{name}}, int \doxymbox{\hyperlink{structScene_a788a34d3985920dc587460a19ccf2733}{build\+Index}}, bool is\+Panel, bool is\+Locking, int \doxymbox{\hyperlink{structScene_ae69969ad40d0f10a8d7a7d0fc201ab9d}{layer}})
 \begin{DoxyCompactList}\small\item\em Constructs a \doxylink{structScene}{Scene}. \end{DoxyCompactList}\item 
 \Hypertarget{structScene_a7edd8111e127173d2d06b571a177d7b1}\label{structScene_a7edd8111e127173d2d06b571a177d7b1} 
 virtual void {\bfseries init} ()=0
@@ -35,16 +35,16 @@ virtual void {\bfseries reload} ()=0
 \Hypertarget{structScene_a94fd9954ef4f4562e3c29e69f6f27e8c}\label{structScene_a94fd9954ef4f4562e3c29e69f6f27e8c} 
 virtual void {\bfseries reload\+With\+State} ()=0
 \begin{DoxyCompactList}\small\item\em Pure virtual function to reload the scene while preserving some state (e.\+g., UI state). \end{DoxyCompactList}\item 
-virtual void \mbox{\hyperlink{structScene_a01a5fa609184cdc9470f8ccaf6b34dcf}{handle\+Events}} (SDL\+\_\+\+Event \&event)=0
+virtual void \doxymbox{\hyperlink{structScene_a01a5fa609184cdc9470f8ccaf6b34dcf}{handle\+Events}} (SDL\+\_\+\+Event \&event)=0
 \begin{DoxyCompactList}\small\item\em Pure virtual function to handle scene-\/specific SDL events. \end{DoxyCompactList}\item 
 \Hypertarget{structScene_a789c16961aa1e316b2a4a05b95187546}\label{structScene_a789c16961aa1e316b2a4a05b95187546} 
 virtual void {\bfseries draw} ()=0
 \begin{DoxyCompactList}\small\item\em Pure virtual function for scene-\/specific drawing logic. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structScene_aaa7336b94069dd6a90968bf9f513022f}{add\+Entity\+To\+Scene}} (\mbox{\hyperlink{structEntity}{Entity}} \&entity)
+void \doxymbox{\hyperlink{structScene_aaa7336b94069dd6a90968bf9f513022f}{add\+Entity\+To\+Scene}} (\doxymbox{\hyperlink{structEntity}{Entity}} \&entity)
 \begin{DoxyCompactList}\small\item\em Registers an entity as belonging to this scene. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structScene_a6d94e9e8483bf03c6aa5d786fb2f948e}{remove\+Entity\+From\+Scene}} (\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}entity)
+void \doxymbox{\hyperlink{structScene_a6d94e9e8483bf03c6aa5d786fb2f948e}{remove\+Entity\+From\+Scene}} (\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}entity)
 \begin{DoxyCompactList}\small\item\em Removes an entity from this scene\textquotesingle{}s management. \end{DoxyCompactList}\item 
-bool \mbox{\hyperlink{structScene_a83e3e3fa5c0d62e01620acf29c7db751}{exists\+In\+Scene}} (\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}entity)
+bool \doxymbox{\hyperlink{structScene_a83e3e3fa5c0d62e01620acf29c7db751}{exists\+In\+Scene}} (\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}entity)
 \begin{DoxyCompactList}\small\item\em Checks if a specific entity is part of this scene. \end{DoxyCompactList}\item 
 \Hypertarget{structScene_a9a6078cc3fc29516f5409544ebd78c39}\label{structScene_a9a6078cc3fc29516f5409544ebd78c39} 
 void {\bfseries clear\+Scene} ()
@@ -55,15 +55,15 @@ void {\bfseries enable\+Scene} ()
 \Hypertarget{structScene_a3f612fa63b769ff431831701f1a36eb6}\label{structScene_a3f612fa63b769ff431831701f1a36eb6} 
 void {\bfseries disable\+Scene} ()
 \begin{DoxyCompactList}\small\item\em Deactivates all entities within the scene. \end{DoxyCompactList}\item 
-const bool \& \mbox{\hyperlink{structScene_afd4007289e6a1fab14313ec559cb3db8}{get\+Is\+Panel}} () const
+const bool \& \doxymbox{\hyperlink{structScene_afd4007289e6a1fab14313ec559cb3db8}{get\+Is\+Panel}} () const
 \begin{DoxyCompactList}\small\item\em Gets whether the scene is a UI panel. \end{DoxyCompactList}\item 
-const bool \& \mbox{\hyperlink{structScene_a6b6e6f58bf56b8a2f563687927e84ca3}{get\+Is\+Locking}} () const
+const bool \& \doxymbox{\hyperlink{structScene_a6b6e6f58bf56b8a2f563687927e84ca3}{get\+Is\+Locking}} () const
 \begin{DoxyCompactList}\small\item\em Gets whether the scene locks updates on lower layers. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{structScene_a44b2d6bffa153dda02f026f8533ceb08}\label{structScene_a44b2d6bffa153dda02f026f8533ceb08} 
-std\+::string {\bfseries name}
+std::\+string {\bfseries name}
 \begin{DoxyCompactList}\small\item\em The unique name of the scene. \end{DoxyCompactList}\item 
 \Hypertarget{structScene_a788a34d3985920dc587460a19ccf2733}\label{structScene_a788a34d3985920dc587460a19ccf2733} 
 int {\bfseries build\+Index}
@@ -81,12 +81,14 @@ An abstract class representing a distinct part of the game, like a main menu or 
 
 Manages a collection of entities that exist within it. 
 
+\label{doc-constructors}
+\Hypertarget{structScene_doc-constructors}
 \doxysubsection{Constructor \& Destructor Documentation}
 \Hypertarget{structScene_a56b1a969dde64f1a33b34cd136ceaa49}\index{Scene@{Scene}!Scene@{Scene}}
 \index{Scene@{Scene}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{Scene()}{Scene()}}
 {\footnotesize\ttfamily \label{structScene_a56b1a969dde64f1a33b34cd136ceaa49} 
-Scene\+::\+Scene (\begin{DoxyParamCaption}\item[{std\+::string}]{name}{, }\item[{int}]{build\+Index}{, }\item[{bool}]{is\+Panel}{, }\item[{bool}]{is\+Locking}{, }\item[{int}]{layer}{}\end{DoxyParamCaption})}
+Scene::\+\+Scene (\begin{DoxyParamCaption}\item[{std::\+string}]{name}{, }\item[{int}]{build\+Index}{, }\item[{bool}]{is\+Panel}{, }\item[{bool}]{is\+Locking}{, }\item[{int}]{layer}{}\end{DoxyParamCaption})}
 
 
 
@@ -94,25 +96,27 @@ Constructs a \doxylink{structScene}{Scene}.
 
 
 \begin{DoxyParams}{Parameters}
-{\em name} & The unique name of the scene. \\
+{\em \doxylink{structScene_a44b2d6bffa153dda02f026f8533ceb08}{name}} & The unique name of the scene. \\
 \hline
-{\em build\+Index} & The scene\textquotesingle{}s build index. \\
+{\em \doxylink{structScene_a788a34d3985920dc587460a19ccf2733}{build\+Index}} & The scene\textquotesingle{}s build index. \\
 \hline
 {\em is\+Panel} & True if this scene is a UI panel that can overlay other scenes. \\
 \hline
 {\em is\+Locking} & True if this scene should prevent updates in scenes on lower layers. \\
 \hline
-{\em layer} & The rendering and update layer. \\
+{\em \doxylink{structScene_ae69969ad40d0f10a8d7a7d0fc201ab9d}{layer}} & The rendering and update layer. \\
 \hline
 \end{DoxyParams}
 
 
+\label{doc-func-members}
+\Hypertarget{structScene_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structScene_aaa7336b94069dd6a90968bf9f513022f}\index{Scene@{Scene}!addEntityToScene@{addEntityToScene}}
 \index{addEntityToScene@{addEntityToScene}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{addEntityToScene()}{addEntityToScene()}}
 {\footnotesize\ttfamily \label{structScene_aaa7336b94069dd6a90968bf9f513022f} 
-void Scene\+::add\+Entity\+To\+Scene (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structEntity}{Entity}} \&}]{entity}{}\end{DoxyParamCaption})}
+void Scene::\+add\+Entity\+To\+Scene (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structEntity}{Entity}} \&}]{entity}{}\end{DoxyParamCaption})}
 
 
 
@@ -127,7 +131,7 @@ Registers an entity as belonging to this scene.
 \index{existsInScene@{existsInScene}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{existsInScene()}{existsInScene()}}
 {\footnotesize\ttfamily \label{structScene_a83e3e3fa5c0d62e01620acf29c7db751} 
-bool Scene\+::exists\+In\+Scene (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}}]{entity}{}\end{DoxyParamCaption})}
+bool Scene::\+exists\+In\+Scene (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}}]{entity}{}\end{DoxyParamCaption})}
 
 
 
@@ -141,7 +145,7 @@ Checks if a specific entity is part of this scene.
 \begin{DoxyReturn}{Returns}
 True if the entity is in the scene, false otherwise. 
 \end{DoxyReturn}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -152,7 +156,7 @@ Here is the caller graph for this function\+:\nopagebreak
 \index{getIsLocking@{getIsLocking}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{getIsLocking()}{getIsLocking()}}
 {\footnotesize\ttfamily \label{structScene_a6b6e6f58bf56b8a2f563687927e84ca3} 
-const bool \& Scene\+::get\+Is\+Locking (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+const bool \& Scene::\+get\+Is\+Locking (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
 
 
 
@@ -165,7 +169,7 @@ True if the scene is a locking scene.
 \index{getIsPanel@{getIsPanel}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{getIsPanel()}{getIsPanel()}}
 {\footnotesize\ttfamily \label{structScene_afd4007289e6a1fab14313ec559cb3db8} 
-const bool \& Scene\+::get\+Is\+Panel (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+const bool \& Scene::\+get\+Is\+Panel (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
 
 
 
@@ -174,7 +178,7 @@ Gets whether the scene is a UI panel.
 \begin{DoxyReturn}{Returns}
 True if the scene is a panel. 
 \end{DoxyReturn}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -185,7 +189,7 @@ Here is the caller graph for this function\+:\nopagebreak
 \index{handleEvents@{handleEvents}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{handleEvents()}{handleEvents()}}
 {\footnotesize\ttfamily \label{structScene_a01a5fa609184cdc9470f8ccaf6b34dcf} 
-virtual void Scene\+::handle\+Events (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Event \&}]{event}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+virtual void Scene::\+handle\+Events (\begin{DoxyParamCaption}\item[{SDL\+\_\+\+Event \&}]{event}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
 
 
 
@@ -200,7 +204,7 @@ Pure virtual function to handle scene-\/specific SDL events.
 \index{removeEntityFromScene@{removeEntityFromScene}!Scene@{Scene}}
 \doxysubsubsection{\texorpdfstring{removeEntityFromScene()}{removeEntityFromScene()}}
 {\footnotesize\ttfamily \label{structScene_a6d94e9e8483bf03c6aa5d786fb2f948e} 
-void Scene\+::remove\+Entity\+From\+Scene (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}}]{entity}{}\end{DoxyParamCaption})}
+void Scene::\+remove\+Entity\+From\+Scene (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*}}]{entity}{}\end{DoxyParamCaption})}
 
 
 
@@ -211,7 +215,7 @@ Removes an entity from this scene\textquotesingle{}s management.
 {\em entity} & The entity to remove. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -220,7 +224,7 @@ Here is the call graph for this function\+:\nopagebreak
 \end{figure}
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Scene_8h}{Scene.\+h}}\item 
-src/Scene.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Scene_8h}{Scene.\+h}}\item 
+src/\+Scene.\+cpp\end{DoxyCompactItemize}

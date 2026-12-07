@@ -1,48 +1,71 @@
 \doxysection{Constants.\+h}
 \hypertarget{Constants_8h_source}{}\label{Constants_8h_source}\index{include/Constants.h@{include/Constants.h}}
-\mbox{\hyperlink{Constants_8h}{Go to the documentation of this file.}}
+\doxymbox{\hyperlink{Constants_8h}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{00001\ }
 \DoxyCodeLine{00005\ }
 \DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
 \DoxyCodeLine{00007\ }
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <SDL2/SDL\_rect.h>}}
-\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <string>}}
-\DoxyCodeLine{00010\ }
-\DoxyCodeLine{00014\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{Constants_8h_ac691f71a1e791a19456911d213a8143f}{GroupLabels}}\ :\ std::size\_t\ \{}
-\DoxyCodeLine{00015\ \ \ \ \ MAP,}
-\DoxyCodeLine{00016\ \ \ \ \ PACMAN,}
-\DoxyCodeLine{00017\ \ \ \ \ GHOSTS,}
-\DoxyCodeLine{00018\ \ \ \ \ GHOST\_BAR,}
-\DoxyCodeLine{00019\ \ \ \ \ PELLETS,}
-\DoxyCodeLine{00020\ \ \ \ \ COLLIDERS,}
-\DoxyCodeLine{00021\ \ \ \ \ BUTTONS,}
-\DoxyCodeLine{00022\ \};}
-\DoxyCodeLine{00023\ }
-\DoxyCodeLine{00024\ \textcolor{comment}{//\ main}}
-\DoxyCodeLine{00025\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}{FPS\_CAP}}\ =\ 60;\ }
-\DoxyCodeLine{00026\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{float}\ \mbox{\hyperlink{Constants_8h_a8dc5ff637d6956de293b541e44a9ed4e}{FRAME\_DELAY}}\ =\ 1.0f\ /\ (float)\mbox{\hyperlink{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}{FPS\_CAP}};\ }
-\DoxyCodeLine{00027\ }
-\DoxyCodeLine{00028\ \textcolor{comment}{//\ ECS}}
-\DoxyCodeLine{00029\ \textcolor{keyword}{const}\ std::size\_t\ \mbox{\hyperlink{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}{MAX\_COMPONENTS}}\ =\ 32;\ }
-\DoxyCodeLine{00030\ \textcolor{keyword}{const}\ std::size\_t\ \mbox{\hyperlink{Constants_8h_ad59744fbb5d5fe498c1422756801fce6}{MAX\_GROUPS}}\ =\ 32;\ \ \ \ \ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#if\ \_\_GNUC\_\_\ ==\ 4\ \&\&\ \_\_GNUC\_MINOR\_\_\ <\ 7}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#define\ override\ }\textcolor{comment}{/*\ Ignored\ in\ GCC\ <\ 4.7\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#if\ \_\_GNUC\_\_\ ==\ 4\ \&\&\ \_\_GNUC\_MINOR\_\_\ <\ 6}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#define\ noexcept\ }\textcolor{comment}{/*\ Ignored\ in\ GCC\ <\ 4.6\ */}\textcolor{preprocessor}{}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#define\ nullptr\ NULL}}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{namespace\ }std\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{template}<\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00021\ \textcolor{keyword}{inline}\ std::string\ to\_string(T\ value)\ \{}
+\DoxyCodeLine{00022\ \ \ \ \ std::ostringstream\ os;}
+\DoxyCodeLine{00023\ \ \ \ \ os\ <<\ value;}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordflow}{return}\ os.str();}
+\DoxyCodeLine{00025\ \}}
+\DoxyCodeLine{00026\ \}\ \textcolor{comment}{//\ namespace\ std}}
+\DoxyCodeLine{00027\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#include\ <SDL2/SDL\_rect.h>}}
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#include\ <string>}}
 \DoxyCodeLine{00031\ }
-\DoxyCodeLine{00032\ \textcolor{comment}{//\ game}}
-\DoxyCodeLine{00033\ \textcolor{keyword}{const}\ SDL\_Point\ \mbox{\hyperlink{Constants_8h_a9933eff67efeb4a374d4ec801eb7c44a}{WINDOW\_SIZE}}\ \{\ 1366,\ 768\ \};\ }
-\DoxyCodeLine{00034\ }
-\DoxyCodeLine{00035\ \textcolor{comment}{//\ scene\ manager}}
-\DoxyCodeLine{00036\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{Constants_8h_a8b149dbb25cf3c7b2b32747b4c61d451}{MAX\_SCENE\_COUNT}}\ =\ 10;\ }
-\DoxyCodeLine{00037\ }
-\DoxyCodeLine{00038\ \textcolor{comment}{//\ counters}}
-\DoxyCodeLine{00039\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{Constants_8h_a191736070a43725b355e77d1f5aca17c}{SAMPLE\_COUNT}}\ =\ 10;\ }
-\DoxyCodeLine{00040\ }
-\DoxyCodeLine{00041\ \textcolor{comment}{//\ mouse}}
-\DoxyCodeLine{00042\ \textcolor{keyword}{const}\ std::string\ \mbox{\hyperlink{Constants_8h_aacda571ab5709e1d30f29dc301c13aec}{MOUSE\_TAG}}\ =\ \textcolor{stringliteral}{"{}mouse"{}};\ }
-\DoxyCodeLine{00043\ }
-\DoxyCodeLine{00044\ \textcolor{keyword}{const}\ std::string\ \mbox{\hyperlink{Constants_8h_af957daf65130df0f33ffdb3f1a97a4aa}{WALL\_TAG}}\ =\ \textcolor{stringliteral}{"{}wall"{}};\ }
-\DoxyCodeLine{00045\ }
-\DoxyCodeLine{00046\ \textcolor{comment}{//\ anim}}
-\DoxyCodeLine{00047\ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ ANIM\_ENTRY\ =}
-\DoxyCodeLine{00048\ \ \ \ \ \textcolor{stringliteral}{"{}animentry"{}};\ }
+\DoxyCodeLine{00035\ \textcolor{keyword}{enum}\ \doxymbox{\hyperlink{Constants_8h_ac691f71a1e791a19456911d213a8143f}{GroupLabels}}\ :\ std::size\_t\ \{}
+\DoxyCodeLine{00036\ \ \ \ \ MAP,}
+\DoxyCodeLine{00037\ \ \ \ \ PACMAN,}
+\DoxyCodeLine{00038\ \ \ \ \ GHOSTS,}
+\DoxyCodeLine{00039\ \ \ \ \ GHOST\_BAR,}
+\DoxyCodeLine{00040\ \ \ \ \ PELLETS,}
+\DoxyCodeLine{00041\ \ \ \ \ COLLIDERS,}
+\DoxyCodeLine{00042\ \ \ \ \ BUTTONS,}
+\DoxyCodeLine{00043\ \};}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \textcolor{comment}{//\ main}}
+\DoxyCodeLine{00046\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}{FPS\_CAP}}\ =\ 10;\ }
+\DoxyCodeLine{00047\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{Constants_8h_a8dc5ff637d6956de293b541e44a9ed4e}{FRAME\_DELAY}}\ =\ 1.0f\ /\ (float)\doxymbox{\hyperlink{Constants_8h_a22d0558ee434b9d1d225c989de09d44e}{FPS\_CAP}};\ }
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \textcolor{comment}{//\ ECS}}
+\DoxyCodeLine{00050\ \textcolor{keyword}{const}\ std::size\_t\ \doxymbox{\hyperlink{Constants_8h_a17f156982a410ef4a1cafb028b3040f5}{MAX\_COMPONENTS}}\ =\ 32;\ }
+\DoxyCodeLine{00051\ \textcolor{keyword}{const}\ std::size\_t\ \doxymbox{\hyperlink{Constants_8h_ad59744fbb5d5fe498c1422756801fce6}{MAX\_GROUPS}}\ =\ 32;\ \ \ \ \ }
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \textcolor{comment}{//\ game}}
+\DoxyCodeLine{00054\ \textcolor{keyword}{const}\ SDL\_Point\ \doxymbox{\hyperlink{Constants_8h_a9933eff67efeb4a374d4ec801eb7c44a}{WINDOW\_SIZE}}\ \{\ 480,\ 272\ \};\ }
+\DoxyCodeLine{00055\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{Constants_8h_a28f02065b9f8b3ebc51c2a902741727b}{DEFAULT\_TRANSFORM\_SPEED}}\ =\ 20.0f;\ }
+\DoxyCodeLine{00056\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{float}\ \doxymbox{\hyperlink{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890}{DEFAULT\_ANIMATION\_SPEED}}\ =\ 100.0f;\ }
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \textcolor{comment}{//\ scene\ manager}}
+\DoxyCodeLine{00059\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{Constants_8h_a8b149dbb25cf3c7b2b32747b4c61d451}{MAX\_SCENE\_COUNT}}\ =\ 10;\ }
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \textcolor{comment}{//\ counters}}
+\DoxyCodeLine{00062\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{Constants_8h_a191736070a43725b355e77d1f5aca17c}{SAMPLE\_COUNT}}\ =\ 10;\ }
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \textcolor{comment}{//\ mouse}}
+\DoxyCodeLine{00065\ \textcolor{keyword}{const}\ std::string\ \doxymbox{\hyperlink{Constants_8h_aacda571ab5709e1d30f29dc301c13aec}{MOUSE\_TAG}}\ =\ \textcolor{stringliteral}{"{}mouse"{}};\ }
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ \textcolor{keyword}{const}\ std::string\ \doxymbox{\hyperlink{Constants_8h_af957daf65130df0f33ffdb3f1a97a4aa}{WALL\_TAG}}\ =\ \textcolor{stringliteral}{"{}wall"{}};\ }
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \textcolor{comment}{//\ anim}}
+\DoxyCodeLine{00070\ \textcolor{keyword}{static}\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ ANIM\_ENTRY\ =}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{stringliteral}{"{}animentry"{}};\ }
 
 \end{DoxyCode}

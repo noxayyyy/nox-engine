@@ -1,33 +1,29 @@
 <map id="include/Transform.h" name="include/Transform.h">
-<area shape="rect" id="Node000001" title="Defines the component for managing an entity&#39;s position, rotation, and scale." alt="" coords="616,5,766,33"/>
-<area shape="rect" id="Node000002" href="$Collider_8h.html" title="Defines a component for collision detection." alt="" coords="322,81,455,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="622,40,443,83,442,78,621,35"/>
-<area shape="rect" id="Node000004" href="$Components_8h.html" title="A convenience header to include all standard engine components." alt="" coords="509,308,676,336"/>
-<area shape="poly" id="edge12_Node000001_Node000004" title=" " alt="" coords="692,49,685,112,668,185,638,246,602,309,598,306,634,243,663,183,680,111,687,48"/>
-<area shape="rect" id="Node000006" href="$MouseTracker_8h.html" title="Defines a component that tracks the mouse position and state." alt="" coords="481,157,653,184"/>
-<area shape="poly" id="edge13_Node000001_Node000006" title=" " alt="" coords="673,47,580,158,576,154,669,43"/>
-<area shape="rect" id="Node000009" href="$Sprites_8h.html" title="Defines the component for rendering a static or animated sprite." alt="" coords="737,157,866,184"/>
-<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="712,44,794,155,790,158,707,47"/>
-<area shape="rect" id="Node000011" href="$Tile_8h.html" title="Defines a component representing a single tile in a grid&#45;based map." alt="" coords="874,232,982,260"/>
-<area shape="poly" id="edge20_Node000001_Node000011" title=" " alt="" coords="730,39,804,87,844,119,881,155,908,195,926,231,921,233,904,197,877,158,841,123,801,91,727,43"/>
-<area shape="rect" id="Node000003" href="$Button_8h.html" title="Defines a clickable UI button component." alt="" coords="402,232,529,260"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="404,121,461,231,457,233,400,124"/>
-<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="312,116,282,128,258,143,246,162,245,172,249,183,271,215,298,241,330,262,365,279,439,302,509,314,508,319,438,307,363,284,328,267,295,245,267,218,245,186,240,172,241,160,254,139,279,123,310,111"/>
-<area shape="rect" id="Node000005" href="$Controller_8h.html" title="Defines a keyboard input controller component for player&#45;controlled entities." alt="" coords="259,157,406,184"/>
-<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="371,123,344,158,340,155,367,119"/>
-<area shape="poly" id="edge7_Node000002_Node000006" title=" " alt="" coords="435,112,536,154,534,159,433,117"/>
-<area shape="rect" id="Node000007" href="$Scene_8h.html" title="Defines the abstract base class for all game scenes." alt="" coords="48,157,171,184"/>
-<area shape="poly" id="edge10_Node000002_Node000007" title=" " alt="" coords="325,116,160,159,159,154,324,110"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="503,266,571,305,569,310,500,270"/>
-<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="346,197,364,229,391,258,419,275,448,289,510,307,508,312,447,294,416,280,388,262,360,232,341,200"/>
-<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="538,196,485,234,482,230,535,192"/>
-<area shape="poly" id="edge9_Node000006_Node000004" title=" " alt="" coords="574,199,593,307,587,308,569,200"/>
+<area shape="rect" id="Node000001" title="Defines the component for managing an entity&#39;s position, rotation, and scale." alt="" coords="563,5,712,33"/>
+<area shape="rect" id="Node000002" href="$Animator_8h.html" title="Defines a state&#45;machine&#45;based animation component for entities." alt="" coords="830,81,973,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="700,35,857,80,852,81,699,40"/>
+<area shape="rect" id="Node000003" href="$Components_8h.html" title="A convenience header to include all standard engine components." alt="" coords="530,232,697,260"/>
+<area shape="poly" id="edge11_Node000001_Node000003" title=" " alt="" coords="626,46,616,82,611,124,610,167,614,233,610,230,605,167,606,124,611,80,622,49"/>
+<area shape="rect" id="Node000004" href="$Collider_8h.html" title="Defines a component for collision detection." alt="" coords="299,81,432,109"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="572,38,415,83,414,78,577,36"/>
+<area shape="rect" id="Node000006" href="$MouseTracker_8h.html" title="Defines a component that tracks the mouse position and state." alt="" coords="404,157,576,184"/>
+<area shape="poly" id="edge12_Node000001_Node000006" title=" " alt="" coords="613,42,570,83,502,158,499,154,566,79,608,44"/>
+<area shape="rect" id="Node000009" href="$Sprites_8h.html" title="Defines the component for rendering a static sprite surface." alt="" coords="625,81,754,109"/>
+<area shape="poly" id="edge13_Node000001_Node000009" title=" " alt="" coords="657,43,683,81,678,80,655,48"/>
+<area shape="rect" id="Node000010" href="$Tile_8h.html" title="Defines a component representing a single tile in a grid&#45;based map." alt="" coords="702,157,810,184"/>
+<area shape="poly" id="edge17_Node000001_Node000010" title=" " alt="" coords="713,36,745,54,769,80,776,99,776,121,765,158,761,154,771,120,771,100,765,82,741,58,712,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="888,120,860,156,825,187,794,203,762,216,698,235,697,229,760,211,792,198,821,182,856,152,883,123"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="368,122,376,155,383,170,393,182,423,205,458,222,495,233,533,242,528,242,493,238,456,227,420,210,389,186,379,172,371,156,365,126"/>
+<area shape="rect" id="Node000005" href="$Controller_8h.html" title="Defines a GPIO button input controller component for player&#45;controlled entities." alt="" coords="181,157,329,184"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="336,116,276,159,273,154,331,118"/>
+<area shape="poly" id="edge7_Node000004_Node000006" title=" " alt="" coords="402,114,470,156,465,156,400,120"/>
+<area shape="rect" id="Node000007" href="$Scene_8h.html" title="Defines the abstract base class for all game scenes." alt="" coords="33,157,157,184"/>
+<area shape="poly" id="edge9_Node000004_Node000007" title=" " alt="" coords="302,115,144,159,143,154,304,111"/>
+<area shape="poly" id="edge6_Node000005_Node000003" title=" " alt="" coords="335,185,552,231,546,232,334,191"/>
+<area shape="poly" id="edge8_Node000006_Node000003" title=" " alt="" coords="526,190,594,232,589,231,524,195"/>
 <area shape="rect" id="Node000008" href="$SceneManager_8h.html" title="Defines the manager for loading, updating, and transitioning between scenes." alt="" coords="5,232,185,260"/>
-<area shape="poly" id="edge11_Node000007_Node000008" title=" " alt="" coords="107,200,100,232,95,231,101,199"/>
-<area shape="poly" id="edge17_Node000009_Node000004" title=" " alt="" coords="816,198,822,230,820,247,813,262,792,278,758,291,677,311,675,305,757,286,789,273,809,258,815,245,817,230,811,199"/>
-<area shape="rect" id="Node000010" href="$Animator_8h.html" title="Defines a state&#45;machine&#45;based animation component for entities." alt="" coords="655,232,799,260"/>
-<area shape="poly" id="edge15_Node000009_Node000010" title=" " alt="" coords="779,198,742,234,738,230,775,194"/>
-<area shape="poly" id="edge18_Node000009_Node000011" title=" " alt="" coords="839,190,907,230,905,234,836,195"/>
-<area shape="poly" id="edge16_Node000010_Node000004" title=" " alt="" coords="691,270,617,310,615,305,689,265"/>
-<area shape="poly" id="edge19_Node000011_Node000004" title=" " alt="" coords="859,265,653,310,652,305,858,260"/>
+<area shape="poly" id="edge10_Node000007_Node000008" title=" " alt="" coords="97,198,97,233,93,231,93,202"/>
+<area shape="poly" id="edge14_Node000009_Node000003" title=" " alt="" coords="679,121,622,234,619,230,674,124"/>
+<area shape="poly" id="edge15_Node000009_Node000010" title=" " alt="" coords="713,118,747,157,742,155,711,123"/>
+<area shape="poly" id="edge16_Node000010_Node000003" title=" " alt="" coords="720,191,640,234,638,229,715,192"/>
 </map>

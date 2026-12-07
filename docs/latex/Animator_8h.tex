@@ -1,22 +1,26 @@
-\doxysection{include/\+Animator.h File Reference}
+\doxysection{include/\+\+Animator.h File Reference}
 \hypertarget{Animator_8h}{}\label{Animator_8h}\index{include/Animator.h@{include/Animator.h}}
 
 
 Defines a state-\/machine-\/based animation component for entities.  
 
 
-{\ttfamily \#include "{}Sprites.\+h"{}}\newline
-{\ttfamily \#include $<$memory$>$}\newline
-{\ttfamily \#include $<$unordered\+\_\+map$>$}\newline
-Include dependency graph for Animator.\+h\+:\nopagebreak
+{\ttfamily \+\#include "{}Constants.\+h"{}}\newline
+{\ttfamily \+\#include "{}Texture\+Manager.\+h"{}}\newline
+{\ttfamily \+\#include "{}Transform.\+h"{}}\newline
+{\ttfamily \+\#include $<$SDL2/\+\+SDL\+\_\+surface.\+h$>$}\newline
+{\ttfamily \+\#include $<$memory$>$}\newline
+{\ttfamily \+\#include $<$unordered\+\_\+map$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+Include dependency graph for Animator.\+h:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=350pt]{Animator_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
-\nopagebreak
+This graph shows which files directly or indirectly include this file:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -26,11 +30,13 @@ This graph shows which files directly or indirectly include this file\+:
 \doxysubsubsection*{Classes}
 \begin{DoxyCompactItemize}
 \item 
-struct \mbox{\hyperlink{structAnimator}{Animator}}
+struct \doxymbox{\hyperlink{structAnimator}{Animator}}
 \begin{DoxyCompactList}\small\item\em Manages sprite sheet animations and transitions between them using a state machine. \end{DoxyCompactList}\item 
-struct \mbox{\hyperlink{structAnimator_1_1Animation}{Animator\+::\+Animation}}
+struct \doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{Animator::\+\+Anim\+Frame}}
+\begin{DoxyCompactList}\small\item\em Holds pre-\/rotated {\ttfamily SDL\+\_\+\+Surface} frames for a single animation across all 4 cardinal angles ({\ttfamily DEG\+\_\+0}, {\ttfamily DEG\+\_\+90}, {\ttfamily DEG\+\_\+180}, {\ttfamily DEG\+\_\+270}). \end{DoxyCompactList}\item 
+struct \doxymbox{\hyperlink{structAnimator_1_1Animation}{Animator::\+\+Animation}}
 \begin{DoxyCompactList}\small\item\em Represents a single, self-\/contained animation sequence. \end{DoxyCompactList}\item 
-struct \mbox{\hyperlink{structAnimator_1_1Edge}{Animator\+::\+Edge}}
+struct \doxymbox{\hyperlink{structAnimator_1_1Edge}{Animator::\+\+Edge}}
 \begin{DoxyCompactList}\small\item\em Defines a transition edge between two animations in the state machine. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 

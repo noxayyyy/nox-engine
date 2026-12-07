@@ -1,0 +1,15 @@
+<map id="Collider::isColliding" name="Collider::isColliding">
+<area shape="rect" id="Node000001" title="Checks if this collider is currently colliding with any collider of a specific tag." alt="" coords="5,56,153,84"/>
+<area shape="rect" id="Node000002" href="$structCollider.html#a80a564c1cb6930ffc7810f559381a5e4" title="Constructs a fully configured Collider." alt="" coords="217,29,346,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="153,58,204,53,199,54,154,63"/>
+<area shape="rect" id="Node000004" href="$structEntity.html#ad5ce9d4246498a5a2ffd163a2d38c98f" title="Retrieves a component from the entity." alt="" coords="201,81,363,109"/>
+<area shape="poly" id="edge5_Node000001_Node000004" title=" " alt="" coords="153,76,188,83,183,83,153,82"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="247,28,241,20,246,11,260,5,282,3,306,5,320,14,315,14,304,10,282,8,261,10,249,15,247,20,252,30"/>
+<area shape="rect" id="Node000003" href="$structCollider.html#a6b79610fbf8052480ee21ca2f7b3fbd5" title="Executes the collision callback function." alt="" coords="416,29,567,57"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="347,49,403,52,398,52,347,54"/>
+<area shape="poly" id="edge4_Node000003_Node000002" title=" " alt="" coords="413,35,362,37,362,32,418,34"/>
+<area shape="rect" id="Node000005" href="$ECS_8h.html#a6618a945314f27cb6b96b1a770a33c36" title="Gets the unique ID for a given component type." alt="" coords="411,81,572,109"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="363,93,398,95,393,95,363,98"/>
+<area shape="rect" id="Node000006" href="$ECS_8h.html#a506292c7895583d174f94fd9b1f5b1e3" title="Generates a unique ID for a new component type at runtime." alt="" coords="620,81,811,109"/>
+<area shape="poly" id="edge7_Node000005_Node000006" title=" " alt="" coords="573,93,607,95,602,95,573,98"/>
+</map>

@@ -1,65 +1,89 @@
 \doxysection{Animator.\+h}
 \hypertarget{Animator_8h_source}{}\label{Animator_8h_source}\index{include/Animator.h@{include/Animator.h}}
-\mbox{\hyperlink{Animator_8h}{Go to the documentation of this file.}}
+\doxymbox{\hyperlink{Animator_8h}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{00001\ }
 \DoxyCodeLine{00005\ }
-\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Sprites_8h}{Sprites.h}}"{}}}
-\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <memory>}}
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ <unordered\_map>}}
-\DoxyCodeLine{00009\ }
-\DoxyCodeLine{00015\ \textcolor{keyword}{struct\ }Animator\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{structComponent}{Component}}\ \{}
-\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{struct\ }Animation\ \{}
-\DoxyCodeLine{00021\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ \mbox{\hyperlink{structAnimator_1_1Animation_acd06cfe73803393f46c8edeca6230579}{id}};\ \ \ \ \ \ \ \ \ \ }
-\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structAnimator_1_1Animation_a601ea6202862535ec720150aecab37f8}{frames}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ }
-\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ SDL\_Texture*\ \mbox{\hyperlink{structAnimator_1_1Animation_a7978793e8615eb44486843a0ea72666b}{texture}};\ \ \ \ }
-\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}}\ =\ 100;\ \ \ \ \ \ \ \ \ }
-\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{structAnimator_1_1Animation_a263600b19edbf1bf843c7cfc584cb1a3}{loop}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
-\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{structAnimator_1_1Animation_a309d420a31e2da9522188aec21ff5b6f}{reversible}}\ =\ \textcolor{keyword}{false};\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Constants_8h}{Constants.h}}"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{TextureManager_8h}{TextureManager.h}}"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Transform_8h}{Transform.h}}"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <SDL2/SDL\_surface.h>}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <unordered\_map>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{struct\ }Animator\ :\ \textcolor{keyword}{public}\ \doxymbox{\hyperlink{structComponent}{Component}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{AnimFrame}}\ \{}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ std::vector<SDL\_Surface*>\ rot[4];}
 \DoxyCodeLine{00027\ }
-\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ Animation();}
-\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ Animation(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ \textcolor{keywordtype}{id});}
-\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ Animation(}
-\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ \textcolor{keywordtype}{id},\ SDL\_Point\ frameSize,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ texPath,\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}}\ =\ 100,}
-\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ isLooping\ =\ \textcolor{keyword}{true},\ \textcolor{keywordtype}{bool}\ isReversible\ =\ \textcolor{keyword}{false}}
-\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ );}
-\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \string~Animation();}
-\DoxyCodeLine{00048\ \ \ \ \ \};}
-\DoxyCodeLine{00049\ }
-\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keyword}{struct\ }Edge\ \{}
-\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ std::vector<std::shared\_ptr<bool>>\ \mbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}};\ }
-\DoxyCodeLine{00056\ }
-\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ Edge();}
-\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ Edge(std::vector<std::shared\_ptr<bool>>\ \mbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}});}
-\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \string~Edge();}
-\DoxyCodeLine{00064\ }
-\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{structAnimator_1_1Edge_a58af165137d9797b872f07b80584e907}{canTraverse}}()\ \textcolor{keyword}{const};}
-\DoxyCodeLine{00070\ \ \ \ \ \};}
-\DoxyCodeLine{00071\ }
-\DoxyCodeLine{00072\ \ \ \ \ Animator();}
-\DoxyCodeLine{00073\ \ \ \ \ \string~Animator();}
-\DoxyCodeLine{00074\ }
-\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structAnimator_a399c69a70f729b5a9f5d3cd463da020b}{init}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00082\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structAnimator_a59b9903253d8ce084048f7600e956735}{update}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structAnimator_a23e378fb2dc1cb48c685015ddc885c29}{draw}}()\ \textcolor{keyword}{override};}
-\DoxyCodeLine{00087\ }
-\DoxyCodeLine{00096\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structAnimator_a48a95ea818a364fbd5fd2140b4120cf1}{addAnimation}}(}
-\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ texPath,\ \textcolor{keywordtype}{int}\ speed\ =\ 100,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ isLooping\ =\ \textcolor{keyword}{true},}
-\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ isReversible\ =\ \textcolor{keyword}{false}}
-\DoxyCodeLine{00099\ \ \ \ \ );}
-\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{void}}
-\DoxyCodeLine{00107\ \ \ \ \ \mbox{\hyperlink{structAnimator_a11922ec826afced3bfac9098fa55b8ea}{addEdge}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ idFrom,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ idTo,\ std::vector<std::shared\_ptr<bool>>\ conditions);}
-\DoxyCodeLine{00112\ \ \ \ \ std::string\ \mbox{\hyperlink{structAnimator_a05dbf02b17e983baa9984133df8900e9}{getCurrAnimID}}();}
-\DoxyCodeLine{00113\ }
-\DoxyCodeLine{00114\ \textcolor{keyword}{private}:}
-\DoxyCodeLine{00115\ \ \ \ \ std::shared\_ptr<Animation>\ currentAnimation;}
-\DoxyCodeLine{00116\ }
-\DoxyCodeLine{00117\ \ \ \ \ \mbox{\hyperlink{structSprites}{Sprites}}*\ sprite;}
-\DoxyCodeLine{00118\ \ \ \ \ SDL\_Point\ frameSize;}
-\DoxyCodeLine{00119\ }
-\DoxyCodeLine{00120\ \ \ \ \ std::unordered\_map<const\ char*,\ std::shared\_ptr<Animation>>\ animations;}
-\DoxyCodeLine{00121\ \ \ \ \ std::unordered\_map<const\ char*,\ std::unordered\_map<const\ char*,\ Edge>>\ adjMatrix;}
-\DoxyCodeLine{00122\ \};}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structAnimator_1_1AnimFrame_ae87f36b9fc50822a6b5ac494b1d53eb6}{clean}}()\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ 4;\ i++)\ \{}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keyword}{auto}*\ s\ :\ rot[i])\ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!s)\ \textcolor{keywordflow}{continue};}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ SDL\_FreeSurface(s);}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rot[i].clear();}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00040\ \ \ \ \ \};}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keyword}{struct\ }Animation\ \{}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \doxymbox{\hyperlink{structAnimator_1_1Animation_af39bf1b232eb4f9190fd0aab2d062ad6}{id}};\ }
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_a601ea6202862535ec720150aecab37f8}{frames}};\ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{AnimFrame}}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_a51c87315a426efb6f95aea1e143b95f5}{anim\_frame}};\ }
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_a263600b19edbf1bf843c7cfc584cb1a3}{loop}};\ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_a309d420a31e2da9522188aec21ff5b6f}{reversible}};\ \ \ \ \ \ }
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ Animation();}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ Animation(\textcolor{keyword}{const}\ std::string\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ Animation(}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \textcolor{keywordtype}{id},\ SDL\_Rect\ rect,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ texPath,}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_a7c1e3cda189e256fcc68279e11937fd7}{speed}}\ =\ \doxymbox{\hyperlink{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890}{DEFAULT\_ANIMATION\_SPEED}},\ \textcolor{keywordtype}{bool}\ isLooping\ =\ \textcolor{keyword}{true},\ \textcolor{keywordtype}{bool}\ isReversible\ =\ \textcolor{keyword}{false}}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{00073\ }
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{structAnimator_1_1AnimFrame}{Animator::AnimFrame}}\ \doxymbox{\hyperlink{structAnimator_1_1Animation_ad9a7252e0bf12f295247fd8bd0757b68}{LoadFrame}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ path,\ SDL\_Rect\ rect);}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \string~Animation();}
+\DoxyCodeLine{00083\ \ \ \ \ \};}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keyword}{struct\ }Edge\ \{}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ std::vector<std::shared\_ptr<bool>>\ \doxymbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}};\ }
+\DoxyCodeLine{00091\ }
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ Edge();}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ Edge(std::vector<std::shared\_ptr<bool>>\ \doxymbox{\hyperlink{structAnimator_1_1Edge_a8f36bd0d7382ff64a167ecbabc2439d0}{conditions}});}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \string~Edge();}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{bool}\ \doxymbox{\hyperlink{structAnimator_1_1Edge_a08c4a8beadc129a5461143229b4f4df1}{canTraverse}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00105\ \ \ \ \ \};}
+\DoxyCodeLine{00106\ }
+\DoxyCodeLine{00107\ \ \ \ \ Animator();}
+\DoxyCodeLine{00108\ \ \ \ \ \string~Animator();}
+\DoxyCodeLine{00109\ }
+\DoxyCodeLine{00114\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structAnimator_a399c69a70f729b5a9f5d3cd463da020b}{init}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structAnimator_a59b9903253d8ce084048f7600e956735}{update}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00122\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structAnimator_a23e378fb2dc1cb48c685015ddc885c29}{draw}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00132\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structAnimator_aa369eb6f51c0c9d3b4669cee33cb813e}{addAnimation}}(}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ texPath,\ \textcolor{keywordtype}{int}\ speed\ =\ \doxymbox{\hyperlink{Constants_8h_a5964076ea7c36ab1a9cd9ba456721890}{DEFAULT\_ANIMATION\_SPEED}},}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ isLooping\ =\ \textcolor{keyword}{true},\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{bool}\ isReversible\ =\ \textcolor{keyword}{false}}
+\DoxyCodeLine{00135\ \ \ \ \ );}
+\DoxyCodeLine{00142\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structAnimator_a203b0dd80b14888549ffc2d09d12372e}{addEdge}}(}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\ idFrom,\ \textcolor{keyword}{const}\ std::string\ idTo,}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ std::vector<std::shared\_ptr<bool>>\ conditions}
+\DoxyCodeLine{00145\ \ \ \ \ );}
+\DoxyCodeLine{00150\ \ \ \ \ std::string\ \doxymbox{\hyperlink{structAnimator_a05dbf02b17e983baa9984133df8900e9}{getCurrAnimID}}();}
+\DoxyCodeLine{00151\ }
+\DoxyCodeLine{00152\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00153\ \ \ \ \ std::shared\_ptr<Animation>\ currentAnimation;}
+\DoxyCodeLine{00154\ \ \ \ \ SDL\_Rect\ frameRect;}
+\DoxyCodeLine{00155\ \ \ \ \ SDL\_Rect\ destRect;}
+\DoxyCodeLine{00156\ \ \ \ \ \doxymbox{\hyperlink{structTransform}{Transform}}*\ transform;}
+\DoxyCodeLine{00157\ }
+\DoxyCodeLine{00158\ \ \ \ \ std::unordered\_map<std::string,\ std::shared\_ptr<Animation>>\ animations;}
+\DoxyCodeLine{00159\ \ \ \ \ std::unordered\_map<std::string,\ std::unordered\_map<std::string,\ Edge>>\ adjMatrix;}
+\DoxyCodeLine{00160\ \};}
 
 \end{DoxyCode}

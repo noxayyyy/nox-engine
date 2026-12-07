@@ -1,9 +1,4 @@
 var searchData=
 [
-  ['scene_0',['Scene',['../structScene.html#a56b1a969dde64f1a33b34cd136ceaa49',1,'Scene']]],
-  ['setangle_1',['setAngle',['../structTransform.html#af8dca674026ec3d3140314995d5b7c53',1,'Transform']]],
-  ['setpause_2',['setPause',['../classGame.html#a474f21af42dbf8a9644a8472af45b611',1,'Game']]],
-  ['settex_3',['setTex',['../structText.html#a8791ce14f2670ec8fa98f9de34414e90',1,'Text']]],
-  ['sprites_4',['Sprites',['../structSprites.html#a90c58c4968e7c990a5accd46b58cefd7',1,'Sprites::Sprites(const char *tex)'],['../structSprites.html#ad43a62cd40b3edd7bb1b4a4193ab1dc6',1,'Sprites::Sprites(const char *tex, int nFrames, int mSpeed, bool loop)']]],
-  ['subtract_5',['subtract',['../structVector2D.html#a3fbdf27adf2e0f546e2d2dde8e29fc8c',1,'Vector2D']]]
+  ['zero_0',['zero',['../structVector2D.html#a71c2a3a356c2c20dc2307d47d47dc349',1,'Vector2D']]]
 ];

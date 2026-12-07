@@ -1,0 +1,5 @@
+<map id="Sprites::Sprites" name="Sprites::Sprites">
+<area shape="rect" id="Node000001" title="Constructs a sprite from an image file path." alt="" coords="173,5,292,33"/>
+<area shape="rect" id="Node000002" href="$structSprites.html#a33a07aa5ee596a324d1ee903d1796a5e" title="Declared constructor for animated sprites (unimplemented on this branch; use Animator instead)." alt="" coords="5,5,125,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,19,125,22,125,17,160,19"/>
+</map>

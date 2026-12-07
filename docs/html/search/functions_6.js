@@ -1,17 +1,6 @@
 var searchData=
 [
-  ['game_0',['Game',['../classGame.html#ad59df6562a58a614fda24622d3715b65',1,'Game']]],
-  ['getcomponent_1',['getComponent',['../structEntity.html#ad5ce9d4246498a5a2ffd163a2d38c98f',1,'Entity']]],
-  ['getcomponenttypeid_2',['getComponentTypeID',['../ECS_8h.html#a6618a945314f27cb6b96b1a770a33c36',1,'ECS.h']]],
-  ['getcurranimid_3',['getCurrAnimID',['../structAnimator.html#a05dbf02b17e983baa9984133df8900e9',1,'Animator']]],
-  ['getcurrentscene_4',['getCurrentScene',['../structSceneManager.html#ad307aea07c7664dcdcd8a18ac41fce89',1,'SceneManager']]],
-  ['getgroupmembers_5',['getGroupMembers',['../structManager.html#a5e1017b17f0612ad6a2b5dad02efad5c',1,'Manager']]],
-  ['getid_6',['getID',['../structEntity.html#acf456649975d568c848741a38bf3fa1f',1,'Entity']]],
-  ['getislocking_7',['getIsLocking',['../structScene.html#a6b6e6f58bf56b8a2f563687927e84ca3',1,'Scene']]],
-  ['getispanel_8',['getIsPanel',['../structScene.html#afd4007289e6a1fab14313ec559cb3db8',1,'Scene']]],
-  ['getmousebuttonpressed_9',['getMouseButtonPressed',['../structMouseTracker.html#af9a7225b5f043ca4eac2bdbee0aafcdb',1,'MouseTracker']]],
-  ['getnewcomponenttypeid_10',['getNewComponentTypeID',['../ECS_8h.html#a506292c7895583d174f94fd9b1f5b1e3',1,'ECS.h']]],
-  ['getpaused_11',['getPaused',['../classGame.html#aa153f0da6707884d25383acc9fd711f1',1,'Game']]],
-  ['getsizeofsurface_12',['GetSizeOfSurface',['../structTextureManager.html#affabc7a219da0e5c10988c64f9a97466',1,'TextureManager']]],
-  ['ghostspawn_13',['ghostSpawn',['../classGame.html#adbbce2f78e1de148e187a4bc70b493d7',1,'Game']]]
+  ['init_0',['init',['../structAnimator.html#a399c69a70f729b5a9f5d3cd463da020b',1,'Animator::init()'],['../structCollider.html#aed04ad82be15bcba1d3dc6a09f76dae6',1,'Collider::init()'],['../structController.html#afd3de74c4b224affca8fb73bc75374a9',1,'Controller::init()'],['../structComponent.html#a162f8cdc070537a71f2ad0b5e763b86f',1,'Component::init()'],['../classGame.html#a6fb6ab188f447a0b1448f77426a2ad79',1,'Game::init()'],['../structMouseTracker.html#a1b92139b782973f6dbe135f9be3158a7',1,'MouseTracker::init()'],['../structScene.html#a7edd8111e127173d2d06b571a177d7b1',1,'Scene::init()'],['../structSprites.html#ac4bef9081db1e53ea8e764d4c21239ea',1,'Sprites::init()'],['../structTile.html#a2d57b6b85f16bb978f2f4f60b265bf9e',1,'Tile::init()'],['../structTransform.html#a9f67e6f75148a2b7da067961e6d46902',1,'Transform::init()']]],
+  ['isactive_1',['isActive',['../structEntity.html#aea1c1568b4123d989c5310697030ad77',1,'Entity']]],
+  ['iscolliding_2',['isColliding',['../structCollider.html#a85674840f74c21d7a3dd39f8cde86c75',1,'Collider']]]
 ];

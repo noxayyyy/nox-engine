@@ -1,27 +1,29 @@
 \doxysection{Texture\+Manager.\+h}
 \hypertarget{TextureManager_8h_source}{}\label{TextureManager_8h_source}\index{include/TextureManager.h@{include/TextureManager.h}}
-\mbox{\hyperlink{TextureManager_8h}{Go to the documentation of this file.}}
+\doxymbox{\hyperlink{TextureManager_8h}{Go to the documentation of this file.}}
 \begin{DoxyCode}{0}
 \DoxyCodeLine{00001\ }
 \DoxyCodeLine{00005\ }
 \DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once}}
 \DoxyCodeLine{00007\ }
-\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Game_8h}{Game.h}}"{}}}
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{Game_8h}{Game.h}}"{}}}
 \DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <SDL2/SDL\_render.h>}}
-\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <SDL2/SDL\_ttf.h>}}
-\DoxyCodeLine{00011\ }
-\DoxyCodeLine{00017\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structTextureManager}{TextureManager}}\ \{}
-\DoxyCodeLine{00018\ \textcolor{keyword}{public}:}
-\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keyword}{static}\ TTF\_Font*\ \mbox{\hyperlink{structTextureManager_a5cb81454baf19b530a84c08ddb2e3024}{font}};\ }
-\DoxyCodeLine{00020\ }
-\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Point\ \mbox{\hyperlink{structTextureManager_affabc7a219da0e5c10988c64f9a97466}{GetSizeOfSurface}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ fileName);}
-\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Texture*\ \mbox{\hyperlink{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597}{LoadTexture}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ fileName);}
-\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Texture*\ \mbox{\hyperlink{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597}{LoadTexture}}(\textcolor{keyword}{const}\ SDL\_Colour\ colour,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ text);}
-\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Texture*\ \mbox{\hyperlink{structTextureManager_a8cf0937165b2ce8ce8514bcaf50c3597}{LoadTexture}}(SDL\_Rect\&\ rect,\ SDL\_Colour\ colour);}
-\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8}{DrawTexture}}(SDL\_Texture*\ tex,\ SDL\_Rect\&\ src,\ SDL\_Rect\&\ dest);}
-\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8}{DrawTexture}}(SDL\_Texture*\ tex,\ SDL\_Rect\&\ dest);}
-\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8}{DrawTexture}}(SDL\_Texture*\ tex,\ SDL\_Rect\&\ src,\ SDL\_Rect\&\ dest,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ angle);}
-\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{structTextureManager_aec4ea2167d0b919edeb74a5db3cf7ff8}{DrawTexture}}(SDL\_Texture*\ tex,\ SDL\_Rect\&\ dest,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ angle);}
-\DoxyCodeLine{00075\ \};}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{comment}{//\ \#include\ <SDL2/SDL\_ttf.h>}}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00019\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{structTextureManager}{TextureManager}}\ \{}
+\DoxyCodeLine{00020\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{comment}{//\ static\ TTF\_Font*\ font;\ ///<\ The\ global\ font\ used\ for\ text\ rendering.}}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Point\ \doxymbox{\hyperlink{structTextureManager_affabc7a219da0e5c10988c64f9a97466}{GetSizeOfSurface}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ fileName);}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Surface*\ \doxymbox{\hyperlink{structTextureManager_a621ffe60e343035b7385fe67b50d2e36}{LoadSurface}}(\textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ fileName);}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{comment}{//\ static\ SDL\_Texture*\ LoadTexture(const\ SDL\_Colour\ colour,\ const\ char*\ text);}}
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keyword}{static}\ SDL\_Surface*\ \doxymbox{\hyperlink{structTextureManager_a621ffe60e343035b7385fe67b50d2e36}{LoadSurface}}(SDL\_Rect\&\ rect,\ SDL\_Colour\ colour);}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structTextureManager_aeb0bfa19be7f9e5c954622702d733862}{DrawSurface}}(SDL\_Surface*\ surface,\ SDL\_Rect\&\ src,\ SDL\_Rect\&\ dest);}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structTextureManager_aeb0bfa19be7f9e5c954622702d733862}{DrawSurface}}(SDL\_Surface*\ surface,\ SDL\_Rect\&\ dest);}
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}}
+\DoxyCodeLine{00064\ \ \ \ \ \doxymbox{\hyperlink{structTextureManager_aeb0bfa19be7f9e5c954622702d733862}{DrawSurface}}(SDL\_Surface*\ surface,\ SDL\_Rect\&\ src,\ SDL\_Rect\&\ dest,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ angle);}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{structTextureManager_aeb0bfa19be7f9e5c954622702d733862}{DrawSurface}}(SDL\_Surface*\ surface,\ SDL\_Rect\&\ dest,\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ angle);}
+\DoxyCodeLine{00072\ \};}
 
 \end{DoxyCode}

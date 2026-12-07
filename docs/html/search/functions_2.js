@@ -1,11 +1,13 @@
 var searchData=
 [
-  ['calcavg_0',['calcAvg',['../structFPS.html#aebad3ebf6b14fbf70a5f2b8a7d1e1b84',1,'FPS']]],
-  ['callsceneevents_1',['callSceneEvents',['../structSceneManager.html#a665f2125a95a37a8c96af8a3ea489d15',1,'SceneManager']]],
-  ['cantraverse_2',['canTraverse',['../structAnimator_1_1Edge.html#a58af165137d9797b872f07b80584e907',1,'Animator::Edge']]],
-  ['centretext_3',['centreText',['../structText.html#ae74b78f8759c0db114a86db64b6d8d67',1,'Text']]],
-  ['changetext_4',['changeText',['../structText.html#ab1d94af2f78ab8ec80e50cdb88402380',1,'Text']]],
-  ['clean_5',['clean',['../classGame.html#ad4f36a72a2d06696f7973788606f57fc',1,'Game']]],
-  ['clearscene_6',['clearScene',['../structScene.html#a9a6078cc3fc29516f5409544ebd78c39',1,'Scene']]],
-  ['collider_7',['Collider',['../structCollider.html#a80a564c1cb6930ffc7810f559381a5e4',1,'Collider::Collider(std::string tag, std::function&lt; void(Collider &amp;other)&gt; onCollision, bool isTrigger=false, bool isStatic=false, bool considerVel=false, bool isUi=false)'],['../structCollider.html#a923208f36ba5546c434755626cf04181',1,'Collider::Collider(std::string tag)']]]
+  ['delcomponent_0',['delComponent',['../structEntity.html#a0c59911f0b4747b26e004796d5a9f85d',1,'Entity']]],
+  ['deleteallcomponents_1',['deleteAllComponents',['../structEntity.html#a43953614bae5e98da168015ec31f994a',1,'Entity']]],
+  ['delgroup_2',['delGroup',['../structEntity.html#a6c56a84be807fa655c42141d982bef54',1,'Entity']]],
+  ['destroyall_3',['destroyAll',['../structManager.html#aa6fcc1945934b4c4cf7c5f0e308d3709',1,'Manager']]],
+  ['disable_4',['disable',['../structEntity.html#a1a4a3c76da92e326a7a9b701ccdd570e',1,'Entity']]],
+  ['disablescene_5',['disableScene',['../structScene.html#a3f612fa63b769ff431831701f1a36eb6',1,'Scene']]],
+  ['divide_6',['divide',['../structVector2D.html#adcb60dafb901de5bd96c0e078f5adfee',1,'Vector2D']]],
+  ['draw_7',['draw',['../structAnimator.html#a23e378fb2dc1cb48c685015ddc885c29',1,'Animator::draw()'],['../structComponent.html#a2fc563e2f7e0c20902fc4f9d5e69e02a',1,'Component::draw()'],['../structEntity.html#a7666f416dd0d1fce0f1133f78df44476',1,'Entity::draw()'],['../structManager.html#ad688d8d92b4d0c1049913500ca9ba9f3',1,'Manager::draw()'],['../structScene.html#a789c16961aa1e316b2a4a05b95187546',1,'Scene::draw()'],['../structSprites.html#acf0999cbe0c8a23f168b357cab07b3d4',1,'Sprites::draw()']]],
+  ['drawscene_8',['drawScene',['../structSceneManager.html#ab3b6a9d787bc950ad83ec50c0688f752',1,'SceneManager']]],
+  ['drawsurface_9',['DrawSurface',['../structTextureManager.html#aeb0bfa19be7f9e5c954622702d733862',1,'TextureManager::DrawSurface(SDL_Surface *surface, SDL_Rect &amp;src, SDL_Rect &amp;dest)'],['../structTextureManager.html#a9a777d9895677c8a4637e6312f03b976',1,'TextureManager::DrawSurface(SDL_Surface *surface, SDL_Rect &amp;dest)'],['../structTextureManager.html#aeddc54b204a0ad6b9fb2030c184eb550',1,'TextureManager::DrawSurface(SDL_Surface *surface, SDL_Rect &amp;src, SDL_Rect &amp;dest, const double angle)'],['../structTextureManager.html#a80ebc08128787fb8231a0fa65b1b9288',1,'TextureManager::DrawSurface(SDL_Surface *surface, SDL_Rect &amp;dest, const double angle)']]]
 ];

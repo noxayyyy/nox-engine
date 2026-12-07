@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['points_0',['Points',['../structPoints.html',1,'']]]
+  ['vector2d_0',['Vector2D',['../structVector2D.html',1,'']]]
 ];

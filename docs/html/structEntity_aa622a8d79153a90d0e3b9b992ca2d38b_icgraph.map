@@ -1,5 +1,7 @@
 <map id="Entity::hasComponent" name="Entity::hasComponent">
-<area shape="rect" id="Node000001" title="Checks if the entity has a component of a specific type." alt="" coords="219,5,383,33"/>
+<area shape="rect" id="Node000001" title="Checks if the entity has a component of a specific type." alt="" coords="219,32,383,60"/>
 <area shape="rect" id="Node000002" href="$structEntity.html#aafe23d7d7ea7f427ca40454edcae460e" title="Adds a component to the entity." alt="" coords="5,5,171,33"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,22,171,22,171,16,203,16"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,34,171,32,171,27,206,33"/>
+<area shape="rect" id="Node000003" href="$structCollider.html#aec6345e2c307d0a680360352f35e1779" title="Updates the collider&#39;s position and checks for collisions against other colliders." alt="" coords="26,57,150,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,58,151,66,150,61,206,57"/>
 </map>

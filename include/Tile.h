@@ -12,7 +12,7 @@
 
 /**
  * @brief A component that represents one square in a tilemap.
- * @details This is a convenience component that combines a Transform and a Sprite
+ * @details This is a convenience component that combines a Transform and a Sprites component
  * and holds data specific to its role in a map, like its ID.
  */
 struct Tile : public Component {
@@ -22,7 +22,7 @@ public:
 
 	SDL_Rect tileRect; ///< The rectangle defining the tile's position and size.
 	int tileID;        ///< The identifier for the type of tile (e.g., wall, path).
-	const char* path;  ///< The file path to the tile's texture.
+	const char* path;  ///< The file path to the tile's sprite image.
 
 	/**
 	 * @brief Constructs a Tile.

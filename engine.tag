@@ -1,23 +1,16 @@
 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
-<tagfile doxygen_version="1.13.2">
+<tagfile doxygen_version="1.16.1">
   <compound kind="file">
     <name>Animator.h</name>
     <path>include/</path>
     <filename>Animator_8h.html</filename>
-    <includes id="Sprites_8h" name="Sprites.h" local="yes" import="no" module="no" objc="no">Sprites.h</includes>
+    <includes id="Constants_8h" name="Constants.h" local="yes" import="no" module="no" objc="no">Constants.h</includes>
+    <includes id="TextureManager_8h" name="TextureManager.h" local="yes" import="no" module="no" objc="no">TextureManager.h</includes>
+    <includes id="Transform_8h" name="Transform.h" local="yes" import="no" module="no" objc="no">Transform.h</includes>
     <class kind="struct">Animator</class>
+    <class kind="struct">Animator::AnimFrame</class>
     <class kind="struct">Animator::Animation</class>
     <class kind="struct">Animator::Edge</class>
-  </compound>
-  <compound kind="file">
-    <name>Button.h</name>
-    <path>include/</path>
-    <filename>Button_8h.html</filename>
-    <includes id="Collider_8h" name="Collider.h" local="yes" import="no" module="no" objc="no">Collider.h</includes>
-    <includes id="MouseTracker_8h" name="MouseTracker.h" local="yes" import="no" module="no" objc="no">MouseTracker.h</includes>
-    <includes id="Text_8h" name="Text.h" local="yes" import="no" module="no" objc="no">Text.h</includes>
-    <includes id="TextureManager_8h" name="TextureManager.h" local="yes" import="no" module="no" objc="no">TextureManager.h</includes>
-    <class kind="struct">Button</class>
   </compound>
   <compound kind="file">
     <name>Collider.h</name>
@@ -33,13 +26,10 @@
     <path>include/</path>
     <filename>Components_8h.html</filename>
     <includes id="Animator_8h" name="Animator.h" local="yes" import="no" module="no" objc="no">Animator.h</includes>
-    <includes id="Button_8h" name="Button.h" local="yes" import="no" module="no" objc="no">Button.h</includes>
     <includes id="Collider_8h" name="Collider.h" local="yes" import="no" module="no" objc="no">Collider.h</includes>
     <includes id="Controller_8h" name="Controller.h" local="yes" import="no" module="no" objc="no">Controller.h</includes>
-    <includes id="Counters_8h" name="Counters.h" local="yes" import="no" module="no" objc="no">Counters.h</includes>
     <includes id="MouseTracker_8h" name="MouseTracker.h" local="yes" import="no" module="no" objc="no">MouseTracker.h</includes>
     <includes id="Sprites_8h" name="Sprites.h" local="yes" import="no" module="no" objc="no">Sprites.h</includes>
-    <includes id="Text_8h" name="Text.h" local="yes" import="no" module="no" objc="no">Text.h</includes>
     <includes id="Tile_8h" name="Tile.h" local="yes" import="no" module="no" objc="no">Tile.h</includes>
     <includes id="Transform_8h" name="Transform.h" local="yes" import="no" module="no" objc="no">Transform.h</includes>
   </compound>
@@ -90,6 +80,20 @@
       <arglist></arglist>
     </member>
     <member kind="variable">
+      <type>const float</type>
+      <name>DEFAULT_TRANSFORM_SPEED</name>
+      <anchorfile>Constants_8h.html</anchorfile>
+      <anchor>a28f02065b9f8b3ebc51c2a902741727b</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="variable">
+      <type>const float</type>
+      <name>DEFAULT_ANIMATION_SPEED</name>
+      <anchorfile>Constants_8h.html</anchorfile>
+      <anchor>a5964076ea7c36ab1a9cd9ba456721890</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="variable">
       <type>const int</type>
       <name>MAX_SCENE_COUNT</name>
       <anchorfile>Constants_8h.html</anchorfile>
@@ -125,14 +129,6 @@
     <includes id="Collider_8h" name="Collider.h" local="yes" import="no" module="no" objc="no">Collider.h</includes>
     <includes id="ECS_8h" name="ECS.h" local="yes" import="no" module="no" objc="no">ECS.h</includes>
     <class kind="struct">Controller</class>
-  </compound>
-  <compound kind="file">
-    <name>Counters.h</name>
-    <path>include/</path>
-    <filename>Counters_8h.html</filename>
-    <includes id="Text_8h" name="Text.h" local="yes" import="no" module="no" objc="no">Text.h</includes>
-    <class kind="struct">FPS</class>
-    <class kind="struct">Points</class>
   </compound>
   <compound kind="file">
     <name>ECS.h</name>
@@ -200,14 +196,6 @@
     <class kind="struct">Sprites</class>
   </compound>
   <compound kind="file">
-    <name>Text.h</name>
-    <path>include/</path>
-    <filename>Text_8h.html</filename>
-    <includes id="ECS_8h" name="ECS.h" local="yes" import="no" module="no" objc="no">ECS.h</includes>
-    <includes id="TextureManager_8h" name="TextureManager.h" local="yes" import="no" module="no" objc="no">TextureManager.h</includes>
-    <class kind="struct">Text</class>
-  </compound>
-  <compound kind="file">
     <name>TextureManager.h</name>
     <path>include/</path>
     <filename>TextureManager_8h.html</filename>
@@ -245,21 +233,28 @@
       <type></type>
       <name>Animation</name>
       <anchorfile>structAnimator_1_1Animation.html</anchorfile>
-      <anchor>ab56e862376a0f56cf99544761475d31a</anchor>
-      <arglist>(const char *id)</arglist>
+      <anchor>ac8dd7be13def0fa2af386a40d9f1dcf8</anchor>
+      <arglist>(const std::string id)</arglist>
     </member>
     <member kind="function">
       <type></type>
       <name>Animation</name>
       <anchorfile>structAnimator_1_1Animation.html</anchorfile>
-      <anchor>a853555faca34e37e4135b31b02d998dc</anchor>
-      <arglist>(const char *id, SDL_Point frameSize, const char *texPath, int speed=100, bool isLooping=true, bool isReversible=false)</arglist>
+      <anchor>adffafa5d97b533a2db3b8d52ee8c5243</anchor>
+      <arglist>(const std::string id, SDL_Rect rect, const char *texPath, int speed=DEFAULT_ANIMATION_SPEED, bool isLooping=true, bool isReversible=false)</arglist>
+    </member>
+    <member kind="function">
+      <type>Animator::AnimFrame</type>
+      <name>LoadFrame</name>
+      <anchorfile>structAnimator_1_1Animation.html</anchorfile>
+      <anchor>ad9a7252e0bf12f295247fd8bd0757b68</anchor>
+      <arglist>(const char *path, SDL_Rect rect)</arglist>
     </member>
     <member kind="variable">
-      <type>const char *</type>
+      <type>const std::string</type>
       <name>id</name>
       <anchorfile>structAnimator_1_1Animation.html</anchorfile>
-      <anchor>acd06cfe73803393f46c8edeca6230579</anchor>
+      <anchor>af39bf1b232eb4f9190fd0aab2d062ad6</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -270,10 +265,10 @@
       <arglist></arglist>
     </member>
     <member kind="variable">
-      <type>SDL_Texture *</type>
-      <name>texture</name>
+      <type>AnimFrame</type>
+      <name>anim_frame</name>
       <anchorfile>structAnimator_1_1Animation.html</anchorfile>
-      <anchor>a7978793e8615eb44486843a0ea72666b</anchor>
+      <anchor>a51c87315a426efb6f95aea1e143b95f5</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">
@@ -302,6 +297,7 @@
     <name>Animator</name>
     <filename>structAnimator.html</filename>
     <base>Component</base>
+    <class kind="struct">Animator::AnimFrame</class>
     <class kind="struct">Animator::Animation</class>
     <class kind="struct">Animator::Edge</class>
     <member kind="function">
@@ -329,15 +325,15 @@
       <type>void</type>
       <name>addAnimation</name>
       <anchorfile>structAnimator.html</anchorfile>
-      <anchor>a48a95ea818a364fbd5fd2140b4120cf1</anchor>
-      <arglist>(const char *id, const char *texPath, int speed=100, const bool isLooping=true, const bool isReversible=false)</arglist>
+      <anchor>aa369eb6f51c0c9d3b4669cee33cb813e</anchor>
+      <arglist>(const std::string id, const char *texPath, int speed=DEFAULT_ANIMATION_SPEED, const bool isLooping=true, const bool isReversible=false)</arglist>
     </member>
     <member kind="function">
       <type>void</type>
       <name>addEdge</name>
       <anchorfile>structAnimator.html</anchorfile>
-      <anchor>a11922ec826afced3bfac9098fa55b8ea</anchor>
-      <arglist>(const char *idFrom, const char *idTo, std::vector&lt; std::shared_ptr&lt; bool &gt; &gt; conditions)</arglist>
+      <anchor>a203b0dd80b14888549ffc2d09d12372e</anchor>
+      <arglist>(const std::string idFrom, const std::string idTo, std::vector&lt; std::shared_ptr&lt; bool &gt; &gt; conditions)</arglist>
     </member>
     <member kind="function">
       <type>std::string</type>
@@ -348,57 +344,14 @@
     </member>
   </compound>
   <compound kind="struct">
-    <name>Button</name>
-    <filename>structButton.html</filename>
-    <base>Component</base>
-    <member kind="function">
-      <type></type>
-      <name>Button</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>ab254bfae7efdeabe2a474d39b260c19b</anchor>
-      <arglist>(std::string inStr, int x, int y, int w, int h, float scale, SDL_Colour defColour, SDL_Colour hoverColour, SDL_Colour textColour, std::function&lt; void()&gt; func)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Button</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>a6af6a898011243f6e8e9c2ec6a41a4cf</anchor>
-      <arglist>(std::string inStr, int x, int y, int w, int h, float scale, std::function&lt; void()&gt; func)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Button</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>a4c24ca26da1399b4ece25bdd05d27d98</anchor>
-      <arglist>(std::string inStr, int x, int y, int w, int h, std::function&lt; void()&gt; func)</arglist>
-    </member>
+    <name>Animator::AnimFrame</name>
+    <filename>structAnimator_1_1AnimFrame.html</filename>
     <member kind="function">
       <type>void</type>
-      <name>init</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>a94132a198aa03cd94f0337d29109b20c</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>update</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>abda97f1ae8e081da3dbd0b77a27cad9d</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>reload</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>ac73fe4dc081674c116aabe8145386332</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>draw</name>
-      <anchorfile>structButton.html</anchorfile>
-      <anchor>af4d14cf544d8e0620f4ffcd7984103f7</anchor>
-      <arglist>() override</arglist>
+      <name>clean</name>
+      <anchorfile>structAnimator_1_1AnimFrame.html</anchorfile>
+      <anchor>ae87f36b9fc50822a6b5ac494b1d53eb6</anchor>
+      <arglist>()</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -441,10 +394,10 @@
       <arglist>(Collider &amp;other)</arglist>
     </member>
     <member kind="function">
-      <type>const bool</type>
+      <type>bool</type>
       <name>isColliding</name>
       <anchorfile>structCollider.html</anchorfile>
-      <anchor>a6b742fe2cb5dd449723ff4148de4a959</anchor>
+      <anchor>a85674840f74c21d7a3dd39f8cde86c75</anchor>
       <arglist>(std::string collTag)</arglist>
     </member>
     <member kind="variable">
@@ -507,20 +460,6 @@
     </member>
     <member kind="function">
       <type>void</type>
-      <name>updateKeyDown</name>
-      <anchorfile>structController.html</anchorfile>
-      <anchor>a5a7be803734580a81e16cf0fe3a47e54</anchor>
-      <arglist>(SDL_Keycode key)</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>updateKeyUp</name>
-      <anchorfile>structController.html</anchorfile>
-      <anchor>af7e5d63f1095f76c5c5deac68a42dbd3</anchor>
-      <arglist>(SDL_Keycode key)</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
       <name>update</name>
       <anchorfile>structController.html</anchorfile>
       <anchor>a612e598a359e9327b6bb625c7b377ee7</anchor>
@@ -545,10 +484,10 @@
       <arglist>(std::vector&lt; std::shared_ptr&lt; bool &gt; &gt; conditions)</arglist>
     </member>
     <member kind="function">
-      <type>const bool</type>
+      <type>bool</type>
       <name>canTraverse</name>
       <anchorfile>structAnimator_1_1Edge.html</anchorfile>
-      <anchor>a58af165137d9797b872f07b80584e907</anchor>
+      <anchor>a08c4a8beadc129a5461143229b4f4df1</anchor>
       <arglist>() const</arglist>
     </member>
     <member kind="variable">
@@ -682,67 +621,6 @@
       <arglist>() const</arglist>
     </member>
   </compound>
-  <compound kind="struct">
-    <name>FPS</name>
-    <filename>structFPS.html</filename>
-    <base>Text</base>
-    <member kind="function">
-      <type></type>
-      <name>FPS</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>a13e40904f5a2cb6a2909d144e29a0cf4</anchor>
-      <arglist>(std::string inStr)</arglist>
-    </member>
-    <member kind="function">
-      <type>float</type>
-      <name>calcAvg</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>aebad3ebf6b14fbf70a5f2b8a7d1e1b84</anchor>
-      <arglist>()</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>update</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>a2eb4adf219fe41837ef4e48ff4ada160</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>reload</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>adfc6d925757aafc98ea17e9540b866df</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>af0a355f99999e8690c9d450f9464bfe3</anchor>
-      <arglist>(std::string inStr, int x, int y, float scale, SDL_Color color)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>a5ecdd4b00938ce0c10f14fa52a1f8a88</anchor>
-      <arglist>(std::string inStr, int x, int y, float scale)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>a3708b595d0ef813e44b22c07bed5c34a</anchor>
-      <arglist>(std::string inStr, int x, int y)</arglist>
-    </member>
-    <member kind="variable">
-      <type>int</type>
-      <name>value</name>
-      <anchorfile>structFPS.html</anchorfile>
-      <anchor>a56699d62767d20dd0732f31025839c94</anchor>
-      <arglist></arglist>
-    </member>
-  </compound>
   <compound kind="class">
     <name>Game</name>
     <filename>classGame.html</filename>
@@ -817,11 +695,18 @@
       <arglist>(bool pause)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static const bool</type>
+      <type>static bool</type>
       <name>getPaused</name>
       <anchorfile>classGame.html</anchorfile>
-      <anchor>aa153f0da6707884d25383acc9fd711f1</anchor>
+      <anchor>a6782fd97360f7aaa16d76c794a7d51ae</anchor>
       <arglist>()</arglist>
+    </member>
+    <member kind="function" static="yes">
+      <type>static char</type>
+      <name>getBtnState</name>
+      <anchorfile>classGame.html</anchorfile>
+      <anchor>abd27bde0a23e3c02ade9602402a39ba0</anchor>
+      <arglist>(int idx)</arglist>
     </member>
     <member kind="variable" static="yes">
       <type>static float</type>
@@ -845,10 +730,10 @@
       <arglist></arglist>
     </member>
     <member kind="variable" static="yes">
-      <type>static SDL_Renderer *</type>
-      <name>renderer</name>
+      <type>static SDL_Surface *</type>
+      <name>screen</name>
       <anchorfile>classGame.html</anchorfile>
-      <anchor>ae5164c37c0dc74cfb56041174017bf57</anchor>
+      <anchor>acc0f346d45bb53307b52acc9cc65912d</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable" static="yes">
@@ -952,65 +837,11 @@
       <arglist>() override</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static const bool</type>
+      <type>static bool</type>
       <name>getMouseButtonPressed</name>
       <anchorfile>structMouseTracker.html</anchorfile>
-      <anchor>af9a7225b5f043ca4eac2bdbee0aafcdb</anchor>
+      <anchor>a94ba670c8c8425b849259f2ba0eb7ca6</anchor>
       <arglist>()</arglist>
-    </member>
-  </compound>
-  <compound kind="struct">
-    <name>Points</name>
-    <filename>structPoints.html</filename>
-    <base>Text</base>
-    <member kind="function">
-      <type></type>
-      <name>Points</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>a9be248b584db504e01bcf09009de0956</anchor>
-      <arglist>(std::string inStr)</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>update</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>adad983d6f230a1e9ccb71a2dd87d1516</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>reload</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>a9b6c82fcf421a12d2ca76483622fdfbb</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>af0a355f99999e8690c9d450f9464bfe3</anchor>
-      <arglist>(std::string inStr, int x, int y, float scale, SDL_Color color)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>a5ecdd4b00938ce0c10f14fa52a1f8a88</anchor>
-      <arglist>(std::string inStr, int x, int y, float scale)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>a3708b595d0ef813e44b22c07bed5c34a</anchor>
-      <arglist>(std::string inStr, int x, int y)</arglist>
-    </member>
-    <member kind="variable">
-      <type>int</type>
-      <name>value</name>
-      <anchorfile>structPoints.html</anchorfile>
-      <anchor>a15e92100b114c6783de5a570530d7fea</anchor>
-      <arglist></arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -1232,15 +1063,15 @@
       <type></type>
       <name>Sprites</name>
       <anchorfile>structSprites.html</anchorfile>
-      <anchor>a90c58c4968e7c990a5accd46b58cefd7</anchor>
-      <arglist>(const char *tex)</arglist>
+      <anchor>aeff65f4e8cab5d890a6d4419961ddb0a</anchor>
+      <arglist>(const char *surface_path)</arglist>
     </member>
     <member kind="function">
       <type></type>
       <name>Sprites</name>
       <anchorfile>structSprites.html</anchorfile>
-      <anchor>ad43a62cd40b3edd7bb1b4a4193ab1dc6</anchor>
-      <arglist>(const char *tex, int nFrames, int mSpeed, bool loop)</arglist>
+      <anchor>a33a07aa5ee596a324d1ee903d1796a5e</anchor>
+      <arglist>(const char *surface_path, int nFrames, int mSpeed, bool loop)</arglist>
     </member>
     <member kind="function">
       <type>void</type>
@@ -1272,67 +1103,6 @@
     </member>
   </compound>
   <compound kind="struct">
-    <name>Text</name>
-    <filename>structText.html</filename>
-    <base>Component</base>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>af0a355f99999e8690c9d450f9464bfe3</anchor>
-      <arglist>(std::string inStr, int x, int y, float scale, SDL_Color color)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>a5ecdd4b00938ce0c10f14fa52a1f8a88</anchor>
-      <arglist>(std::string inStr, int x, int y, float scale)</arglist>
-    </member>
-    <member kind="function">
-      <type></type>
-      <name>Text</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>a3708b595d0ef813e44b22c07bed5c34a</anchor>
-      <arglist>(std::string inStr, int x, int y)</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>update</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>aec022b3d70204a615b0d107975dfb518</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>draw</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>a8f486a54a21fafc7a5dfb75975f1621f</anchor>
-      <arglist>() override</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>changeText</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>ab1d94af2f78ab8ec80e50cdb88402380</anchor>
-      <arglist>(std::string text)</arglist>
-    </member>
-    <member kind="function">
-      <type>void</type>
-      <name>centreText</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>ae74b78f8759c0db114a86db64b6d8d67</anchor>
-      <arglist>(SDL_Rect &amp;parentRect)</arglist>
-    </member>
-    <member kind="function" protection="protected">
-      <type>void</type>
-      <name>setTex</name>
-      <anchorfile>structText.html</anchorfile>
-      <anchor>a8791ce14f2670ec8fa98f9de34414e90</anchor>
-      <arglist>(const char *text)</arglist>
-    </member>
-  </compound>
-  <compound kind="struct">
     <name>TextureManager</name>
     <filename>structTextureManager.html</filename>
     <member kind="function" static="yes">
@@ -1343,60 +1113,46 @@
       <arglist>(const char *fileName)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static SDL_Texture *</type>
-      <name>LoadTexture</name>
+      <type>static SDL_Surface *</type>
+      <name>LoadSurface</name>
       <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>a8cf0937165b2ce8ce8514bcaf50c3597</anchor>
+      <anchor>a621ffe60e343035b7385fe67b50d2e36</anchor>
       <arglist>(const char *fileName)</arglist>
     </member>
     <member kind="function" static="yes">
-      <type>static SDL_Texture *</type>
-      <name>LoadTexture</name>
+      <type>static SDL_Surface *</type>
+      <name>LoadSurface</name>
       <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>af0ef10e05ccd7d1cffd18eef53295a2d</anchor>
-      <arglist>(const SDL_Colour colour, const char *text)</arglist>
-    </member>
-    <member kind="function" static="yes">
-      <type>static SDL_Texture *</type>
-      <name>LoadTexture</name>
-      <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>ae93507f1515dbfa355cc2b6d8980ad32</anchor>
+      <anchor>a92df7d56de44c1afcd8b9bdc5b7958f0</anchor>
       <arglist>(SDL_Rect &amp;rect, SDL_Colour colour)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
-      <name>DrawTexture</name>
+      <name>DrawSurface</name>
       <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>aec4ea2167d0b919edeb74a5db3cf7ff8</anchor>
-      <arglist>(SDL_Texture *tex, SDL_Rect &amp;src, SDL_Rect &amp;dest)</arglist>
+      <anchor>aeb0bfa19be7f9e5c954622702d733862</anchor>
+      <arglist>(SDL_Surface *surface, SDL_Rect &amp;src, SDL_Rect &amp;dest)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
-      <name>DrawTexture</name>
+      <name>DrawSurface</name>
       <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>a7023e6a32143039536b93f4d2f4c20a9</anchor>
-      <arglist>(SDL_Texture *tex, SDL_Rect &amp;dest)</arglist>
+      <anchor>a9a777d9895677c8a4637e6312f03b976</anchor>
+      <arglist>(SDL_Surface *surface, SDL_Rect &amp;dest)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
-      <name>DrawTexture</name>
+      <name>DrawSurface</name>
       <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>aef20b2103e28306a714abf1161d41174</anchor>
-      <arglist>(SDL_Texture *tex, SDL_Rect &amp;src, SDL_Rect &amp;dest, const double angle)</arglist>
+      <anchor>aeddc54b204a0ad6b9fb2030c184eb550</anchor>
+      <arglist>(SDL_Surface *surface, SDL_Rect &amp;src, SDL_Rect &amp;dest, const double angle)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static void</type>
-      <name>DrawTexture</name>
+      <name>DrawSurface</name>
       <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>a0a7be48af9b877305284415aea6ec09f</anchor>
-      <arglist>(SDL_Texture *tex, SDL_Rect &amp;dest, const double angle)</arglist>
-    </member>
-    <member kind="variable" static="yes">
-      <type>static TTF_Font *</type>
-      <name>font</name>
-      <anchorfile>structTextureManager.html</anchorfile>
-      <anchor>a5cb81454baf19b530a84c08ddb2e3024</anchor>
-      <arglist></arglist>
+      <anchor>a80ebc08128787fb8231a0fa65b1b9288</anchor>
+      <arglist>(SDL_Surface *surface, SDL_Rect &amp;dest, const double angle)</arglist>
     </member>
   </compound>
   <compound kind="struct">
@@ -1421,8 +1177,8 @@
       <type>void</type>
       <name>resizeTile</name>
       <anchorfile>structTile.html</anchorfile>
-      <anchor>a2a78af6e82cf111b1d078f8c96a444ab</anchor>
-      <arglist>(int w, int h, float scale=0.64f)</arglist>
+      <anchor>a3b14441afb78f900462e8cd5e457d527</anchor>
+      <arglist>(int w, int h, float scale)</arglist>
     </member>
     <member kind="variable">
       <type>Transform *</type>
@@ -1466,9 +1222,9 @@
     <base>Component</base>
     <member kind="enumeration">
       <type></type>
-      <name>Rotations</name>
+      <name>Rotation</name>
       <anchorfile>structTransform.html</anchorfile>
-      <anchor>ada80898bd2a05f81a7a1b503c82737f6</anchor>
+      <anchor>a31e688ca1ae4127400768ab11fdbc814</anchor>
       <arglist></arglist>
     </member>
     <member kind="function">
@@ -1496,8 +1252,8 @@
       <type>void</type>
       <name>rotate</name>
       <anchorfile>structTransform.html</anchorfile>
-      <anchor>a0067e69d59b0510d386bd6ffd5ddaeb6</anchor>
-      <arglist>(Rotations rotation, bool anticlockwise)</arglist>
+      <anchor>a78e77163dc53d236a406bf44cb23a5f8</anchor>
+      <arglist>(Rotation rotation, bool anticlockwise)</arglist>
     </member>
     <member kind="function">
       <type>void</type>
@@ -1505,6 +1261,13 @@
       <anchorfile>structTransform.html</anchorfile>
       <anchor>af8dca674026ec3d3140314995d5b7c53</anchor>
       <arglist>(double angle)</arglist>
+    </member>
+    <member kind="function" static="yes">
+      <type>static SDL_Surface *</type>
+      <name>rotateSurface</name>
+      <anchorfile>structTransform.html</anchorfile>
+      <anchor>a6f727b1f52258a77ae4c10c4e5bd5e76</anchor>
+      <arglist>(SDL_Surface *surface, Rotation rot)</arglist>
     </member>
     <member kind="variable">
       <type>Vector2D</type>
@@ -1597,8 +1360,8 @@
   </compound>
   <compound kind="page">
     <name>index</name>
-    <title>nox-engine</title>
+    <title>Nox Engine (&lt;tt&gt;mini6410&lt;/tt&gt; branch)</title>
     <filename>index.html</filename>
-    <docanchor file="index.html" title="nox-engine">md_README</docanchor>
+    <docanchor file="index.html" title="Nox Engine (`mini6410` branch)">md_README</docanchor>
   </compound>
 </tagfile>

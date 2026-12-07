@@ -1,12 +1,9 @@
 var structTransform =
 [
-    [ "Rotations", "structTransform.html#ada80898bd2a05f81a7a1b503c82737f6", [
-      [ "NINETY", "structTransform.html#ada80898bd2a05f81a7a1b503c82737f6a84566d5dba51dfe1a177cd19275c8f2f", null ],
-      [ "ONE_EIGHTY", "structTransform.html#ada80898bd2a05f81a7a1b503c82737f6a3bc7ecdd728d6449e62e06bfb05740e1", null ]
-    ] ],
+    [ "Rotation", "structTransform.html#a31e688ca1ae4127400768ab11fdbc814", null ],
     [ "init", "structTransform.html#a9f67e6f75148a2b7da067961e6d46902", null ],
     [ "reload", "structTransform.html#a4f24046feadc161265f75f821b162a22", null ],
-    [ "rotate", "structTransform.html#a0067e69d59b0510d386bd6ffd5ddaeb6", null ],
+    [ "rotate", "structTransform.html#a78e77163dc53d236a406bf44cb23a5f8", null ],
     [ "setAngle", "structTransform.html#af8dca674026ec3d3140314995d5b7c53", null ],
     [ "update", "structTransform.html#a95f43abca9677142b734c1536bf1b886", null ],
     [ "angle", "structTransform.html#a8fed22a9d295cf0f27facf4cbe99724b", null ],

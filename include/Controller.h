@@ -1,6 +1,6 @@
 /**
  * @file Controller.h
- * @brief Defines a keyboard input controller component for player-controlled entities.
+ * @brief Defines a GPIO button input controller component for player-controlled entities.
  */
 
 #pragma once
@@ -12,8 +12,9 @@
 #include <unordered_map>
 
 /**
- * @brief Translates keyboard input (WASD) into entity movement.
- * @details Reads keyboard state changes and updates the entity's Transform component's velocity.
+ * @brief Translates `/dev/buttons` GPIO input (buttons 2-5) into cardinal entity movement.
+ * @details Reads cached button states from `Game::getBtnState()` and updates the entity's
+ * Transform velocity and angle, reverting if the new direction collides with a wall.
  */
 struct Controller : public Component {
 public:
@@ -25,7 +26,7 @@ public:
 	 */
 	void init() override;
 	/**
-	 * @brief Calculates and applies velocity to the Transform based on current key states.
+	 * @brief Applies cardinal velocity and angle to Transform based on `Game::getBtnState(2..5)`.
 	 */
 	void update() override;
 	/**

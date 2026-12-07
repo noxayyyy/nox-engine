@@ -1,5 +1,5 @@
 <map id="Controller" name="Controller">
-<area shape="rect" id="Node000001" title="Translates keyboard input (WASD) into entity movement." alt="" coords="5,215,148,421"/>
-<area shape="rect" id="Node000002" href="$structComponent.html" title="The base class for all components in the ECS." alt="" coords="15,5,138,167"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,182,80,215,74,215,74,182"/>
+<area shape="rect" id="Node000001" title="Translates /dev/buttons GPIO input (buttons 2&#45;5) into cardinal entity movement." alt="" coords="11,215,123,377"/>
+<area shape="rect" id="Node000002" href="$structComponent.html" title="The base class for all components in the ECS." alt="" coords="5,5,128,167"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="67,179,69,216,64,215,66,185"/>
 </map>

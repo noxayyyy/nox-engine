@@ -1,0 +1,5 @@
+<map id="Game::getPaused" name="Game::getPaused">
+<area shape="rect" id="Node000001" title="Gets the current paused state of the game." alt="" coords="192,5,327,33"/>
+<area shape="rect" id="Node000002" href="$structController.html#a612e598a359e9327b6bb625c7b377ee7" title="Applies cardinal velocity and angle to Transform based on Game::getBtnState(2..5)." alt="" coords="5,5,144,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,19,144,22,144,17,179,19"/>
+</map>

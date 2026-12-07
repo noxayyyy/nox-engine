@@ -7,11 +7,11 @@ Provides an entity with a physical bounding box for collision detection.
 
 
 
-{\ttfamily \#include $<$Collider.\+h$>$}
+{\ttfamily \+\#include $<$Collider.\+h$>$}
 
 
 
-Inheritance diagram for Collider\+:\nopagebreak
+Inheritance diagram for Collider:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -20,7 +20,8 @@ Inheritance diagram for Collider\+:\nopagebreak
 \end{figure}
 
 
-Collaboration diagram for Collider\+:\nopagebreak
+Collaboration diagram for Collider:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -30,35 +31,35 @@ Collaboration diagram for Collider\+:\nopagebreak
 \doxysubsubsection*{Public Member Functions}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structCollider_a80a564c1cb6930ffc7810f559381a5e4}{Collider}} (std\+::string \mbox{\hyperlink{structCollider_a47553d89c2a08d0df50e2e4934572902}{tag}}, std\+::function$<$ void(\mbox{\hyperlink{structCollider}{Collider}} \&other)$>$ \mbox{\hyperlink{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5}{on\+Collision}}, bool is\+Trigger=false, bool is\+Static=false, bool consider\+Vel=false, bool is\+Ui=false)
+\doxymbox{\hyperlink{structCollider_a80a564c1cb6930ffc7810f559381a5e4}{Collider}} (std::\+string \doxymbox{\hyperlink{structCollider_a47553d89c2a08d0df50e2e4934572902}{tag}}, std::\+function$<$ void(\doxymbox{\hyperlink{structCollider}{Collider}} \&other)$>$ \doxymbox{\hyperlink{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5}{on\+Collision}}, bool is\+Trigger=false, bool is\+Static=false, bool consider\+Vel=false, bool is\+Ui=false)
 \begin{DoxyCompactList}\small\item\em Constructs a fully configured \doxylink{structCollider}{Collider}. \end{DoxyCompactList}\item 
-\mbox{\hyperlink{structCollider_a923208f36ba5546c434755626cf04181}{Collider}} (std\+::string \mbox{\hyperlink{structCollider_a47553d89c2a08d0df50e2e4934572902}{tag}})
+\doxymbox{\hyperlink{structCollider_a923208f36ba5546c434755626cf04181}{Collider}} (std::\+string \doxymbox{\hyperlink{structCollider_a47553d89c2a08d0df50e2e4934572902}{tag}})
 \begin{DoxyCompactList}\small\item\em Constructs a simple \doxylink{structCollider}{Collider} with only a tag. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structCollider_aed04ad82be15bcba1d3dc6a09f76dae6}{init}} () override
+void \doxymbox{\hyperlink{structCollider_aed04ad82be15bcba1d3dc6a09f76dae6}{init}} () override
 \begin{DoxyCompactList}\small\item\em Initializes the collider by linking it to the entity\textquotesingle{}s transform. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structCollider_aec6345e2c307d0a680360352f35e1779}{update}} () override
+void \doxymbox{\hyperlink{structCollider_aec6345e2c307d0a680360352f35e1779}{update}} () override
 \begin{DoxyCompactList}\small\item\em Updates the collider\textquotesingle{}s position and checks for collisions against other colliders. \end{DoxyCompactList}\item 
-void \mbox{\hyperlink{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5}{on\+Collision}} (\mbox{\hyperlink{structCollider}{Collider}} \&other)
+void \doxymbox{\hyperlink{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5}{on\+Collision}} (\doxymbox{\hyperlink{structCollider}{Collider}} \&other)
 \begin{DoxyCompactList}\small\item\em Executes the collision callback function. \end{DoxyCompactList}\item 
-const bool \mbox{\hyperlink{structCollider_a6b742fe2cb5dd449723ff4148de4a959}{is\+Colliding}} (std\+::string coll\+Tag)
+bool \doxymbox{\hyperlink{structCollider_a85674840f74c21d7a3dd39f8cde86c75}{is\+Colliding}} (std::\+string coll\+Tag)
 \begin{DoxyCompactList}\small\item\em Checks if this collider is currently colliding with any collider of a specific tag. \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-virtual void \mbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{reload}} ()
+virtual void \doxymbox{\hyperlink{structComponent_abd8b82630598fe8a13318ecc13a5c159}{reload}} ()
 \begin{DoxyCompactList}\small\item\em Called to reset the component\textquotesingle{}s state. \end{DoxyCompactList}\item 
-virtual void \mbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
+virtual void \doxymbox{\hyperlink{structComponent_a2fc563e2f7e0c20902fc4f9d5e69e02a}{draw}} ()
 \begin{DoxyCompactList}\small\item\em Called once per frame after update. Used for rendering. \end{DoxyCompactList}\end{DoxyCompactItemize}
 \doxysubsubsection*{Public Attributes}
 \begin{DoxyCompactItemize}
 \item 
 \Hypertarget{structCollider_a47553d89c2a08d0df50e2e4934572902}\label{structCollider_a47553d89c2a08d0df50e2e4934572902} 
-std\+::string {\bfseries tag}
+std::\+string {\bfseries tag}
 \begin{DoxyCompactList}\small\item\em A tag to identify the type of collider (e.\+g., "{}player"{}, "{}wall"{}). \end{DoxyCompactList}\end{DoxyCompactItemize}
-\doxysubsection*{Public Attributes inherited from \mbox{\hyperlink{structComponent}{Component}}}
+\doxysubsection*{Public Attributes inherited from \doxymbox{\hyperlink{structComponent}{Component}}}
 \begin{DoxyCompactItemize}
 \item 
-\mbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
+\doxymbox{\hyperlink{structEntity}{Entity}} \texorpdfstring{$\ast$}{*} {\bfseries entity}
 \begin{DoxyCompactList}\small\item\em Pointer to the entity that owns this component. \end{DoxyCompactList}\end{DoxyCompactItemize}
 
 
@@ -67,12 +68,14 @@ Provides an entity with a physical bounding box for collision detection.
 
 Can function as a solid object, a trigger volume, or a static body. Executes a callback function upon collision with another collider. 
 
+\label{doc-constructors}
+\Hypertarget{structCollider_doc-constructors}
 \doxysubsection{Constructor \& Destructor Documentation}
 \Hypertarget{structCollider_a80a564c1cb6930ffc7810f559381a5e4}\index{Collider@{Collider}!Collider@{Collider}}
 \index{Collider@{Collider}!Collider@{Collider}}
 \doxysubsubsection{\texorpdfstring{Collider()}{Collider()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
 {\footnotesize\ttfamily \label{structCollider_a80a564c1cb6930ffc7810f559381a5e4} 
-Collider\+::\+Collider (\begin{DoxyParamCaption}\item[{std\+::string}]{tag}{, }\item[{std\+::function$<$ void(\mbox{\hyperlink{structCollider}{Collider}} \&other)$>$}]{on\+Collision}{, }\item[{bool}]{is\+Trigger}{ = {\ttfamily false}, }\item[{bool}]{is\+Static}{ = {\ttfamily false}, }\item[{bool}]{consider\+Vel}{ = {\ttfamily false}, }\item[{bool}]{is\+Ui}{ = {\ttfamily false}}\end{DoxyParamCaption})}
+Collider::\+\+Collider (\begin{DoxyParamCaption}\item[{std::\+string}]{tag}{, }\item[{std::\+function$<$ void(\doxymbox{\hyperlink{structCollider}{Collider}} \&other)$>$}]{on\+Collision}{, }\item[{bool}]{is\+Trigger}{ = {\ttfamily false}, }\item[{bool}]{is\+Static}{ = {\ttfamily false}, }\item[{bool}]{consider\+Vel}{ = {\ttfamily false}, }\item[{bool}]{is\+Ui}{ = {\ttfamily false}}\end{DoxyParamCaption})}
 
 
 
@@ -80,9 +83,9 @@ Constructs a fully configured \doxylink{structCollider}{Collider}.
 
 
 \begin{DoxyParams}{Parameters}
-{\em tag} & Identifier for this collider type. \\
+{\em \doxylink{structCollider_a47553d89c2a08d0df50e2e4934572902}{tag}} & Identifier for this collider type. \\
 \hline
-{\em on\+Collision} & Callback function executed on collision. \\
+{\em \doxylink{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5}{on\+Collision}} & Callback function executed on collision. \\
 \hline
 {\em is\+Trigger} & If true, detects collisions but does not cause a physical response. \\
 \hline
@@ -93,14 +96,15 @@ Constructs a fully configured \doxylink{structCollider}{Collider}.
 {\em is\+Ui} & If true, indicates this is a UI element collider. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=327pt]{structCollider_a80a564c1cb6930ffc7810f559381a5e4_cgraph}
 \end{center}
 \end{figure}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -111,7 +115,7 @@ Here is the caller graph for this function\+:\nopagebreak
 \index{Collider@{Collider}!Collider@{Collider}}
 \doxysubsubsection{\texorpdfstring{Collider()}{Collider()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
 {\footnotesize\ttfamily \label{structCollider_a923208f36ba5546c434755626cf04181} 
-Collider\+::\+Collider (\begin{DoxyParamCaption}\item[{std\+::string}]{tag}{}\end{DoxyParamCaption})}
+Collider::\+\+Collider (\begin{DoxyParamCaption}\item[{std::\+string}]{tag}{}\end{DoxyParamCaption})}
 
 
 
@@ -119,10 +123,10 @@ Constructs a simple \doxylink{structCollider}{Collider} with only a tag.
 
 
 \begin{DoxyParams}{Parameters}
-{\em tag} & Identifier for this collider type. \\
+{\em \doxylink{structCollider_a47553d89c2a08d0df50e2e4934572902}{tag}} & Identifier for this collider type. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -131,12 +135,14 @@ Here is the call graph for this function\+:\nopagebreak
 \end{figure}
 
 
+\label{doc-func-members}
+\Hypertarget{structCollider_doc-func-members}
 \doxysubsection{Member Function Documentation}
 \Hypertarget{structCollider_aed04ad82be15bcba1d3dc6a09f76dae6}\index{Collider@{Collider}!init@{init}}
 \index{init@{init}!Collider@{Collider}}
 \doxysubsubsection{\texorpdfstring{init()}{init()}}
 {\footnotesize\ttfamily \label{structCollider_aed04ad82be15bcba1d3dc6a09f76dae6} 
-void Collider\+::init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Collider::\+init (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -144,13 +150,13 @@ Initializes the collider by linking it to the entity\textquotesingle{}s transfor
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a162f8cdc070537a71f2ad0b5e763b86f}{Component}}.
 
-\Hypertarget{structCollider_a6b742fe2cb5dd449723ff4148de4a959}\index{Collider@{Collider}!isColliding@{isColliding}}
+\Hypertarget{structCollider_a85674840f74c21d7a3dd39f8cde86c75}\index{Collider@{Collider}!isColliding@{isColliding}}
 \index{isColliding@{isColliding}!Collider@{Collider}}
 \doxysubsubsection{\texorpdfstring{isColliding()}{isColliding()}}
-{\footnotesize\ttfamily \label{structCollider_a6b742fe2cb5dd449723ff4148de4a959} 
-const bool Collider\+::is\+Colliding (\begin{DoxyParamCaption}\item[{std\+::string}]{coll\+Tag}{}\end{DoxyParamCaption})}
+{\footnotesize\ttfamily \label{structCollider_a85674840f74c21d7a3dd39f8cde86c75} 
+bool Collider::\+is\+Colliding (\begin{DoxyParamCaption}\item[{std::\+string}]{coll\+Tag}{}\end{DoxyParamCaption})}
 
 
 
@@ -164,18 +170,19 @@ Checks if this collider is currently colliding with any collider of a specific t
 \begin{DoxyReturn}{Returns}
 True if a collision is occurring, false otherwise. 
 \end{DoxyReturn}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
-\includegraphics[width=350pt]{structCollider_a6b742fe2cb5dd449723ff4148de4a959_cgraph}
+\includegraphics[width=350pt]{structCollider_a85674840f74c21d7a3dd39f8cde86c75_cgraph}
 \end{center}
 \end{figure}
 \Hypertarget{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5}\index{Collider@{Collider}!onCollision@{onCollision}}
 \index{onCollision@{onCollision}!Collider@{Collider}}
 \doxysubsubsection{\texorpdfstring{onCollision()}{onCollision()}}
 {\footnotesize\ttfamily \label{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5} 
-void Collider\+::on\+Collision (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structCollider}{Collider}} \&}]{other}{}\end{DoxyParamCaption})}
+void Collider::\+on\+Collision (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{structCollider}{Collider}} \&}]{other}{}\end{DoxyParamCaption})}
 
 
 
@@ -186,14 +193,15 @@ Executes the collision callback function.
 {\em other} & The \doxylink{structCollider}{Collider} component of the other entity involved in the collision. \\
 \hline
 \end{DoxyParams}
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=327pt]{structCollider_a6b79610fbf8052480ee21ca2f7b3fbd5_cgraph}
 \end{center}
 \end{figure}
-Here is the caller graph for this function\+:\nopagebreak
+Here is the caller graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -204,7 +212,7 @@ Here is the caller graph for this function\+:\nopagebreak
 \index{update@{update}!Collider@{Collider}}
 \doxysubsubsection{\texorpdfstring{update()}{update()}}
 {\footnotesize\ttfamily \label{structCollider_aec6345e2c307d0a680360352f35e1779} 
-void Collider\+::update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+void Collider::\+update (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
 
 
 
@@ -212,9 +220,10 @@ Updates the collider\textquotesingle{}s position and checks for collisions again
 
 
 
-Reimplemented from \mbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
+Reimplemented from \doxymbox{\hyperlink{structComponent_a2c9d95ea989f2d69381ad9b6728b51ae}{Component}}.
 
-Here is the call graph for this function\+:\nopagebreak
+Here is the call graph for this function:\+
+\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -223,7 +232,7 @@ Here is the call graph for this function\+:\nopagebreak
 \end{figure}
 
 
-The documentation for this struct was generated from the following files\+:\begin{DoxyCompactItemize}
+The documentation for this struct was generated from the following files:\+\begin{DoxyCompactItemize}
 \item 
-include/\mbox{\hyperlink{Collider_8h}{Collider.\+h}}\item 
-src/Collider.\+cpp\end{DoxyCompactItemize}
+include/\+\doxymbox{\hyperlink{Collider_8h}{Collider.\+h}}\item 
+src/\+Collider.\+cpp\end{DoxyCompactItemize}
